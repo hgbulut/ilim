@@ -1,0 +1,6 @@
+arsiv/kuran/**/*.xml -text
+arsiv/kuran/**/*.txt -text
+arsiv/kuran/calisma-kaynaklari/qul-tr-wbw-pilot.json -text
+arsiv/kuran/calisma-kaynaklari/fatiha-*.json -text
+arsiv/kaynaklar/**/*.xml -text
+on-arastirma/ibn-kesir-fatiha-1-7-sandboxie.md -text

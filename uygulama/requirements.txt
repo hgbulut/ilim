@@ -1,0 +1,7 @@
+fastapi==0.141.1
+uvicorn==0.44.0
+authlib==1.10.0
+httpx==0.29.0
+mcp==1.30.0
+truststore==0.10.5
+pywin32==312; sys_platform == "win32"

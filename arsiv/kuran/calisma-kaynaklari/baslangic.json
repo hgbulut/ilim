@@ -1,0 +1,66 @@
+{
+  "lexicon": [
+    ["إِيمَان", "iman; inanma", "أمن", "Mustafa Sinanoğlu · TDV İslâm Ansiklopedisi", "İman, 1. bölüm", "https://islamansiklopedisi.org.tr/iman#1", "Lugat ve dinî terim kullanımları."],
+    ["هِدَايَة", "hidâyet; yol gösterme", "هدي", "Yusuf Şevki Yavuz · TDV İslâm Ansiklopedisi", "Hidâyet", "https://islamansiklopedisi.org.tr/hidayet", "Lugat ve kelâm kullanımları."],
+    ["حَمْد", "hamd; övgü", "حمد", "Bekir Topaloğlu · TDV İslâm Ansiklopedisi", "Hamd", "https://islamansiklopedisi.org.tr/hamd", "Madde, medih ve şükür ile kullanım farklarını ele alır."],
+    ["رَحْمَة", "rahmet; şefkat", "رحم", "Abdulhamit Birışık · TDV İslâm Ansiklopedisi", "Rahmet", "https://islamansiklopedisi.org.tr/rahmet", "Kur’an kullanımlarını inceleyen madde."],
+    ["صَبْر", "sabır; dayanma", "صبر", "Mustafa Çağrıcı · TDV İslâm Ansiklopedisi", "Sabır", "https://islamansiklopedisi.org.tr/sabir", "Lugat, ahlâk ve Kur’an kullanımları."],
+    ["تَقْوَى", "takvâ; sakınma", "وقي", "Süleyman Uludağ · TDV İslâm Ansiklopedisi", "Takvâ", "https://islamansiklopedisi.org.tr/takva", "Lugat ve ıstılah başlığı."],
+    ["تَرْتِيل", "tertîl; ağır ağır ve açık okuma", "رتل", "Muhammed Tâhir İbn Âşûr · et-Taḥrîr ve’t-tenvîr", "Müzzemmil 73:4 tefsiri, الترتيل bölümü", "https://qul.tarteel.ai/resources/tafsir/25?ayah=73%3A4", "Karşılık, ilgili tefsir pasajındaki Kur’an okuma bağlamıyla sınırlıdır."]
+  ],
+  "notes": [
+    {
+      "key": "ibn-kesir-1-7-4-69",
+      "from": "1:7",
+      "to": "4:69",
+      "title": "Fâtiha 1:7 tefsirinde Nisâ 4:69 göndermesi",
+      "note": "İbn Kesîr, Fâtiha’daki nimet verilenleri açıklarken Nisâ 4:69–70’i zikreder. Nisâ 4:69’da peygamberler, sıddîklar, şehidler ve sâlihler anılır.",
+      "source": "İbn Kesîr · Tefsîrü’l-Kur’âni’l-azîm · Kral Suûd Üniversitesi aktarımı",
+      "locator": "Fâtiha 1:7, «والذين أنعمت عليهم هم المذكورون في سورة النساء» paragrafı",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya7.html",
+      "relation_kind": "reference"
+    },
+    {
+      "key": "ibn-kesir-1-7-4-70",
+      "from": "1:7",
+      "to": "4:70",
+      "title": "Fâtiha 1:7 tefsirinde Nisâ 4:70 göndermesi",
+      "note": "İbn Kesîr’in Fâtiha 1:7’de aktardığı pasaj Nisâ 4:69 ile başlar ve 4:70 ile tamamlanır.",
+      "source": "İbn Kesîr · Tefsîrü’l-Kur’âni’l-azîm · Kral Suûd Üniversitesi aktarımı",
+      "locator": "Fâtiha 1:7, «ذلك الفضل من الله وكفى بالله عليما» ibaresinin geçtiği paragraf",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya7.html",
+      "relation_kind": "reference"
+    },
+    {
+      "key": "ibn-kesir-1-7-sirat",
+      "from": "1:7",
+      "title": "Sırât ifadesinin önceki âyetle dilbilgisi bağı",
+      "note": "İbn Kesîr, 1:7’nin başındaki sırât ifadesinin önceki âyetteki sırât-ı müstakîmi açıkladığını belirtir. Aralarındaki dilbilgisi ilişkisi için bedel ve atf-ı beyân ihtimallerini zikreder.",
+      "source": "İbn Kesîr · Tefsîrü’l-Kur’âni’l-azîm · Kral Suûd Üniversitesi aktarımı",
+      "locator": "Fâtiha 1:7, «مفسر للصراط المستقيم» ibaresinin geçtiği ilk paragraf",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura1-aya7.html",
+      "relation_kind": ""
+    },
+    {
+      "key": "ashur-73-4-5",
+      "from": "73:4",
+      "to": "73:5",
+      "title": "Müzzemmil 73:4 tefsirinde 73:5 göndermesi",
+      "note": "İbn Âşûr, Müzzemmil 73:4’ü açıklarken sûrenin erken nüzulü ve vahiy bağlamı için 73:5’i açıkça anar.",
+      "source": "Muhammed Tâhir İbn Âşûr · et-Taḥrîr ve’t-tenvîr",
+      "locator": "Müzzemmil 73:4 tefsiri, «إنا سنلقي عليك قولا ثقيلا» ibaresinin geçtiği paragraf",
+      "url": "https://qul.tarteel.ai/resources/tafsir/25?ayah=73%3A4",
+      "relation_kind": "reference"
+    },
+    {
+      "key": "ashur-73-4-tertil",
+      "from": "73:4",
+      "title": "Tertîlin sözlük anlamı ve okuma bağlamı",
+      "note": "İbn Âşûr, tertîlin sözlükte bir şeyi ayrık ve düzenli hâle getirmekle ilgili kullanımını verir. Kur’an okuma bağlamında harflerin tane tane ve açık biçimde çıkarılmasını ele alır.",
+      "source": "Muhammed Tâhir İbn Âşûr · et-Taḥrîr ve’t-tenvîr",
+      "locator": "Müzzemmil 73:4 tefsiri, «والترتيل» ile başlayan paragraf",
+      "url": "https://qul.tarteel.ai/resources/tafsir/25?ayah=73%3A4",
+      "relation_kind": ""
+    }
+  ]
+}

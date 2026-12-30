@@ -1,0 +1,384 @@
+.archive-graph,
+.archive-blueprint {
+  --relation-ink: #1c2b3c;
+  --relation-muted: #4e5d70;
+  --relation-blue: #235dad;
+  --relation-line: #aebed1;
+  --relation-edge: #d1d9e4;
+  --relation-surface: #f8fafdeb;
+  --relation-hover: #e9f1fc;
+  box-sizing: border-box;
+  color: var(--relation-ink);
+  container-type: inline-size;
+  min-width: 0;
+}
+
+.archive-graph *,
+.archive-blueprint * {
+  box-sizing: border-box;
+}
+
+.archive-graph p,
+.archive-blueprint p {
+  margin: 0;
+}
+
+.archive-graph button,
+.archive-blueprint button {
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  min-width: 0;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.archive-graph button:focus-visible,
+.archive-blueprint button:focus-visible {
+  outline: 2px solid var(--relation-blue);
+  outline-offset: 2px;
+}
+
+.archive-graph__empty,
+.archive-graph__missing,
+.archive-graph__limit {
+  color: var(--relation-muted);
+  font-size: 0.87rem;
+  line-height: 1.55;
+}
+
+.archive-graph__empty {
+  padding: 0.8rem 0;
+}
+
+.archive-graph__focus {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  width: fit-content;
+  max-width: 100%;
+  min-width: min(13rem, 100%);
+  margin-inline: auto;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid #b7c9df;
+  border-radius: 0.8rem;
+  background: var(--relation-surface);
+  box-shadow: inset 0 1px 0 white, 0 5px 14px #243d5c0d;
+  text-align: center;
+}
+
+.archive-graph__focus-label {
+  color: var(--relation-blue);
+  font-size: 0.73rem;
+  font-weight: 650;
+}
+
+.archive-graph__focus-title {
+  min-width: 0;
+  max-width: 100%;
+  font-size: 0.97rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.archive-graph__groups {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.7rem;
+}
+
+.archive-graph__groups::before {
+  position: absolute;
+  top: -1.7rem;
+  left: 50%;
+  height: 0.9rem;
+  border-left: 1px solid var(--relation-line);
+  content: "";
+}
+
+.archive-graph__groups::after {
+  position: absolute;
+  top: -0.8rem;
+  left: 25%;
+  right: 25%;
+  height: 0.8rem;
+  border: 1px solid var(--relation-line);
+  border-bottom: 0;
+  border-radius: 0.45rem 0.45rem 0 0;
+  content: "";
+}
+
+.archive-graph__group {
+  min-width: 0;
+}
+
+.archive-graph__group-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0.45rem 0.6rem;
+  border-top: 1px solid var(--relation-edge);
+  color: var(--relation-blue);
+  font-size: 0.86rem;
+  font-weight: 660;
+}
+
+.archive-graph__number {
+  color: var(--relation-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.archive-graph__list {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.archive-graph__item + .archive-graph__item {
+  border-top: 1px solid var(--relation-edge);
+}
+
+.archive-graph__record {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid transparent;
+  border-radius: 0.55rem;
+  background: transparent;
+  text-align: start;
+}
+
+.archive-graph__record-content {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.archive-graph__record-title {
+  font-size: 0.91rem;
+  font-weight: 590;
+}
+
+.archive-graph__record-meta {
+  color: var(--relation-muted);
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.archive-graph__open {
+  flex: 0 0 auto;
+  color: var(--relation-blue);
+  font-size: 0.88rem;
+}
+
+.archive-graph__missing,
+.archive-graph__limit {
+  padding: 0.35rem 0.6rem;
+}
+
+.archive-graph__record:hover,
+.archive-blueprint__node:hover {
+  border-color: #acc3e0;
+  background: var(--relation-hover);
+}
+
+.archive-blueprint {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(4.25rem, 1fr) auto;
+  align-items: center;
+  gap: 1.9rem;
+  min-block-size: 17rem;
+  padding: clamp(0.85rem, 3.5vw, 1.5rem);
+  border: 1px solid var(--relation-edge);
+  border-radius: 1rem;
+  background: var(--panel, #f5f7fa);
+  box-shadow: inset 0 1px 0 var(--glass-rim, #fff), 0 8px 22px #243d5c0d;
+}
+
+.archive-blueprint__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+}
+
+.archive-blueprint__caption {
+  color: var(--relation-ink);
+  font-size: 0.91rem;
+  font-weight: 675;
+}
+
+.archive-blueprint__status {
+  color: var(--relation-muted);
+  font-size: 0.77rem;
+}
+
+.archive-blueprint__sequence {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 1.45rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.archive-blueprint__stage {
+  position: relative;
+  display: grid;
+  gap: 0.32rem;
+  min-width: 0;
+}
+
+.archive-blueprint__stage:not(:last-child)::before {
+  position: absolute;
+  top: 50%;
+  right: -1.45rem;
+  width: 1.45rem;
+  border-top: 1px solid var(--relation-line);
+  content: "";
+}
+
+.archive-blueprint__stage:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  right: -1.36rem;
+  width: 0.36rem;
+  height: 0.36rem;
+  border: solid var(--relation-blue);
+  border-width: 1px 1px 0 0;
+  transform: translateY(-50%) rotate(45deg);
+  content: "";
+}
+
+.archive-blueprint__node {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.43rem;
+  min-height: 2.8rem;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid #c5d1df;
+  border-radius: 0.65rem;
+  background: var(--relation-surface);
+  box-shadow: inset 0 1px 0 var(--glass-rim, #fff), 0 4px 11px #243d5c0b;
+  text-align: start;
+}
+
+.archive-blueprint__node-dot {
+  flex: 0 0 auto;
+  width: 0.45rem;
+  height: 0.45rem;
+  border: 1px solid var(--relation-blue);
+  border-radius: 50%;
+}
+
+.archive-blueprint__node:hover .archive-blueprint__node-dot {
+  background: var(--relation-blue);
+}
+
+.archive-blueprint__node-label {
+  min-width: 0;
+  font-size: 0.87rem;
+  font-weight: 620;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.archive-blueprint__branches {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--relation-line);
+}
+
+.archive-blueprint__branches::before {
+  position: absolute;
+  top: -1.28rem;
+  left: 50%;
+  height: 1.28rem;
+  border-left: 1px solid var(--relation-line);
+  content: "";
+}
+
+.archive-blueprint__branch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.archive-blueprint__branch .archive-blueprint__node {
+  min-height: 2.55rem;
+  background: transparent;
+  box-shadow: none;
+}
+
+.archive-blueprint__branch .archive-blueprint__node:hover {
+  background: var(--relation-hover);
+}
+
+@container (max-width: 28rem) {
+  .archive-graph__groups {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+    margin-top: 0.85rem;
+  }
+
+  .archive-graph__groups::before,
+  .archive-graph__groups::after {
+    display: none;
+  }
+
+  .archive-graph__focus {
+    justify-items: start;
+    width: 100%;
+    text-align: start;
+  }
+}
+
+@container (max-width: 31rem) {
+  .archive-blueprint__sequence {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+  }
+
+  .archive-blueprint__stage {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 0.4rem;
+  }
+
+  .archive-blueprint__stage:not(:last-child)::before,
+  .archive-blueprint__stage:not(:last-child)::after,
+  .archive-blueprint__branches::before {
+    display: none;
+  }
+
+  .archive-blueprint__branches {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.45rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .archive-graph button,
+  .archive-blueprint button {
+    transition: none;
+  }
+}

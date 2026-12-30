@@ -1,0 +1,414 @@
+[
+  {
+    "id": "soru",
+    "pasaj": "B01",
+    "kelimeler": [
+      {
+        "yuzey": "لِأَفْعَالِ",
+        "esas": "أَفْعَال",
+        "kok": "فعل",
+        "vezin": "أَفْعَال",
+        "anlam": {
+          "tr": "fiillere, davranışlara",
+          "ar": "لِلأعمال والتصرّفات"
+        },
+        "sarf": {
+          "tr": "“Fiil” anlamındaki فِعْل kelimesinin kırık çoğuludur. Baştaki لِـ söze sonradan eklenen bir harf-i cerdir.",
+          "ar": "جمع تكسير لمفردِه فِعْل. واللام في أوّله حرف جرّ خارج عن الوزن."
+        },
+        "irab": {
+          "tr": "Lâm sebebiyle mecrurdur. Sonundaki kesre cer alâmetidir. Tamlamanın ilk ismi olduğu için tenvin almaz.",
+          "ar": "اسم مجرور باللام وعلامة جرّه الكسرة الظاهرة. وهو مضاف، فلا يُنوَّن."
+        }
+      },
+      {
+        "yuzey": "الْمُكَلَّفِينَ",
+        "esas": "مُكَلَّف",
+        "kok": "كلف",
+        "vezin": "مُفَعَّل",
+        "anlam": {
+          "tr": "yükümlü kişilerin",
+          "ar": "الأشخاص الذين وُجِّه إليهم التكليف"
+        },
+        "sarf": {
+          "tr": "كَلَّفَ fiilinin ism-i mef‘ûlü مُكَلَّف, kendisine yükümlülük yöneltilen kişidir. Ölçü tekile aittir. ال tarif takısı, ـِينَ çoğul ekidir.",
+          "ar": "مُكَلَّف اسم مفعول من كَلَّفَ، والوزن للمفرد. دخلت عليه «أل» للتعريف ولحقته الياء والنون لجمع المذكّر السالم في الجرّ."
+        },
+        "irab": {
+          "tr": "İkinci isim, yani muzâfun ileyhtir. Kurallı eril çoğul olduğu için cer alâmeti yâdır. Sondaki fethalı nûna bakarak mansup sayma.",
+          "ar": "مضاف إليه مجرور بالياء لأنّه جمع مذكّر سالم. والفتحة على النون ليست علامة نصب."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "لِـ",
+        "yer": 0,
+        "gorev": {
+          "tr": "İsmi cer eder. Kaynakta لِأَفْعَالِ, önceki الثَّابِتَةِ sıfatına bağlanır ve hükümlerin hangi fiillere ilişkin olduğunu gösterir.",
+          "ar": "تجرّ اللام الاسم. ويتعلّق «لأفعال» بالوصف «الثابتة» في النصّ، فيبيّن الأفعال التي ثبتت لها الأحكام."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "Gazzâlî’nin tarifinde önce hükümlerin hangi fiillere ilişkin olduğunu, sonra fiillerin kime ait olduğunu sor. İkinci soruyu isim tamlaması cevaplar. Kayıttaki خَاصَّةً sözü tarifin bu kısmını özellikle sınırlar.",
+      "ar": "في تعريف الغزالي اسأل أوّلًا لأيّ أفعال تثبت الأحكام، ثمّ اسأل مَن أصحاب الأفعال. تجيب الإضافة عن السؤال الثاني. وتؤكّد كلمة «خاصّةً» في النصّ هذا التخصيص."
+    }
+  },
+  {
+    "id": "dayanak",
+    "pasaj": "B07",
+    "kelimeler": [
+      {
+        "yuzey": "خِطَابِ",
+        "esas": "خِطَاب",
+        "kok": "خطب",
+        "vezin": "فِعَال",
+        "anlam": {
+          "tr": "hitap, muhataba yöneltilen söz",
+          "ar": "الكلام الموجَّه إلى المخاطَب"
+        },
+        "sarf": {
+          "tr": "خَاطَبَ fiilinin mastarıdır. فِعَال kalıbındaki uzun ünlüyü ve baştaki kesreyi birlikte oku.",
+          "ar": "مصدر خَاطَبَ على وزن فِعَال. لاحظ كسر الخاء والألف بعد الطاء."
+        },
+        "irab": {
+          "tr": "Kaynak cümledeki عَنْ sebebiyle sonu kesrelidir. Şer‘ kelimesine muzâf olduğu için tenvin almaz.",
+          "ar": "مجرور بـ«عن» الواردة قبل المقطع، وعلامة جرّه الكسرة الظاهرة. وهو مضاف إلى «الشرع» فلا يُنوَّن."
+        }
+      },
+      {
+        "yuzey": "الشَّرْعِ",
+        "esas": "شَرْع",
+        "kok": "شرع",
+        "vezin": "فَعْل",
+        "anlam": {
+          "tr": "şer‘, dinin koyduğu hüküm ve kurallar",
+          "ar": "ما شرعه الله من الأحكام"
+        },
+        "sarf": {
+          "tr": "شَرْع kelimesi ال ile belirli hâle gelir. Şîn güneş harfidir. Lâmın sesi şîne katıldığı için şîn şeddeli okunur.",
+          "ar": "دخلت «أل» على شَرْع للتعريف. والشين حرف شمسيّ أُدغمت فيه لام التعريف فشُدّدت الشين نطقًا."
+        },
+        "irab": {
+          "tr": "Muzâfun ileyhtir. Cer alâmeti sonundaki kesredir. Bu ismi cer eden yapı isim tamlamasıdır.",
+          "ar": "مضاف إليه مجرور، وعلامة جرّه الكسرة الظاهرة. وجاء الجرّ هنا بسبب الإضافة."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "عَنْ",
+        "yer": null,
+        "gorev": {
+          "tr": "Çalışma parçasının hemen önündedir. عِبَارَةٌ عَنْ kalıbı tarifte bir şeyle ne kastedildiğini bildirir. Harf-i cerin hemen arkasından خِطَابِ gelir.",
+          "ar": "تسبق المقطع مباشرةً. يُبيِّن تركيب «عبارة عن» المراد بالشيء في التعريف. والاسم الذي يلي حرف الجرّ هنا هو «خطابِ»."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "İki isim de kesreyle biter. İlkini önceki harf-i cer, ikincisini isim tamlaması açıklar. Gazzâlî tamlamanın ardından gelen إِذَا تَعَلَّقَ ile hitabın mükelleflerin fiilleriyle ilişkisini tarifin içine alır.",
+      "ar": "ينتهي الاسمان بالكسرة. سبب جرّ الأوّل حرف الجرّ السابق، وسبب جرّ الثاني الإضافة. ويقيّد الغزالي الخطاب بتعلّقه بأفعال المكلّفين في قوله بعد الإضافة «إذا تعلّق»."
+    }
+  },
+  {
+    "id": "terim",
+    "pasaj": "B04",
+    "kelimeler": [
+      {
+        "yuzey": "لَا",
+        "esas": "لَا",
+        "kok": null,
+        "vezin": null,
+        "anlam": {
+          "tr": "hiç … yok",
+          "ar": "نفي وجود الجنس كلّه"
+        },
+        "sarf": {
+          "tr": "Burada bir olumsuzluk edatıdır. Edatlara kelime kökü ve sarf kalıbı verilmez.",
+          "ar": "هي هنا حرف نفي. والحروف لا تدخل في الميزان الصرفيّ ولا نعيّن لها جذورًا هنا."
+        },
+        "irab": {
+          "tr": "Cinsi bütünüyle olumsuzlayan لَا, إِنَّ gibi amel eder. Sükûn üzere mebnîdir ve cümlede i‘rab mahalli yoktur.",
+          "ar": "«لا» نافية للجنس تعمل عمل «إنّ». حرف مبنيّ على السكون لا محلّ له من الإعراب."
+        }
+      },
+      {
+        "yuzey": "فَرْقَ",
+        "esas": "فَرْق",
+        "kok": "فرق",
+        "vezin": "فَعْل",
+        "anlam": {
+          "tr": "fark, ayrım",
+          "ar": "اختلاف أو تمايز"
+        },
+        "sarf": {
+          "tr": "فَرَقَ fiilinin فَعْل kalıbındaki mastarıdır. Burada iki ad arasında anlam farkı bulunmadığı ifade ediliyor.",
+          "ar": "مصدر فَرَقَ على وزن فَعْل. والمقصود هنا الفرق في المعنى بين اسمين."
+        },
+        "irab": {
+          "tr": "Cinsi olumsuzlayan لَا’nın ismidir. Burada “müfred”, muzâf veya şibh-i muzâf olmayan isim demektir. Bu okuyuşta فَرْقَ fetha üzere mebnî, konumca mansuptur.",
+          "ar": "اسم «لا» مبنيّ على الفتح في محلّ نصب. وهو مفرد في هذا الباب، أي غير مضاف ولا شبيه بالمضاف على هذه القراءة."
+        }
+      },
+      {
+        "yuzey": "عِنْدَنَا",
+        "esas": "عِنْد",
+        "kok": "عند",
+        "vezin": "فِعْل",
+        "anlam": {
+          "tr": "bize göre, bizim kullanımımızda",
+          "ar": "في رأينا أو في اصطلاحنا"
+        },
+        "sarf": {
+          "tr": "عِنْد bir isimdir ve burada zarf olarak kullanılır. نا, konuşanları gösteren bitişik zamirdir. Ölçü zamirsiz gövdeye aittir.",
+          "ar": "«عند» اسم مستعمل ظرفًا، و«نا» ضمير متّصل للمتكلّمين. والوزن للاسم قبل اتّصال الضمير."
+        },
+        "irab": {
+          "tr": "Zarf olduğu için mansuptur. Nasb alâmeti dâl üzerindeki fethadır. عِنْد muzâf, نا ise cer konumunda muzâfun ileyhtir.",
+          "ar": "ظرف منصوب بالفتحة الظاهرة على الدال وهو مضاف. و«نا» ضمير متّصل في محلّ جرّ مضاف إليه."
+        }
+      },
+      {
+        "yuzey": "بَيْنَهُمَا",
+        "esas": "بَيْن",
+        "kok": "بين",
+        "vezin": "فَعْل",
+        "anlam": {
+          "tr": "o ikisi arasında",
+          "ar": "بين الأمرين المذكورين"
+        },
+        "sarf": {
+          "tr": "بَيْن, iki unsur arasındaki ilişkiyi gösteren bir isimdir. هُمَا iki unsura dönen zamirdir. Kalıp yalnız بَيْن gövdesini gösterir.",
+          "ar": "«بين» اسم يبيّن العلاقة بين شيئين، و«هما» ضمير يعود على اثنين. والوزن لـ«بين» وحدها."
+        },
+        "irab": {
+          "tr": "بَيْن, fetha ile mansup bir zarftır. هُمَا cer konumunda muzâfun ileyhtir. Bir çözümlemede zarf, لَا’nın söylenmeyen haberine bağlanır.",
+          "ar": "«بين» ظرف منصوب بالفتحة وهو مضاف، و«هما» في محلّ جرّ مضاف إليه. ويجوز تعليق الظرف بخبر محذوف لـ«لا»."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "لَا",
+        "yer": 0,
+        "gorev": {
+          "tr": "Ardındaki belirsiz ismin anlattığı türü bütünüyle olumsuzlar. فَرْقَ ile birlikte “hiç fark yok” anlamı verir.",
+          "ar": "تنفي جنس الاسم النكرة بعدها، فيفيد تركيب «لا فرق» انتفاء أيّ فرق في السياق المذكور."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "هُمَا zamiri burada farz ve vâcibe döner. عِنْدَنَا, sözü Gazzâlî’nin benimsediği kullanım çerçevesinde okumamızı sağlar. Devamında müellif bu iki adı eş anlamlı sayar.",
+      "ar": "يعود «هما» هنا إلى الفرض والواجب. وتُبيّن «عندنا» أنّ الكلام جارٍ على الاصطلاح الذي يتبنّاه الغزالي. ثم يذكر أنّ اللفظين مترادفان."
+    }
+  },
+  {
+    "id": "gecerlilik",
+    "pasaj": "A09",
+    "kelimeler": [
+      {
+        "yuzey": "وَلَا",
+        "esas": "وَلَا",
+        "kok": null,
+        "vezin": null,
+        "anlam": {
+          "tr": "ve … olmaz",
+          "ar": "وصل الكلام بما قبله مع النفي"
+        },
+        "sarf": {
+          "tr": "Tek yazı biriminde iki edat bulunur. وَ bağ kurar, لَا olumsuzluk bildirir. Edatlara kök ve vezin verilmez.",
+          "ar": "اجتمع حرفان في الرسم، واو للربط و«لا» للنفي. والحروف لا نعيّن لها جذرًا ولا وزنًا صرفيًّا."
+        },
+        "irab": {
+          "tr": "İki harf de mebnîdir ve i‘rabda mahalleri yoktur. Buradaki لَا olumsuzluk bildirir ve sonraki fiili cezm etmez.",
+          "ar": "الحرفان مبنيّان لا محلّ لهما من الإعراب. و«لا» هنا نافية لا تجزم الفعل بعدها."
+        }
+      },
+      {
+        "yuzey": "يُجْزِئُ",
+        "esas": "يُجْزِئُ",
+        "kok": "جزأ",
+        "vezin": "يُفْعِلُ",
+        "anlam": {
+          "tr": "yeterli olur, yükümlülüğü karşılar",
+          "ar": "يكفي لأداء المطلوب"
+        },
+        "sarf": {
+          "tr": "أَجْزَأَ fiilinin üçüncü tekil eril muzârisidir. Sondaki hemze köke aittir. Kesreden sonra ئ üzerinde yazılır.",
+          "ar": "مضارع أَجْزَأَ للغائب المفرد المذكّر. والهمزة الأخيرة أصليّة، كُتبت على نبرة لكسر ما قبلها."
+        },
+        "irab": {
+          "tr": "Önünde nasb veya cezm edatı bulunmadığından merfûdur. Ref‘ alâmeti son hemzedeki dammedir.",
+          "ar": "فعل مضارع مرفوع لتجرّده من الناصب والجازم، وعلامة رفعه الضمّة الظاهرة على الهمزة."
+        }
+      },
+      {
+        "yuzey": "الْوُضُوءُ",
+        "esas": "وُضُوء",
+        "kok": "وضأ",
+        "vezin": "فُعُول",
+        "anlam": {
+          "tr": "abdest alma",
+          "ar": "فعل التطهّر بالوضوء"
+        },
+        "sarf": {
+          "tr": "Başındaki ال tarif takısıdır. İlk vâv dammeli okunduğunda burada abdest alma fiilini ifade eder. فُعُول kalıbındaki ikinci vâv uzun ünlüyü gösterir.",
+          "ar": "«أل» للتعريف. ويدلّ وُضُوء بضمّ الواو الأولى هنا على فعل التطهّر، والواو الثانية للمدّ في وزن فُعُول."
+        },
+        "irab": {
+          "tr": "يُجْزِئُ fiilinin fâilidir. Ref‘ alâmeti sonundaki dammedir. “Ne yeterli olur?” sorusu bu isme götürür.",
+          "ar": "فاعل «يُجزئ» مرفوع بالضمّة الظاهرة. ولتعيينه اسأل ما الذي يُجزئ؟"
+        }
+      },
+      {
+        "yuzey": "إِلَّا",
+        "esas": "إِلَّا",
+        "kok": null,
+        "vezin": null,
+        "anlam": {
+          "tr": "ancak, yalnızca",
+          "ar": "أداة تفيد الحصر هنا"
+        },
+        "sarf": {
+          "tr": "Sınırlama bildiren edattır. Edat olduğu için kök ve sarf kalıbı gösterilmez.",
+          "ar": "حرف حصر هنا. وليس للحرف في هذا التحليل جذر ولا وزن صرفيّ."
+        },
+        "irab": {
+          "tr": "İ‘rabda mahalli olmayan bir harftir. Arkasındaki نِيَّةٍ kelimesinin cer alâmetini باء açıklar.",
+          "ar": "حرف لا محلّ له من الإعراب، وجرّ «نيّةٍ» بعده بالباء."
+        }
+      },
+      {
+        "yuzey": "بِنِيَّةٍ",
+        "esas": "نِيَّة",
+        "kok": "نوي",
+        "vezin": "فِعْلَة",
+        "anlam": {
+          "tr": "niyetle",
+          "ar": "مع قصد الفعل"
+        },
+        "sarf": {
+          "tr": "Vezin, değişimden önceki نِوْيَة biçimine göre belirlenir. Sakin vâv, ardından gelen yâ sebebiyle yâya dönmüş ve iki yâ birleşmiştir. Baştaki بِـ vezne girmez.",
+          "ar": "الوزن باعتبار الأصل نِوْيَة. قُلبت الواو الساكنة ياءً لمجيء الياء بعدها ثم أُدغمت الياءان. والباء خارج الوزن."
+        },
+        "irab": {
+          "tr": "بِـ ile mecrurdur. Cer alâmeti kesredir. Edat ve isim birlikte يُجْزِئُ fiiline bağlanır.",
+          "ar": "اسم مجرور بالباء وعلامة جرّه الكسرة الظاهرة. والجارّ والمجرور متعلّقان بـ«يُجزئ»."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "وَ",
+        "yer": 0,
+        "gorev": {
+          "tr": "Sözü önceki anlatıma bağlar. Kısa alıntıdan hareketle bağlama biçimi hakkında daha ileri bir tercih yapmıyoruz.",
+          "ar": "تصل الكلام بما قبله، ولا نرجّح من المقتطف وحده تفصيلًا آخر في نوع الربط."
+        }
+      },
+      {
+        "bicim": "لَا",
+        "yer": 0,
+        "gorev": {
+          "tr": "Fiilin bildirdiği yeterliliği olumsuzlar. Sonraki إِلَّا ile birlikte sınırlama kurar.",
+          "ar": "تنفي الإجزاء، ويجتمع النفي مع «إلّا» لإفادة الحصر."
+        }
+      },
+      {
+        "bicim": "إِلَّا",
+        "yer": 3,
+        "gorev": {
+          "tr": "Önceki olumsuzlukla birlikte, yeterli olmayı niyetin bulunmasına bağlar.",
+          "ar": "تفيد مع النفي السابق حصر الإجزاء في حال وجود النيّة."
+        }
+      },
+      {
+        "bicim": "بِـ",
+        "yer": 4,
+        "gorev": {
+          "tr": "İsmi cer eder. Burada niyetin abdeste eşlik etmesi anlamını taşır.",
+          "ar": "تجرّ الاسم وتفيد هنا مصاحبة النيّة للوضوء."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "Şâfiî’nin cümlesinde özne abdesttir. لَا ile إِلَّا arasındaki yapıyı ve sonundaki بِنِيَّةٍ kaydını birlikte okuyunca niyetin abdestin yeterliliği için arandığı görülür. Bu ibareden niyetin tek başına yeterli olduğu sonucu çıkmaz.",
+      "ar": "الوضوء هو الفاعل في عبارة الشافعي. ويدلّ النفي مع «إلّا» والقيد «بنيّة» على اشتراط النيّة للإجزاء. ولا تدلّ العبارة على كفاية النيّة وحدها."
+    }
+  },
+  {
+    "id": "nakil",
+    "pasaj": "B25",
+    "kelimeler": [
+      {
+        "yuzey": "إِلَى",
+        "esas": "إِلَى",
+        "kok": null,
+        "vezin": null,
+        "anlam": {
+          "tr": "…e kadar, …e",
+          "ar": "حرف يبيّن غاية الوصول"
+        },
+        "sarf": {
+          "tr": "Harf-i cerdir. Edat olduğu için kelime kökü ve sarf kalıbı gösterilmez.",
+          "ar": "حرف جرّ، والحروف لا يعيَّن لها هنا جذر ولا وزن صرفيّ."
+        },
+        "irab": {
+          "tr": "Sükûn üzere mebnîdir. İ‘rabda mahalli yoktur. Ardından gelen حَدِّ kelimesini cer eder.",
+          "ar": "حرف جرّ مبنيّ على السكون لا محلّ له من الإعراب، يجرّ كلمة «حدّ» بعده."
+        }
+      },
+      {
+        "yuzey": "حَدِّ",
+        "esas": "حَدّ",
+        "kok": "حدد",
+        "vezin": "فَعْل",
+        "anlam": {
+          "tr": "sınır, eşik",
+          "ar": "المرتبة التي يبلغها الشيء"
+        },
+        "sarf": {
+          "tr": "Kökteki iki dâl birleşmiştir. Şedde bu iki harfi gösterir. Vezni bulurken bunları ayrı ayrı say.",
+          "ar": "أُدغمت الدالان الأصليّتان فدلّت الشدّة عليهما. وعند الوزن يُراعى أنّهما حرفان."
+        },
+        "irab": {
+          "tr": "إِلَى sebebiyle mecrurdur. Cer alâmeti şeddeli dâl üzerindeki kesredir. Sonraki isme muzâftır.",
+          "ar": "اسم مجرور بـ«إلى» وعلامة جرّه الكسرة الظاهرة على الدال المشدّدة. وهو مضاف."
+        }
+      },
+      {
+        "yuzey": "التَّوَاتُرِ",
+        "esas": "تَوَاتُر",
+        "kok": "وتر",
+        "vezin": "تَفَاعُل",
+        "anlam": {
+          "tr": "tevâtür, burada bir nakil derecesi",
+          "ar": "تتابع النقل على وجه مخصوص هنا"
+        },
+        "sarf": {
+          "tr": "تَوَاتَرَ fiilinin mastarıdır. Kökün ilk harfi vâvdır. Başta görülen şedde, ال takısındaki lâmın tâ harfine katılmasından gelir.",
+          "ar": "مصدر تَوَاتَرَ، وأوّل حروف الجذر الواو. وتشديد التاء في «التواتر» ناتج عن إدغام لام التعريف فيها."
+        },
+        "irab": {
+          "tr": "Tamlamanın ikinci ismidir. Muzâfun ileyh olduğu için mecrurdur. Cer alâmeti râ üzerindeki kesredir.",
+          "ar": "مضاف إليه مجرور وعلامة جرّه الكسرة الظاهرة على الراء."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "إِلَى",
+        "yer": 0,
+        "gorev": {
+          "tr": "Ulaşılacak sınırı gösterir. Edat ve tamlama, asıl metindeki يَنْتَهِي fiiline bağlanır.",
+          "ar": "تدلّ على انتهاء الغاية، ويتعلّق الجارّ والمجرور بالفعل «ينتهي» في أصل النصّ."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "Gazzâlî’nin cümlesinde parçanın önünde لَا يَنْتَهِي bulunur. Parça tek başına bir eşik gösterir. Öncesiyle birlikte okunduğunda haber-i vâhidin bu bahiste tevâtür eşiğine ulaşmayan haber için kullanıldığı anlaşılır.",
+      "ar": "يسبق المقطع في كلام الغزالي «لا ينتهي». يحدّد المقطع وحده الغاية. وبقراءة ما قبله يتبيّن أنّ خبر الواحد في هذا الموضع هو الخبر الذي لا يبلغ حدّ التواتر."
+    }
+  }
+]

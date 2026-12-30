@@ -1,0 +1,154 @@
+.dialog-inner.archive-editor {
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  max-block-size: min(calc(88dvh - 2px), 848px);
+}
+
+.archive-editor .dialog-body {
+  min-block-size: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.archive-editor .dialog-footer {
+  flex-wrap: wrap;
+}
+
+.archive-editor .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  align-content: start;
+}
+
+.archive-editor .form-wide {
+  grid-column: 1 / -1;
+}
+
+.archive-editor .form-field {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+  align-content: start;
+}
+
+.archive-editor .form-field > span,
+.archive-editor legend {
+  font-size: 0.84rem;
+  font-weight: 620;
+}
+
+.archive-editor .form-field > :is(input, select, textarea) {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.45rem;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid #c8d4e4;
+  border-radius: 0.5rem;
+  background: var(--field, #fff);
+  color: inherit;
+}
+
+.archive-editor .form-field > textarea {
+  min-height: 4.25rem;
+  resize: vertical;
+}
+
+.archive-editor .form-field > select:disabled {
+  opacity: 0.72;
+}
+
+.archive-editor .field-note {
+  margin: 0;
+  color: var(--muted-ink, #526176);
+  font-size: 0.81rem;
+}
+
+.archive-editor .form-error {
+  flex: 0 0 100%;
+  padding: 0.5rem 0.65rem;
+  margin: 0;
+  border: 1px solid #ecd2c9;
+  border-radius: 0.5rem;
+  background: #faf0ed;
+  color: #793629;
+  font-size: 0.85rem;
+}
+
+.dialog-inner .form-record-picker,
+.dialog-inner .form-repeat-row,
+.dialog-inner .form-repeat-list {
+  display: grid;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.dialog-inner .form-record-picker {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dialog-inner .form-picker-status {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.dialog-inner .form-section {
+  min-width: 0;
+  margin: 0;
+  padding: 0.5rem 0.75rem 0.75rem;
+  border: 1px solid var(--line, #d7dee8);
+  border-radius: 0.65rem;
+}
+
+.dialog-inner .form-section > legend {
+  padding-inline: 0.25rem;
+}
+
+.dialog-inner .form-repeat-list:not(:empty) {
+  margin-block-end: 0.65rem;
+}
+
+.dialog-inner .form-name-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border, #d1d9e4);
+}
+
+.dialog-inner .form-name-row > button {
+  justify-self: start;
+}
+
+.dialog-inner .form-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-block-start: 0.6rem;
+}
+
+.dialog-inner .form-check {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.dialog-inner .form-check input {
+  inline-size: auto;
+  min-block-size: auto;
+}
+
+.dialog-inner .form-subject {
+  overflow-wrap: anywhere;
+}
+
+.dialog-inner .form-field[hidden],
+.dialog-inner .form-error[hidden],
+.dialog-inner .field-note[hidden] {
+  display: none;
+}
+
+@media (max-width: 35rem) {
+  .archive-editor .form-grid,
+  .dialog-inner .form-record-picker,
+  .dialog-inner .form-name-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

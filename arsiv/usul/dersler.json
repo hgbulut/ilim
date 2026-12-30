@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "soru",
+    "duzey": "Başlangıç",
+    "baslik": "Fıkıh neyi sorar?",
+    "kavramlar": [
+      "fikih",
+      "usul"
+    ],
+    "pasajlar": [
+      "B01",
+      "B03"
+    ],
+    "amac": "Bir sorunun belirli bir davranışla mı, ona dair karar verme yöntemiyle mi ilgili olduğunu ayırt et.",
+    "anlatim": [
+      "Bir arkadaşın “Abdestim geçerli mi?” diye soruyor. Önce ne yaptığını öğrenmen gerekir. Burada incelenen şey belli bir davranış. Bu davranış hakkındaki dinî değerlendirmeye hüküm diyoruz. Bu tür hükümler fıkhın konusudur.",
+      "Şimdi soruyu değiştir. Bir metinde geçen buyruğun zorunluluk bildirdiğini nasıl anlarız? Aynı yöntem başka bir metne de uygulanabilir. İşte bu tür genel kuralları fıkıh usulünde araştırırız.",
+      "Arapça bilmiyorsan önce Türkçe karşılığı oku. Aşağıdaki ilk metinde “ef‘âl” fiiller, ikinci metinde “edille” dayanaklar demek. Bir sözcüğü tanımak bile yazarın hangi düzeyde konuştuğunu anlamaya yardım eder."
+    ],
+    "gorev": "“Bir metin ne zaman genel bir kural bildirir?” ve “Bu işlem geçerli mi?” sorularını kendi cümlelerinle karşılaştır.",
+    "soru": "Hangi soru doğrudan fıkıh usulünün yöntemini araştırır?",
+    "secenekler": [
+      {
+        "metin": "Bu alışveriş geçerli mi?",
+        "dogru": false,
+        "gerekce": "Burada belirli bir işlemin sonucu soruluyor. Yöntemin başka işlemlere de uygulanabilmesini düşün."
+      },
+      {
+        "metin": "Bir emir hangi koşullarda zorunluluk gösterir?",
+        "dogru": true,
+        "gerekce": "Bu soru birden fazla metne uygulanabilecek genel bir yorum kuralını araştırıyor."
+      },
+      {
+        "metin": "Bu kitabı kim yazmış?",
+        "dogru": false,
+        "gerekce": "Yazarı tespit etmek kaynak çalışmasıdır. Yöntem sorusunda metinden sonuca nasıl gidileceğini arıyoruz."
+      }
+    ],
+    "ar": {
+      "baslik": "عَمَّ يَبْحَثُ الْفِقْهُ؟",
+      "amac": "ميّز بين السؤال عن فعلٍ معيّن والسؤال عن طريقة معرفة حكمه.",
+      "anlatim": [
+        "يسألك صديق «هل يصحّ وضوئي؟». تحتاج أوّلًا إلى معرفة ما فعل. نبحث هنا في فعل معيّن، ونسمّي ما يقرّره الشرع في شأن هذا الفعل حكمًا. ومثل هذه الأحكام موضوع الفقه.",
+        "غيّر السؤال الآن. كيف نعرف أنّ الأمر الوارد في نصّ يدلّ على الوجوب؟ يمكن تطبيق الطريقة نفسها على نصّ آخر. ندرس مثل هذه القواعد العامّة في أصول الفقه.",
+        "إن كنت مبتدئًا في العربيّة فاقرأ المعنى التركي أوّلًا. تجد في النصّ الأوّل كلمة «أفعال»، وفي الثاني كلمة «أدلّة». وقد تساعدك معرفة كلمة واحدة على تمييز مستوى البحث عند المؤلّف."
+      ],
+      "gorev": "قارن بأسلوبك بين سؤالين. متى يفيد النصّ قاعدةً عامّة؟ وهل يصحّ هذا التصرّف؟",
+      "soru": "أيّ سؤال يتناول مباشرةً منهج أصول الفقه؟",
+      "secenekler": [
+        {
+          "metin": "هل يصحّ هذا البيع؟",
+          "gerekce": "السؤال هنا عن نتيجة تصرّف معيّن. فكّر في طريقة يمكن تطبيقها على تصرّفات أخرى."
+        },
+        {
+          "metin": "متى يدلّ الأمر على الوجوب؟",
+          "gerekce": "هذا بحث عن قاعدة عامّة في التفسير يمكن تطبيقها على نصوص متعدّدة."
+        },
+        {
+          "metin": "مَن ألّف هذا الكتاب؟",
+          "gerekce": "تعيين المؤلّف من دراسة المصدر. أمّا سؤال المنهج فيبحث في طريقة الوصول من النصّ إلى النتيجة."
+        }
+      ]
+    },
+    "okuma": {
+      "pasaj": "B01",
+      "ibare": "لِأَفْعَالِ الْمُكَلَّفِينَ",
+      "anlam": "Mükelleflerin fiillerine",
+      "kelimeler": [
+        {
+          "ar": "لِـ",
+          "tr": "…e, …a"
+        },
+        {
+          "ar": "أَفْعَال",
+          "tr": "fiiller"
+        },
+        {
+          "ar": "الْمُكَلَّفِينَ",
+          "tr": "mükelleflerin"
+        }
+      ],
+      "not": "“Ef‘âl” fiil kelimesinin çoğuludur. İkinci isim, bu fiillerin kime ait olduğunu bildirir.",
+      "ar_not": "«أفعال» جمع «فعل». ويبيّن المضاف إليه أصحاب هذه الأفعال."
+    }
+  },
+  {
+    "id": "dayanak",
+    "duzey": "Başlangıç",
+    "baslik": "Dayanaktan hükme",
+    "kavramlar": [
+      "delil",
+      "hukum"
+    ],
+    "pasajlar": [
+      "A01",
+      "B07",
+      "B21"
+    ],
+    "amac": "Bir metni, onu yorumlama biçimini ve ulaşılan sonucu birbirinden ayır.",
+    "anlatim": [
+      "Bir defterde üç satır aç. İlkine yazarın dayandığı ifadeyi, ikincisine bu ifadeyi nasıl anladığını, üçüncüsüne ulaştığı sonucu yaz. Böylece bir alıntı ile okurun eklediği yorumu karıştırmazsın.",
+      "Örnek için hayalî bir kütüphane kuralı kullanalım. “Ödünç aldığın kitabı cuma günü getir.” Yazılı cümle dayanağımız. Görevlinin bunu bir zorunluluk olarak söylediğini düşünmek bir yorum. Kitabı cuma günü getirmem gerektiği ise vardığım sonuç.",
+      "Dinî metinlerde hüküm kelimesinin teknik kullanımı yazara göre değişebilir. Gazzâlî hitaptan, yani kişiye yönelen bildirimden hareket ediyor. İbn Kudâme ise böyle bir bildirimde hangi tür talepler bulunabileceğini ayırıyor. Defter örneği sadece okuma alıştırmasıdır."
+    ],
+    "gorev": "Birinci satırdaki metni aynen aktar. Yorum satırına isteğin zorunlu olup olmadığını hangi işaretten anladığını yaz.",
+    "soru": "Kütüphane örneğinde hangi cümle yorum basamağındadır?",
+    "secenekler": [
+      {
+        "metin": "“Ödünç aldığın kitabı cuma günü getir.”",
+        "dogru": false,
+        "gerekce": "Bu, örnekteki ilk satırın aynısı. Henüz talebin gücü hakkında bir yorum yapmadık."
+      },
+      {
+        "metin": "Kitabı cuma günü getirmem gerekiyor.",
+        "dogru": false,
+        "gerekce": "Bu üçüncü satırdaki sonuç. Sonuca götüren yorumu ara."
+      },
+      {
+        "metin": "Görevlinin kullandığı emir burada bağlayıcı bir istek bildiriyor.",
+        "dogru": true,
+        "gerekce": "Bu cümle emrin nasıl anlaşıldığını söylüyor. Metin ile sonuç arasındaki adımı görünür kılıyor."
+      }
+    ],
+    "ar": {
+      "baslik": "مِنَ الدَّلِيلِ إِلَى الْحُكْمِ",
+      "amac": "ميّز بين النصّ وطريقة فهمه والنتيجة المستنبطة منه.",
+      "anlatim": [
+        "خصّص ثلاثة أسطر في دفترك. اكتب في الأوّل العبارة التي استند إليها المؤلّف، وفي الثاني كيف فهمها، وفي الثالث النتيجة التي وصل إليها. هكذا تميّز بين المنقول وتفسير القارئ.",
+        "لنأخذ مثالًا متخيّلًا من نظام المكتبة. «أَعِدْ يومَ الجمعةِ الكتابَ الذي استعرتَه». الجملة المكتوبة هي المستند. وفهمُ كلام الموظّف على أنّه إلزامٌ تفسيرٌ. وأمّا لزوم إعادة الكتاب يوم الجمعة فهو النتيجة.",
+        "قد يختلف المعنى الاصطلاحي للحكم في النصوص الشرعيّة من مؤلّف إلى آخر. ينطلق الغزالي من الخطاب، أي الكلام الموجّه إلى الشخص، ويميّز ابن قدامة أنواع الطلب في الخطاب. ومثال الدفتر تدريب على القراءة فقط."
+      ],
+      "gorev": "انقل النصّ في السطر الأوّل كما هو. وفي سطر التفسير اكتب القرينة التي عرفت منها هل الطلب ملزم أم لا.",
+      "soru": "أيّ جملة تمثّل مرحلة التفسير في مثال المكتبة؟",
+      "secenekler": [
+        {
+          "metin": "«أَعِدْ يومَ الجمعةِ الكتابَ الذي استعرتَه».",
+          "gerekce": "هذا نصّ السطر الأوّل. لم نفسّر بعدُ قوّة الطلب."
+        },
+        {
+          "metin": "يلزمني ردّ الكتاب يوم الجمعة.",
+          "gerekce": "هذه نتيجة السطر الثالث. ابحث عن التفسير الذي أدّى إليها."
+        },
+        {
+          "metin": "صيغة الأمر التي استعملها الموظّف تفيد طلبًا ملزمًا هنا.",
+          "gerekce": "تبيّن الجملة كيف فُهم الأمر، فتظهر الخطوة التي تصل النصّ بالنتيجة."
+        }
+      ]
+    },
+    "okuma": {
+      "pasaj": "B07",
+      "ibare": "خِطَابِ الشَّرْعِ",
+      "anlam": "Şer‘in hitabı",
+      "kelimeler": [
+        {
+          "ar": "خِطَاب",
+          "tr": "hitap"
+        },
+        {
+          "ar": "الشَّرْع",
+          "tr": "şer‘, dinî hükümlerin kaynağı"
+        },
+        {
+          "ar": "عِنْدَنَا",
+          "tr": "bize göre"
+        }
+      ],
+      "not": "Tamlamayı Türkçeye aktarırken ikinci isimden başla. İlk kelimenin sonundaki kesre, asıl metinde önceki “an” edatına bağlıdır.",
+      "ar_not": "ابدأ في الترجمة التركيّة بالمضاف إليه. وجرُّ «خطاب» هنا بسبب «عن» في النصّ."
+    }
+  },
+  {
+    "id": "terim",
+    "duzey": "Başlangıç",
+    "baslik": "Farz ve vâcip hep aynı mı?",
+    "kavramlar": [
+      "farz",
+      "vacip"
+    ],
+    "pasajlar": [
+      "B06",
+      "B08",
+      "B04",
+      "B05",
+      "B09"
+    ],
+    "amac": "Aynı kelimeyi iki eserde okurken önce yazarın kendi tarifine dön.",
+    "anlatim": [
+      "İlk sorumuz davranışın bağlayıcı olup olmadığı. İkinci sorumuz bunu bildiren dayanağın ne kadar kesin olduğu. Kesin bilgi verene kat‘î, bir ihtimali ağır bastırana zannî denir. Bu iki sorunun cevabını ayrı yaz.",
+      "Serahsî farz ve vâcibi ayırırken ikisini de bağlayıcı sayar. Ayrım delilin kesinliğiyle ilgilidir. Gazzâlî bu iki kelimeyi eş anlamlı kullanır. Onun cümlesinde “vâcip” görmek, delilin kesin olmadığı sonucunu vermez.",
+      "İbn Kudâme iki rivayeti peş peşe kaydeder. İlkinde iki terim eşit, ikincisinde farz daha güçlüdür. Rivayet burada bir ilmî çevrede aktarılmış görüş anlamında kullanılıyor. İki satırdan birini silersen tartışmayı kaybedersin."
+    ],
+    "gorev": "Bir kâğıda üç müellifin adını yaz. Her birinin yanında “ayırıyor”, “eş anlamlı kullanıyor” veya “iki rivayeti aktarıyor” ifadelerinden uygun olanı belirt.",
+    "soru": "Bir kitapta “vâcip” kelimesini gördüğünde ilk yapman gereken nedir?",
+    "secenekler": [
+      {
+        "metin": "Yazarın farz ile vâcip ilişkisini nasıl tarif ettiğine bakmak.",
+        "dogru": true,
+        "gerekce": "Yazarın kendi tarifini bulunca kelimeden hangi sonuçları çıkarabileceğini de belirleyebilirsin."
+      },
+      {
+        "metin": "Delilin kesin olmadığını hemen kaydetmek.",
+        "dogru": false,
+        "gerekce": "Bu okuma Serahsî’deki ayırıma dayanıyor. Gazzâlî aynı kelimeyle bu ayrımı bildirmiyor."
+      },
+      {
+        "metin": "İşi yapmanın isteğe bağlı olduğunu düşünmek.",
+        "dogru": false,
+        "gerekce": "İncelediğimiz kullanımlarda vâcip bağlayıcıdır. Delilin derecesi ile bağlayıcılık ayrı sorulardır."
+      }
+    ],
+    "ar": {
+      "baslik": "هَلِ الْفَرْضُ وَالْوَاجِبُ بِمَعْنًى وَاحِدٍ دَائِمًا؟",
+      "amac": "عند قراءة اللفظ نفسه في كتابين ارجع أوّلًا إلى تعريف كلّ مؤلّف.",
+      "anlatim": [
+        "نسأل أوّلًا هل الفعل لازم؟ ثم نسأل ما درجة ثبوت ذلك بالدليل؟ ما يفيد اليقين يُوصف بالقطعيّ، وما يرجّح أحد الاحتمالين يُوصف بالظنّيّ. اكتب جواب كلّ سؤال على حدة.",
+        "يفرّق السرخسي بين الفرض والواجب ويرى لزومهما معًا. ووجه الفرق عنده قطعيّة الدليل. ويستعمل الغزالي اللفظين بمعنًى واحد، فلا يُفهم من كلمة «واجب» وحدها في كلامه أنّ الدليل ظنّيّ.",
+        "يذكر ابن قدامة روايتين متتاليتين. في الأولى يتساوى اللفظان، وفي الثانية الفرض آكد. والرواية هنا قولٌ منقول في مدرسة فقهيّة. لو حذفت إحداهما لضاع وجه الخلاف."
+      ],
+      "gorev": "اكتب أسماء المؤلّفين الثلاثة. واكتب بجوار كلّ اسم ما يناسبه من العبارات «يفرّق بينهما» أو «يستعملهما بمعنًى واحد» أو «ينقل روايتين».",
+      "soru": "ماذا تفعل أوّلًا حين تجد كلمة «واجب» في كتاب؟",
+      "secenekler": [
+        {
+          "metin": "أنظر كيف يحدّد المؤلّف علاقة الفرض بالواجب.",
+          "gerekce": "إذا عرفت اصطلاح المؤلّف عرفت ما يمكنك استنتاجه من اللفظ."
+        },
+        {
+          "metin": "أسجّل فورًا أنّ الدليل غير قطعيّ.",
+          "gerekce": "هذه قراءة مبنيّة على تفريق السرخسي. ولا يدلّ اللفظ عند الغزالي على هذا التفريق."
+        },
+        {
+          "metin": "أظنّ أنّ الفعل متروك لاختياري.",
+          "gerekce": "الواجب ملزم في الاستعمالات المدروسة. ودرجة الدليل والإلزام مسألتان."
+        }
+      ]
+    },
+    "okuma": {
+      "pasaj": "B04",
+      "ibare": "لَا فَرْقَ عِنْدَنَا بَيْنَهُمَا",
+      "anlam": "Bize göre ikisi arasında fark yoktur.",
+      "kelimeler": [
+        {
+          "ar": "لَا فَرْقَ",
+          "tr": "fark yok"
+        },
+        {
+          "ar": "عِنْدَنَا",
+          "tr": "bize göre"
+        },
+        {
+          "ar": "بَيْنَهُمَا",
+          "tr": "ikisi arasında"
+        }
+      ],
+      "not": "“Hümâ” iki şeye döner. Önce hangi iki terimin karşılaştırıldığını bul.",
+      "ar_not": "تعود «هما» على اثنين. عيّن أوّلًا المصطلحَين المتقابِلَين."
+    }
+  },
+  {
+    "id": "gecerlilik",
+    "duzey": "Metin okuma",
+    "baslik": "Bir ibadet ne zaman yeterli sayılır?",
+    "kavramlar": [
+      "sihhat",
+      "niyet"
+    ],
+    "pasajlar": [
+      "B13",
+      "B14",
+      "A09",
+      "A10",
+      "A11"
+    ],
+    "amac": "Geçerlilik ölçüsü, şart ve ihtilaf gerekçesini ayır.",
+    "anlatim": [
+      "Sıhhat, bir ibadet veya işlemin geçerli sayılmasıdır. Bir şey gerçekleşmeden işlemi geçerli sayamıyorsak o şeye burada şart diyoruz. Niyet ise bir davranışa hangi amaçla yöneldiğimizdir.",
+      "Gazzâlî iki ölçü aktarıyor. Birinde yapılan işin dinî bildirime uygunluğu, ötekinde sonradan yerine getirme borcunu kaldırıp kaldırmadığı soruluyor. İki ölçü aynı örnekte farklı sonuçlar verebilir.",
+      "Şimdi abdestte niyet örneğine geç. Şâfiî yeterlilik için niyet arıyor. Serahsî bu şartı eklemenin metne ne kattığını inceliyor. İbn Rüşd ise ibadet ve temizlik yönlerinin farklı değerlendirilmesini ihtilafın sebebi olarak anlatıyor. Üçüncü metnin görevi farklı."
+    ],
+    "gorev": "Şâfiî’nin ibaresinde “illâ” kelimesini bul. “Ancak ... ile” diye okuyunca şartın ne olduğunu söyle. Ardından İbn Rüşd’ün açıklamasının kime ait hangi görüşü anlattığını düşün.",
+    "soru": "İbn Rüşd’ün ihtilaf açıklamasını nasıl kaydedersin?",
+    "secenekler": [
+      {
+        "metin": "İki görüşten hangisini seçtiğini kesin olarak bildiriyor.",
+        "dogru": false,
+        "gerekce": "İhtilafı açıklamakla görüş seçmek farklıdır. Tercih için açık bir ifade aramalısın."
+      },
+      {
+        "metin": "Abdestin iki yönünün ihtilafa etkisini açıklıyor.",
+        "dogru": true,
+        "gerekce": "Bu metin iki görüşün niçin ayrılabildiğini anlamaya yardım ediyor. Kişisel tercih konusunda ilâve delil gerekir."
+      },
+      {
+        "metin": "Tüm fakihlerin aynı şartta birleştiğini söylüyor.",
+        "dogru": false,
+        "gerekce": "İhtilafın sebebinin anlatılması, önce iki farklı okumanın kaydedilmesini gerektiriyor."
+      }
+    ],
+    "ar": {
+      "baslik": "مَتَى تُجْزِئُ الْعِبَادَةُ؟",
+      "amac": "ميّز بين معيار الصحّة والشرط وسبب الاختلاف.",
+      "anlatim": [
+        "الصحّة وصفٌ للعبادة أو المعاملة المعتبرة شرعًا. وما تتوقّف عليه صحّة العمل نسمّيه هنا شرطًا. والنيّة تتعلّق بالقصد الذي نتوجّه به إلى الفعل.",
+        "ينقل الغزالي معيارين. في الأوّل نسأل عن موافقة العمل للشرع، وفي الثاني نسأل هل يُسقط العمل وجوب القضاء؟ وقد تختلف النتيجة بحسب المعيار في المثال نفسه.",
+        "انتقل إلى النيّة في الوضوء. يشترط الشافعي النيّة للإجزاء. وينظر السرخسي فيما يزيده هذا الشرط على النصّ. ويبيّن ابن رشد أثر الاختلاف في النظر إلى جهتَي العبادة والنظافة في الوضوء. للنصّ الثالث وظيفة أخرى."
+      ],
+      "gorev": "ابحث عن «إلّا» في عبارة الشافعي. ما الشرط الذي تدلّ عليه هنا؟ ثم تأمّل الآراء التي يشرح ابن رشد أسبابها وأصحاب تلك الآراء.",
+      "soru": "كيف تسجّل تفسير ابن رشد للخلاف؟",
+      "secenekler": [
+        {
+          "metin": "يصرّح قطعًا باختيار أحد القولين.",
+          "gerekce": "شرح الخلاف واختيار قولٍ أمران. ابحث عن تصريح بالاختيار."
+        },
+        {
+          "metin": "يشرح أثر جهتَي الوضوء في الاختلاف.",
+          "gerekce": "يوضح النصّ سبب اختلاف النظرين. وإثبات اختياره الشخصي يحتاج إلى دليل آخر."
+        },
+        {
+          "metin": "يخبر باتفاق جميع الفقهاء على شرط واحد.",
+          "gerekce": "شرح سبب الخلاف يقتضي أوّلًا تسجيل قراءتين مختلفتين."
+        }
+      ]
+    },
+    "okuma": {
+      "pasaj": "A09",
+      "ibare": "وَلَا يُجْزِئُ الْوُضُوءُ إِلَّا بِنِيَّةٍ",
+      "anlam": "Abdest ancak niyetle yeterli olur.",
+      "kelimeler": [
+        {
+          "ar": "يُجْزِئُ",
+          "tr": "yeterli olur"
+        },
+        {
+          "ar": "الْوُضُوء",
+          "tr": "abdest"
+        },
+        {
+          "ar": "بِنِيَّةٍ",
+          "tr": "niyetle"
+        }
+      ],
+      "not": "“Lâ … illâ” kalıbında önce olumsuzluğu, sonra onu sınırlayan ifadeyi bul. Türkçede “ancak” ile karşılayabilirsin.",
+      "ar_not": "في تركيب «لا … إلّا» لاحظ النفي ثمّ الحصر. حدّد ما جاء بعد «إلّا»."
+    }
+  },
+  {
+    "id": "nakil",
+    "duzey": "Metin okuma",
+    "baslik": "Söz bize nasıl ulaştı, ne anlatıyor?",
+    "kavramlar": [
+      "haber",
+      "delalet"
+    ],
+    "pasajlar": [
+      "B25",
+      "B26",
+      "B10",
+      "A03"
+    ],
+    "amac": "Sübût ile delâlet için iki ayrı araştırma sorusu kur.",
+    "anlatim": [
+      "Bir arkadaşın sana hocanın bir cümlesini aktarıyor. “Hoca gerçekten böyle söyledi mi?” diye sorarsın. Bu, sözün kaynağına aidiyetini yani sübûtunu ilgilendirir. “Peki bu söz hangi durumları kapsıyor?” sorusu ise delâletle ilgilidir.",
+      "Bir haberin çok sayıda bağımsız aktarım yoluyla kesin bilgi sağladığı düzey için tevâtür terimi kullanılır. Gazzâlî burada bu düzeye ulaşmayan haberleri haber-i vâhid başlığında ele alır. Serahsî güvenilir bir kişinin haberine dayanarak davranmakla kesin bilgi sahibi olmayı ayıran görüşü aktarır.",
+      "Sözün kime ait olduğundan emin olmak bütün anlam sorularını çözmez. Serahsî’nin dört yolunda önce metnin açık biçimde ne söylediğini, sonra dolaylı olarak neyi gösterdiğini araştır. Bunlar başka bir çalışmada ayrıntılandırılacak ilk iki duraktır."
+    ],
+    "gorev": "Bir alıntının defterdeki yerini bul. Kaynağına ilişkin bir soru, anlamına ilişkin bir soru yaz. Hangisini cevaplamak için başka aktarımlara bakman gerekir?",
+    "soru": "“Sözün doğru aktarıldığını gördük. Peki istisnalar bu ifadeye giriyor mu?” İkinci soru hangi konudadır?",
+    "secenekler": [
+      {
+        "metin": "Sübût",
+        "dogru": false,
+        "gerekce": "Sübût sözün aidiyetine eğilir. Burada ikinci soru kapsamı araştırıyor."
+      },
+      {
+        "metin": "Râvi kimliği",
+        "dogru": false,
+        "gerekce": "Râvi haberi aktaran kişidir. Sorunun ikinci kısmında kişiyi belirlemeye çalışmıyoruz."
+      },
+      {
+        "metin": "Delâlet",
+        "dogru": true,
+        "gerekce": "Bir ifadenin hangi durumları içine aldığını araştırmak, sözün neyi gösterdiğini incelemektir."
+      }
+    ],
+    "ar": {
+      "baslik": "كَيْفَ وَصَلَنَا الْقَوْلُ وَعَلَامَ يَدُلُّ؟",
+      "amac": "صُغْ سؤالًا عن الثبوت وآخر عن الدلالة.",
+      "anlatim": [
+        "ينقل لك صديق جملة عن المعلّم. تسأل «هل قال المعلّم ذلك فعلًا؟». هذا سؤال عن نسبة القول إلى مصدره، أي عن ثبوته. ثم تسأل «ما الحالات التي يشملها كلامه؟». هذا سؤال عن الدلالة.",
+        "يُستعمل لفظ التواتر لبلوغ الخبر درجةً تفيد اليقين لكثرة طرقه المستقلّة. ويدرج الغزالي هنا ما لم يبلغ هذه الدرجة في خبر الواحد. وينقل السرخسي قولًا يفرّق بين العمل بخبر العدل وحصول اليقين.",
+        "معرفة القائل على وجه اليقين لا تحلّ جميع مشكلات المعنى. ابدأ من طرق السرخسي الأربع بالنظر في عبارة النصّ ثم في إشارته. وسنفصّل هذين الطريقين في دراسة لاحقة."
+      ],
+      "gorev": "حدّد موضع اقتباس في دفترك. اكتب سؤالًا عن مصدره وآخر عن معناه. أيّهما يحتاج إلى مراجعة طرقٍ أخرى للنقل؟",
+      "soru": "«تأكّدنا من صحّة النقل. فهل تدخل الحالات المستثناة في هذه العبارة؟» ما موضوع السؤال الثاني؟",
+      "secenekler": [
+        {
+          "metin": "الثبوت.",
+          "gerekce": "يتناول الثبوت نسبة القول إلى صاحبه. والسؤال الثاني عن الشمول."
+        },
+        {
+          "metin": "هويّة الراوي.",
+          "gerekce": "الراوي ناقل الخبر. ولا يبحث الجزء الثاني في تعيين الشخص."
+        },
+        {
+          "metin": "الدلالة.",
+          "gerekce": "البحث في الحالات التي تشملها العبارة بحثٌ فيما يدلّ عليه الكلام."
+        }
+      ]
+    },
+    "okuma": {
+      "pasaj": "B25",
+      "ibare": "إِلَى حَدِّ التَّوَاتُرِ",
+      "anlam": "Tevâtür sınırına kadar",
+      "kelimeler": [
+        {
+          "ar": "إِلَى",
+          "tr": "…e kadar"
+        },
+        {
+          "ar": "حَدّ",
+          "tr": "sınır"
+        },
+        {
+          "ar": "التَّوَاتُر",
+          "tr": "tevâtür"
+        }
+      ],
+      "not": "“İlâ” bir son nokta bildirir. “Hadd” ile sonraki isim bir tamlama kurar.",
+      "ar_not": "تدلّ «إلى» على انتهاء الغاية، و«حدّ» مضاف إلى «التواتر»."
+    }
+  },
+  {
+    "id": "ittifak",
+    "duzey": "Metin okuma",
+    "baslik": "Görüş birliğinin sınırları",
+    "kavramlar": [
+      "icma",
+      "delil"
+    ],
+    "pasajlar": [
+      "B16",
+      "B17",
+      "B19",
+      "A05"
+    ],
+    "amac": "Bir icmâ iddiasında kapsamı, tespiti ve bağlayıcılığı ayrı ayrı incele.",
+    "anlatim": [
+      "Bir görüşü beş kitapta okudun. Beşi aynı eski metni aktarıyor olabilir. Önce yazarları, zamanı ve hangi meselenin hangi şartlarla ele alındığını yaz. Beş kaydın birbirinden bağımsız olup olmadığını kontrol et.",
+      "İcmâ için kimlerin ittifakının arandığı ve bu ittifakın nasıl ortaya çıktığı önemlidir. Serahsî’nin söz ve fiil ayrımına bak. İbn Kudâme’de ise bir kuşağın tümü hayattayken anlaştığında ayrıca kuşağın sona ermesini beklemenin gerekip gerekmediğini oku.",
+      "Sonra Cüveynî’nin iki sorusunu ayır. Böyle bir birlik gerçekleşebilir mi? Gerçekleştiğinde niçin bağlayıcı bir dayanak sayılır? Birlik iddiasını nakleden kişinin kimliği ile o iddiayı ispat eden veriler ayrı kayıtlardır."
+    ],
+    "gorev": "Bir kaynakta “ittifak ettiler” ifadesini görürsen önce özneyi belirle. Yazar kimleri, hangi dönemi ve tam olarak hangi hükmü kastediyor?",
+    "soru": "Aynı hükmü veren üç kitap buldun. Şimdilik hangi kayıt savunulabilir?",
+    "secenekler": [
+      {
+        "metin": "Bu üç metin aynı sonucu bildiriyor. Kapsam ve muhalif görüşler araştırılacak.",
+        "dogru": true,
+        "gerekce": "Bu kayıt eldeki gözlemle sınırlı. Sonradan gelen bilgilerle sınanabilir."
+      },
+      {
+        "metin": "Hiçbir âlimin itirazı yoktur.",
+        "dogru": false,
+        "gerekce": "Üç metin, incelenmeyen bütün kişilerin nasıl düşündüğünü göstermez."
+      },
+      {
+        "metin": "Üç kaynak bağımsız olduğu için icmâ oluşmuştur.",
+        "dogru": false,
+        "gerekce": "Önce bağımsızlık ve kapsama dair delil gerekir. Kaynak sayısı tek başına yeterli olmaz."
+      }
+    ],
+    "ar": {
+      "baslik": "حُدُودُ الِاتِّفَاقِ",
+      "amac": "افصل بين نطاق دعوى الإجماع وطريقة التحقّق منها وحجّيّة الإجماع.",
+      "anlatim": [
+        "قرأت القول نفسه في خمسة كتب. قد تكون كلّها ناقلةً عن نصّ قديم واحد. دوّن المؤلّفين والزمن والمسألة وشروطها، ثم تحقّق من استقلال النقول بعضها عن بعض.",
+        "من المهمّ معرفة مَن يُعتدّ باتفاقهم وكيف يظهر اتفاقهم. لاحظ تفريق السرخسي بين القول والفعل. واقرأ عند ابن قدامة مسألة انتظار انقضاء العصر بعد حصول الاتفاق في حياة أهله.",
+        "ميّز بعد ذلك بين سؤالَي الجويني. هل يمكن وقوع هذا الاتفاق؟ وإذا وقع فلِمَ يكون حجّة ملزمة؟ سجّل هويّة ناقل الدعوى والأدلّة التي تثبتها في موضعين مستقلّين."
+      ],
+      "gorev": "إذا وجدت «اتّفقوا» فعيّن الفاعل أوّلًا. مَن يقصد المؤلّف؟ وفي أيّ عصر؟ وعلى أيّ حكم بالتحديد؟",
+      "soru": "وجدت ثلاثة كتب تقرّر حكمًا واحدًا. أيّ تسجيل يمكن الدفاع عنه الآن؟",
+      "secenekler": [
+        {
+          "metin": "تقرّر النصوص الثلاثة نتيجة واحدة، وسأبحث نطاقها والأقوال المخالفة.",
+          "gerekce": "يقتصر هذا التسجيل على ما لوحظ، ويمكن اختباره بما يظهر بعد ذلك."
+        },
+        {
+          "metin": "لا يعترض أيّ عالم.",
+          "gerekce": "لا تكشف النصوص الثلاثة آراء كلّ من لم تدرس أقوالهم."
+        },
+        {
+          "metin": "تحقّق الإجماع لاستقلال المصادر الثلاثة.",
+          "gerekce": "يجب إثبات الاستقلال والنطاق أوّلًا. ولا يكفي عدد المصادر وحده."
+        }
+      ]
+    },
+    "okuma": {
+      "pasaj": "B19",
+      "ibare": "وَالْحُجَّةُ فِي اتِّفَاقِهِمْ",
+      "anlam": "Dayanak onların ittifakındadır.",
+      "kelimeler": [
+        {
+          "ar": "الْحُجَّة",
+          "tr": "dayanak"
+        },
+        {
+          "ar": "فِي",
+          "tr": "içinde, …de"
+        },
+        {
+          "ar": "اتِّفَاقِهِمْ",
+          "tr": "onların ittifakı"
+        }
+      ],
+      "not": "“Hüm” eki bir gruba döner. Kimlerin kastedildiğini pasajın bağlamından araştır.",
+      "ar_not": "يعود الضمير «هم» على جماعة. ارجع إلى السياق لتعرف مَن هم."
+    }
+  },
+  {
+    "id": "karsilastirma",
+    "duzey": "Mukayese",
+    "baslik": "Kıyas ve içtihadın sınırı",
+    "kavramlar": [
+      "kiyas",
+      "ictihad"
+    ],
+    "pasajlar": [
+      "B27",
+      "A06",
+      "B15",
+      "B22",
+      "B24",
+      "A07"
+    ],
+    "amac": "Bir kavramın başka bir kavramla eş anlamlı mı, yoksa ondan daha geniş mi kullanıldığını ayırt et.",
+    "anlatim": [
+      "Bir olayın hükmünü biliyoruz ve karşımıza yeni bir olay çıkıyor. İlk olay asıl, yenisi fer‘ diye adlandırılır. Hükmün dayandırıldığı ortak vasfa illet denir. Kıyas yaparken hangi hükmün hangi gerekçeyle yeni olaya bağlandığını göstermek gerekir.",
+      "Şâfiî’nin er-Risâle’deki cevabında kıyas ve içtihat aynı anlam için kullanılan iki addır. Gazzâlî ve İbn Kudâme ise bir metindeki genel ifadelerin kapsamını araştırmayı örnek verir. Bu çaba içtihattır ve iki olay arasında kıyas kurmayı gerektirmeyebilir.",
+      "İbn Hazm başka bir soru soruyor. Kıyası hükme ulaşmanın bir yolu saymak doğru mu? Olumsuz cevap verirken kendi itirazının da ispat istediğini belirtiyor. Böylece terimin tanımı, kapsamı ve geçerliliği üç ayrı araştırma konusu oluyor."
+    ],
+    "gorev": "Şâfiî ve Gazzâlî’nin cümlelerini yan yana oku. İkinci cümledeki “e‘amm” kelimesi “daha genel” demek. Hangi kavram ötekini içine alıyor?",
+    "soru": "Gazzâlî’nin içtihadı kıyastan daha geniş tutmasını hangi örnek açıklar?",
+    "secenekler": [
+      {
+        "metin": "Eski bir olayın hükmünü ortak gerekçeyle yeni bir olaya bağlamak.",
+        "dogru": false,
+        "gerekce": "Bu örnek kıyasın kendisine aittir. Kıyas gerektirmeyen bir inceleme arıyoruz."
+      },
+      {
+        "metin": "Genel bir ifadenin kimleri kapsadığını araştırmak.",
+        "dogru": true,
+        "gerekce": "Bu araştırma iki olay arasında karşılaştırma kurmadan yürütülebilir. İbn Kudâme de bu örneğe başvurur."
+      },
+      {
+        "metin": "Bir müellifin adının iki farklı yazımını bulmak.",
+        "dogru": false,
+        "gerekce": "Bu, kaynak ve kimlik tespitidir. Örneğin hükmü anlama çabasını göstermesi gerekiyor."
+      }
+    ],
+    "ar": {
+      "baslik": "حُدُودُ الْقِيَاسِ وَالِاجْتِهَادِ",
+      "amac": "ميّز بين الترادف وكون أحد المفهومين أعمّ من الآخر.",
+      "anlatim": [
+        "نعرف حكم واقعة ثم تعرض واقعة جديدة. نسمّي الأولى أصلًا والجديدة فرعًا، والوصف الجامع الذي يُناط به الحكم علّةً. وعند القياس نبيّن الحكم الذي رُبط بالواقعة الجديدة وسبب ذلك الربط.",
+        "في جواب الشافعي في الرسالة القياس والاجتهاد اسمان لمعنًى واحد. ويمثّل الغزالي وابن قدامة بالنظر في عموم الألفاظ. فهذا اجتهاد وقد لا يحتاج إلى قياس واقعة على أخرى.",
+        "يسأل ابن حزم سؤالًا آخر. هل يصحّ اعتبار القياس طريقًا لمعرفة الحكم؟ وحين ينفي ذلك يقرّر أنّ اعتراضه يحتاج أيضًا إلى برهان. وهكذا نميّز تعريف المصطلح ونطاقه وحجّيّته."
+      ],
+      "gorev": "اقرأ عبارتي الشافعي والغزالي معًا. كلمة «أعمّ» في الثانية تعني أوسع شمولًا. أيّ المفهومين يشمل الآخر؟",
+      "soru": "أيّ مثال يوضّح سبب اعتبار الغزالي الاجتهاد أعمّ من القياس؟",
+      "secenekler": [
+        {
+          "metin": "إلحاق واقعة جديدة بأخرى سابقة في الحكم لعلّة مشتركة.",
+          "gerekce": "هذا مثال للقياس نفسه. نبحث عن نظر لا يحتاج إلى القياس."
+        },
+        {
+          "metin": "البحث عمّن يشملهم لفظ عامّ.",
+          "gerekce": "يمكن هذا البحث من غير قياس واقعة على أخرى. ويستعمل ابن قدامة هذا المثال أيضًا."
+        },
+        {
+          "metin": "العثور على طريقتين لكتابة اسم مؤلّف.",
+          "gerekce": "هذا من تحقيق المصدر والهويّة. والمطلوب مثال للاجتهاد في فهم الحكم."
+        }
+      ]
+    },
+    "okuma": {
+      "pasaj": "B27",
+      "ibare": "حَمْلُ فَرْعٍ عَلَى أَصْلٍ",
+      "anlam": "Fer‘i asla bağlama",
+      "kelimeler": [
+        {
+          "ar": "حَمْل",
+          "tr": "bağlama, taşıma"
+        },
+        {
+          "ar": "فَرْع",
+          "tr": "yeni olay"
+        },
+        {
+          "ar": "أَصْل",
+          "tr": "esas alınan olay"
+        }
+      ],
+      "not": "“Haml” bir mastardır. “Alâ”dan sonra gelen kelime hangi olayın esas alındığını gösterir.",
+      "ar_not": "«حمل» مصدر. والاسم بعد «على» يبيّن الأصل الذي يُلحق به الفرع."
+    }
+  },
+  {
+    "id": "degisim",
+    "duzey": "Mukayese",
+    "baslik": "Sonraki metin neyi değiştiriyor?",
+    "kavramlar": [
+      "nesih",
+      "niyet"
+    ],
+    "pasajlar": [
+      "B20",
+      "B12",
+      "A04",
+      "A12",
+      "A10"
+    ],
+    "amac": "İki usul tarifinin somut bir şart tartışmasına nasıl bağlandığını izle ve kaynak konumunu denetle.",
+    "anlatim": [
+      "Önceki bir hükmün daha sonraki dinî bir bildirimle sona ermesine nesih denir. Serahsî hükmün süresinin açıklanmasını, Gazzâlî onun kaldırılmasını öne çıkarır. Önce iki tarifin neye bakarak kurulduğunu belirle.",
+      "Bir metin başka bir metnin saymadığı bir şart getirirse ne olur? Bu soruya “nassa ziyade” başlığı altında rastlarsın. Serahsî’nin incelediği örnek ile Zencânî’nin aktardığı kendi çevresinin yaklaşımını karşılaştır. Sonra Serahsî’nin abdestte niyet şartını hangi gerekçeyle tartıştığına dön.",
+      "Bir yorum farkı tespit etmek ile bir hükmün kaldırıldığını ispat etmek farklı işlerdir. Ayrıca burada Zencânî’nin sayfası iki dijital konuma yönlendiriliyor. Metin karşılaştırmasını ve basılı sayfanın doğrulanmasını ayrı adımlar olarak kaydet."
+    ],
+    "gorev": "Zencânî’nin A12 kaydını aç. Dijital sıra ile ters sorgunun döndürdüğü sırayı karşılaştır. Henüz kesinleşmeyen bilgiyi bir cümleyle yaz.",
+    "soru": "Zencânî pasajının sayfa eşleştirmesi çeliştiğinde nasıl ilerlersin?",
+    "secenekler": [
+      {
+        "metin": "Dijital sırayı doğrudan basılı sayfa olarak alırım.",
+        "dogru": false,
+        "gerekce": "Dosya sırası, dijital metin sırası ve basılı sayfa ayrı sayılardır. Aynı değeri taşımak zorunda değiller."
+      },
+      {
+        "metin": "İki metnin farklı olmasıyla neshin gerçekleştiğini kabul ederim.",
+        "dogru": false,
+        "gerekce": "Konum uyuşmazlığı bibliyografik bir sorudur. Bir nesih iddiasına delil olamaz."
+      },
+      {
+        "metin": "İki konumu korur, baskıyı ve taramayı kontrol etmeden sayfayı kesinleştirmem.",
+        "dogru": true,
+        "gerekce": "Kaynak konumunu sınarken metindeki görüşü incelemeye devam edebilirsin. Kesin atıf için sayfa kontrolü açık kalır."
+      }
+    ],
+    "ar": {
+      "baslik": "مَاذَا يُغَيِّرُ النَّصُّ الْمُتَأَخِّرُ؟",
+      "amac": "تتبّع صلة تعريفين أصوليّين بخلاف في شرط معيّن، وتحقّق من موضع المصدر.",
+      "anlatim": [
+        "يُسمّى انتهاء العمل بحكم شرعيّ سابق بخطاب شرعيّ متأخّر نسخًا. يُبرز السرخسي بيان مدّة الحكم، ويُبرز الغزالي رفعه. حدّد أوّلًا الجهة التي ينظر إليها كلّ تعريف.",
+        "ماذا يحدث إذا جاء نصّ بشرط لم يذكره نصّ آخر؟ تجد هذا السؤال في بحث الزيادة على النصّ. قارن مثال السرخسي بما ينقله الزنجاني عن مدرسته. ثم ارجع إلى تعليل السرخسي في مسألة اشتراط النيّة في الوضوء.",
+        "إثبات اختلاف التفسير وإثبات رفع الحكم مهمّتان مختلفتان. ولدينا هنا موضعان رقميّان لصفحة الزنجاني. سجّل مقارنة النصّ والتحقّق من الصفحة المطبوعة في خطوتين مستقلّتين."
+      ],
+      "gorev": "افتح سجلّ الزنجاني A12 وقارن ترتيب النصّ الرقميّ بالترتيب الذي أعاده البحث العكسيّ. اكتب في جملة ما لم يُحسم بعد.",
+      "soru": "كيف تتصرّف إذا تعارضت إحالتا الصفحة في نصّ الزنجاني؟",
+      "secenekler": [
+        {
+          "metin": "أعتمد الترتيب الرقميّ مباشرةً رقمًا للصفحة المطبوعة.",
+          "gerekce": "موضع الصفحة في الملفّ وترتيب النصّ الرقميّ ورقم الصفحة المطبوعة أعداد مختلفة قد لا تتطابق."
+        },
+        {
+          "metin": "أثبت النسخ بمجرّد اختلاف النصّين.",
+          "gerekce": "اختلاف موضع الإحالة مسألة توثيق، ولا يصلح دليلًا على دعوى النسخ."
+        },
+        {
+          "metin": "أحفظ الموضعين وأُبقي رقم الصفحة قيد الفحص حتى أراجع الطبعة والصورة.",
+          "gerekce": "يمكنك مواصلة دراسة القول أثناء فحص الإحالة. ويبقى توثيق الصفحة مطلوبًا قبل الإحالة الجازمة."
+        }
+      ]
+    },
+    "okuma": {
+      "pasaj": "B20",
+      "ibare": "النَّسْخُ بَيَانُ مُدَّةِ بَقَاءِ الْحُكْمِ",
+      "anlam": "Nesih, hükmün devam süresini açıklamaktır.",
+      "kelimeler": [
+        {
+          "ar": "بَيَان",
+          "tr": "açıklama"
+        },
+        {
+          "ar": "مُدَّة",
+          "tr": "süre"
+        },
+        {
+          "ar": "بَقَاء",
+          "tr": "devam etme"
+        }
+      ],
+      "not": "İç içe isim tamlamalarını sondan çöz. Önce “hükmün devamı”, sonra “hükmün devam süresi” diye oku.",
+      "ar_not": "ابدأ من آخر سلسلة الإضافات. اقرأ «بقاء الحكم» ثمّ «مدّة بقاء الحكم»."
+    }
+  },
+  {
+    "id": "muhatap",
+    "duzey": "Kişi ve sorumluluk",
+    "kavramlar": [
+      "mukellef",
+      "teklif"
+    ],
+    "pasajlar": [
+      "C01",
+      "C05",
+      "C08",
+      "C10"
+    ],
+    "secenekler": [
+      {
+        "metin": "Hitabın konusu olan fiil.",
+        "dogru": false,
+        "gerekce": "Bu, kişiden istenen iştir. Fiili yapması istenen kişiyi ara."
+      },
+      {
+        "metin": "Hükmün kendisine yöneldiği kişi.",
+        "dogru": true,
+        "gerekce": "“Mahkûm aleyh” burada hitabın muhatabını gösterir."
+      },
+      {
+        "metin": "Emri içeren cümle.",
+        "dogru": false,
+        "gerekce": "Cümle hitabı taşır. Soruda muhatabı arıyoruz."
+      }
+    ],
+    "ar": {
+      "secenekler": [
+        {
+          "metin": "الفعل المطلوب.",
+          "gerekce": "هذا ما يُطلب من الشخص فعله. ابحث عمّن يُطلب منه الفعل."
+        },
+        {
+          "metin": "الشخص الذي يتوجّه إليه الحكم.",
+          "gerekce": "المحكوم عليه هنا هو المخاطَب بالحكم."
+        },
+        {
+          "metin": "الجملة التي فيها الأمر.",
+          "gerekce": "الجملة تحمل الخطاب، والسؤال عن المخاطَب به."
+        }
+      ],
+      "baslik": "إلى مَن يُوَجَّهُ الخِطابُ؟",
+      "amac": "حَدِّدِ المخاطَبَ في الجملة وتعرَّفْ على معنى المُكَلَّف.",
+      "anlatim": [
+        "«يا طالبُ، افتحْ كتابَك». في هذه العبارة متكلِّمٌ وسامعٌ وفعلٌ مطلوبٌ. والطالب الذي يتوجّه إليه الكلام هو المخاطَب. هذا مثال من الصفّ لفهم اللغة فقط.",
+        "يُسمّى مَن يتوجّه إليه التكليف الشرعي مُكَلَّفًا. ويذكر الغزالي وابن قدامة أن المخاطَب يعقل الخطاب ويفهمه. تأمّل الفرق بين سماع الصوت وفهم المطلوب.",
+        "يبحث السرخسي في كمال أهليّة الأداء، أي صلاحيّة الشخص لأداء ما يُطلب منه. ويميّز بين قدرة الفهم وقدرة العمل. ويبيّن سبب اعتبار البلوغ مع العقل علامةً على كمال العقل."
+      ],
+      "gorev": "ابحث في C01 وC05 عن كلمتَيْ «يفهم الخطاب». مَنِ الذي يفهم الخطاب في النصَّين؟",
+      "soru": "مَنِ المُكَلَّف في C01؟"
+    },
+    "baslik": "Söz kime yöneliyor?",
+    "amac": "Bir cümlede hitabın muhatabını bul ve mükellef kelimesini tanı.",
+    "anlatim": [
+      "“Ey öğrenci, kitabını aç.” Burada sözü söyleyen, sözü işiten ve yapılması istenen iş var. Sözün yöneldiği öğrenciye muhatap diyoruz. Bu sınıf örneği sadece dili anlamak içindir.",
+      "Dinî bir yükümlülüğün yöneldiği kişi için mükellef denir. Gazzâlî ve İbn Kudâme, hitabı anlayabilen bir muhataptan söz eder. Sadece sesi işitmekle ne istendiğini anlamak arasındaki farkı düşün.",
+      "Serahsî tam edâ ehliyetini, yani kişinin kendisinden isteneni yerine getirmeye elverişliliğini inceler. Anlama gücünü ve fiili yapabilme gücünü ayırır. Kişinin aklı yerinde olarak buluğa ulaşmasını niçin ölçü aldığını da açıklar."
+    ],
+    "gorev": "C01 ve C05’te “hitabı anlar” anlamındaki iki kelimeyi bul. İkisi de hangi kişi hakkında söyleniyor?",
+    "soru": "C01’de mükellef kimdir?",
+    "okuma": {
+      "pasaj": "C01",
+      "ibare": "يَفْهَمُ الْخِطَابَ",
+      "anlam": "Hitabı anlar.",
+      "kelimeler": [
+        {
+          "ar": "يَفْهَمُ",
+          "tr": "anlar"
+        },
+        {
+          "ar": "الْخِطَابَ",
+          "tr": "hitabı"
+        },
+        {
+          "ar": "عَاقِلًا",
+          "tr": "akıl sahibi olarak"
+        }
+      ],
+      "not": "“Yefhemü”nün gizli öznesi “hüve”dir. Anlama işini yapan kişiye döner. “El-hitâbe” ise anlaşılan şeyi bildirir.",
+      "ar_not": "فاعل «يفهم» ضمير مستتر تقديره «هو» يعود إلى الشخص، و«الخطابَ» مفعول به."
+    }
+  },
+  {
+    "id": "ehliyet",
+    "duzey": "Kişi ve sorumluluk",
+    "kavramlar": [
+      "ehliyet",
+      "mukellef"
+    ],
+    "pasajlar": [
+      "C07",
+      "C08",
+      "C09",
+      "C03",
+      "C06"
+    ],
+    "secenekler": [
+      {
+        "metin": "Vücûb ehliyeti.",
+        "dogru": true,
+        "gerekce": "Sorulan, hakkın çocuk lehine sabit olabilmesidir."
+      },
+      {
+        "metin": "Tam edâ ehliyeti.",
+        "dogru": false,
+        "gerekce": "Bu başlık çocuğun kendi işlemini değerlendirirken gündeme gelir."
+      },
+      {
+        "metin": "Haberi aktaran kişi sayısı.",
+        "dogru": false,
+        "gerekce": "Örnekte bir nakli incelemiyoruz. Hakkın sahibini arıyoruz."
+      }
+    ],
+    "ar": {
+      "secenekler": [
+        {
+          "metin": "أهليّة الوجوب.",
+          "gerekce": "السؤال عن إمكان ثبوت الحقّ للطفل."
+        },
+        {
+          "metin": "أهليّة الأداء الكاملة.",
+          "gerekce": "يُبحث هذا عند النظر في تصرّف الطفل بنفسه."
+        },
+        {
+          "metin": "عدد نَقَلَة الخبر.",
+          "gerekce": "البحث هنا عن صاحب الحقّ ولا يتناول نقل الخبر."
+        }
+      ],
+      "baslik": "ثُبُوتُ الحَقِّ وَأَدَاءُ الفِعْلِ",
+      "amac": "ميّز بين أهليّة الوجوب وأهليّة الأداء بسؤالين.",
+      "anlatim": [
+        "تخيّل أن طفلًا ورث مالًا. السؤال الأوّل هو لِمَن المال؟ والسؤال الثاني هو مَن يصحّ تصرّفه في المال؟ نبحث لكل سؤال عن جواب مستقلّ.",
+        "في تقسيم السرخسي تتعلّق أهليّة الوجوب بثبوت الحقوق للشخص أو عليه. وتتعلّق أهليّة الأداء بصدور فعلٍ تترتّب عليه آثاره من الشخص نفسه. وقد تكون أهليّة الأداء قاصرةً أو كاملةً.",
+        "يستعمل الغزالي وابن قدامة لفظ الذمّة لبيان محلّ ثبوت الحقوق. انتبه إلى أنّ ثبوت الحقّ في ذمّة شخص لا يعني بالضرورة أنّ عليه أداءه بنفسه في الحال."
+      ],
+      "gorev": "ما الاسم الذي يُضاف إليه لفظ «أهليّة» في كلّ مرّة في C07؟ اقرأ الإضافتَين بصوتٍ عالٍ.",
+      "soru": "بأيّ مسألة يتعلّق استحقاق الطفل للميراث أوّلًا؟"
+    },
+    "baslik": "Hak sahibi olmak ve bizzat yapmak",
+    "amac": "Vücûb ve edâ ehliyetini iki ayrı soruyla açıkla.",
+    "anlatim": [
+      "Bir çocuğa miras kaldığını düşün. İlk soru, malın kime ait olduğudur. İkinci soru, mal hakkında kimin geçerli bir işlem yapabileceğidir. İkisine ayrı cevap ararız.",
+      "Serahsî’nin tasnifinde kişinin lehine veya aleyhine hakların sabit olabilmesi vücûb ehliyetini ilgilendirir. Kendi davranışının geçerli sonuç doğurabilmesi edâ ehliyetiyle ilgilidir. Edâ ehliyeti de eksik veya tam olabilir.",
+      "Gazzâlî ve İbn Kudâme hakların kişiye bağlandığı yeri anlatırken zimmet kelimesini kullanır. Burada “zimmette sabit olma” ifadesini, “hemen kendisi yapmalı” diye okumamaya dikkat et."
+    ],
+    "gorev": "C07’de tekrarlanan “ehliyyet” sözüne her defasında hangi isim ekleniyor? İki tamlamayı sesli oku.",
+    "soru": "Mirasın çocuğa ait olabilmesi ilk olarak hangi sorudur?",
+    "okuma": {
+      "pasaj": "C07",
+      "ibare": "أَهْلِيَّةُ الْوُجُوبِ وَأَهْلِيَّةُ الْأَدَاءِ",
+      "anlam": "Vücûb ehliyeti ve edâ ehliyeti",
+      "kelimeler": [
+        {
+          "ar": "أَهْلِيَّة",
+          "tr": "elverişlilik"
+        },
+        {
+          "ar": "الْوُجُوب",
+          "tr": "burada hak ve borcun sabit olması"
+        },
+        {
+          "ar": "الْأَدَاء",
+          "tr": "yerine getirme"
+        }
+      ],
+      "not": "“Ve” iki tamlamayı bağlar. Her ikisinde ilk isim aynı kalır, ikinci isim değişir.",
+      "ar_not": "تربط الواو بين إضافتين. المضاف واحد في كليهما والمضاف إليه مختلف."
+    }
+  },
+  {
+    "id": "teklif",
+    "duzey": "Kişi ve sorumluluk",
+    "kavramlar": [
+      "teklif",
+      "mukellef",
+      "ehliyet"
+    ],
+    "pasajlar": [
+      "C04",
+      "C05",
+      "C02",
+      "C09"
+    ],
+    "secenekler": [
+      {
+        "metin": "Hitabı alan kişiyi.",
+        "dogru": false,
+        "gerekce": "Bu kişiyi tek başına “mükellef” kelimesi gösterir."
+      },
+      {
+        "metin": "Eseri yazan âlimi.",
+        "dogru": false,
+        "gerekce": "Müellifin kimliği ayrı bir kaynak sorusudur."
+      },
+      {
+        "metin": "Yapılması veya bırakılması istenen fiili.",
+        "dogru": true,
+        "gerekce": "“Bih” eklendiğinde terim yükümlülüğün konusuna işaret eder."
+      }
+    ],
+    "ar": {
+      "secenekler": [
+        {
+          "metin": "الشخص المخاطَب.",
+          "gerekce": "لفظ «المُكَلَّف» وحده يدلّ على هذا الشخص."
+        },
+        {
+          "metin": "العالِم الذي ألّف الكتاب.",
+          "gerekce": "معرفة المؤلّف مسألة أخرى تتعلّق بالمصدر."
+        },
+        {
+          "metin": "الفعل المطلوب فعلُه أو تركُه.",
+          "gerekce": "مع «به» تدلّ العبارة على متعلَّق التكليف."
+        }
+      ],
+      "baslik": "نَقْرَأُ عَنَاصِرَ التَّكْلِيفِ",
+      "amac": "ميّز بين الطلب ومَن يُوجَّه إليه الطلب والفعل المطلوب.",
+      "anlatim": [
+        "قارن بين «أَغْلِقِ البابَ» و«لا تَفْتَحِ البابَ». في الأولى طلبُ فعلٍ وفي الثانية طلبُ تركٍ. هذان مثالان لغويّان للتعرّف على الأمر والنهي.",
+        "يشرح ابن قدامة معنى التكليف شرعًا بالخطاب بأمر أو نهي. والمُكَلَّف هو المخاطَب بذلك. أمّا المُكَلَّف به فهو الفعل الذي يُطلب منه أن يأتي به أو يتركه.",
+        "يهتمّ الغزالي بقدرة المخاطَب على قصد الامتثال. وعند قراءة عبارة السرخسي «وجوب الأداء» ابحث عمّن يتوجّه إليه الخطاب وعن الأهليّة التي يتوقّف عليها توجّهه."
+      ],
+      "gorev": "انظر إلى طرفَي «أو» في C04. أيّ الاسمين يدلّ على طلب الفعل وأيّهما يدلّ على طلب الترك؟",
+      "soru": "عمَّ تبحث حين تقرأ عبارة «المُكَلَّف به»؟"
+    },
+    "baslik": "Teklifin üç parçasını okuyalım",
+    "amac": "Talebi, talebin yöneldiği kişiyi ve istenen işi ayır.",
+    "anlatim": [
+      "“Kapıyı kapat” ve “kapıyı açma” cümlelerini karşılaştır. İlkinde bir davranışın yapılması, ikincisinde terk edilmesi isteniyor. Bunlar emir ve nehyi tanımak için dil örnekleridir.",
+      "İbn Kudâme teklifin şer‘î anlamını emir veya yasak içeren hitapla açıklar. Mükellef bu hitabın muhatabıdır. “Mükellef bih” ise kişinin yapmakla veya bırakmakla yükümlü tutulduğu fiildir.",
+      "Gazzâlî muhatabın kendisinden istenene bilerek uyabilmesi üzerinde durur. Serahsî’nin “edânın gerekliliği” dediği yerde ise hitabın kime ve hangi ehliyetle yöneldiğini araştır."
+    ],
+    "gorev": "C04’teki “ev” kelimesinin iki tarafına bak. İsimlerden hangisi yapmayı, hangisi bırakmayı istemeye işaret ediyor?",
+    "soru": "“Mükellef bih” ifadesiyle neyi ararsın?",
+    "okuma": {
+      "pasaj": "C04",
+      "ibare": "الْخِطَابُ بِأَمْرٍ أَوْ نَهْيٍ",
+      "anlam": "Emir veya yasak içeren hitap",
+      "kelimeler": [
+        {
+          "ar": "أَمْر",
+          "tr": "emir"
+        },
+        {
+          "ar": "أَوْ",
+          "tr": "veya"
+        },
+        {
+          "ar": "نَهْي",
+          "tr": "yasaklama"
+        }
+      ],
+      "not": "“Bi” edatı ilk ismi cer eder. “Nehy” kelimesi de “ev” ile ilk isme bağlandığı için aynı hâli alır.",
+      "ar_not": "جرّت الباء كلمة «أمرٍ»، وعُطفت «نهيٍ» على «أمرٍ» بحرف «أوْ» فهي مجرورة مثلها."
+    }
+  },
+  {
+    "id": "kesinlik",
+    "duzey": "Bilginin derecesi",
+    "kavramlar": [
+      "kati",
+      "zanni"
+    ],
+    "pasajlar": [
+      "B06",
+      "C11",
+      "C12",
+      "C13",
+      "C27"
+    ],
+    "secenekler": [
+      {
+        "metin": "Kitaplardaki bütün tekil hükümler.",
+        "dogru": false,
+        "gerekce": "Bu genelleme cümlenin öznesini genişletiyor."
+      },
+      {
+        "metin": "Dindeki fıkıh usulü.",
+        "dogru": true,
+        "gerekce": "Niteleme bu söz grubuna aittir. Tek tek meseleler ayrıca incelenir."
+      },
+      {
+        "metin": "Her haberin râvi sayısı.",
+        "dogru": false,
+        "gerekce": "Bu cümlede belirli bir nakil şartı sayılmıyor."
+      }
+    ],
+    "ar": {
+      "secenekler": [
+        {
+          "metin": "كلّ حكم جزئيّ في الكتب.",
+          "gerekce": "هذا التعميم يوسّع موضوع العبارة."
+        },
+        {
+          "metin": "أصول الفقه في الدين.",
+          "gerekce": "الوصف لهذا التركيب، وتُبحث المسائل الجزئيّة كلٌّ على حدة."
+        },
+        {
+          "metin": "عدد رواة كلّ خبر.",
+          "gerekce": "لا تعدّد الجملة شروط نقل خبر معيّن."
+        }
+      ],
+      "baslik": "مَا الَّذِي نَقْطَعُ بِهِ؟",
+      "amac": "عيّن الأمر الذي وُصف بأنّه قطعيّ.",
+      "anlatim": [
+        "تصوّر أنّك متأكّد من أنّ الملاحظة بخطّ المعلّم. وفيها كلمة «قريبًا». هل معرفتك بالكاتب تعيّن لك اليوم المقصود على وجه اليقين؟",
+        "يتناول السرخسي قطعيّة الدليل في حديثه عن الفرض. ويميّز الغزالي تحت اسم الواجب بين المقطوع به والمظنون. لاحظ هذا الفرق قبل أن تقرأ كلام أحدهما باصطلاح الآخر.",
+        "يتحدّث الشاطبي عن الاستقراء الكلّي، أي تتبّع الأدلّة بمجموعها، في استدلاله على قطعيّة أصول الفقه في الدين. أمّا ابن قدامة فيبحث في تعريف اليقين عن كيفيّة تصديق الإنسان بمعلومه."
+      ],
+      "gorev": "على أيّ عبارة يعود وصف «قطعيّة» في C12؟ وهل ورد في الجملة حكم واقعة بعينها؟",
+      "soru": "ما موضوع عبارة الشاطبي في C12؟"
+    },
+    "baslik": "Neyin kesin olduğunu sor",
+    "amac": "Kat‘î nitelemesinin hangi bilgiye ait olduğunu göster.",
+    "anlatim": [
+      "Bir notun hocanın el yazısıyla yazıldığından emin olduğunu düşün. Notta “yakında” kelimesi geçiyor. Yazanı bilmen, hangi günün kastedildiğini de kesin olarak bildiriyor mu?",
+      "Serahsî farzı anlatırken delilin kesinliğini ele alır. Gazzâlî ise vâcip başlığında kesin bilinenle zanna dayananı ayırır. Bir yazarın kullandığı başlığı diğer yazarın cümlesine aynen taşımadan önce bu farkı gör.",
+      "Şâtıbî dindeki usulün kesinliğini savunurken küllî istikrâdan, yani delilleri topluca taramaktan söz eder. İbn Kudâme’nin yakīn tarifinde ise bir kimsenin bir bilgiyi nasıl tasdik ettiği sorulur."
+    ],
+    "gorev": "C12’de “kat‘iyye” hangi söz grubunu niteliyor? Bu cümlede tek bir olayın hükmü geçiyor mu?",
+    "soru": "Şâtıbî’nin C12’deki ifadesinin konusu nedir?",
+    "okuma": {
+      "pasaj": "C11",
+      "ibare": "إِلَى مَقْطُوعٍ وَمَظْنُونٍ",
+      "anlam": "Kesin bilinen ve zanna dayanan diye",
+      "kelimeler": [
+        {
+          "ar": "إِلَى",
+          "tr": "…e, …a"
+        },
+        {
+          "ar": "مَقْطُوع",
+          "tr": "kesin kabul edilen"
+        },
+        {
+          "ar": "مَظْنُون",
+          "tr": "zanna dayanan"
+        }
+      ],
+      "not": "“Maktû‘” ile “maznûn” ism-i mef‘ûl kalıbındadır. Öncesindeki “inkısâm” sözüyle birlikte ikiye ayrılmayı anlatır.",
+      "ar_not": "«مقطوع» و«مظنون» على وزن مفعول. اقرأهما مع كلمة «انقسام» ليتّضح التقسيم."
+    }
+  },
+  {
+    "id": "kanaat",
+    "duzey": "Bilginin derecesi",
+    "kavramlar": [
+      "zanni",
+      "kati"
+    ],
+    "pasajlar": [
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "B08",
+      "C32",
+      "C14",
+      "C33"
+    ],
+    "secenekler": [
+      {
+        "metin": "Mâzerî’ye.",
+        "dogru": true,
+        "gerekce": "“Kāle’l-Mâzerî” ifadesi aktarılan sözün sahibini bildiriyor."
+      },
+      {
+        "metin": "Şâtıbî’ye.",
+        "dogru": false,
+        "gerekce": "Burada Şâtıbî kitabın müellifidir ve başkasından söz aktarıyor."
+      },
+      {
+        "metin": "İbn Kudâme’ye.",
+        "dogru": false,
+        "gerekce": "Onun zan açıklaması bu dersteki başka bir eserde yer alıyor."
+      }
+    ],
+    "ar": {
+      "secenekler": [
+        {
+          "metin": "المازريّ.",
+          "gerekce": "عبارة «قال المازريّ» تعيّن صاحب القول المنقول."
+        },
+        {
+          "metin": "الشاطبيّ.",
+          "gerekce": "الشاطبيّ مؤلّف الكتاب وهو هنا ينقل عن غيره."
+        },
+        {
+          "metin": "ابن قدامة.",
+          "gerekce": "ورد كلامه عن الظنّ في كتاب آخر من كتب الدرس."
+        }
+      ],
+      "baslik": "عِنْدَمَا يَرْجَحُ أَحَدُ الِاحْتِمَالَيْنِ",
+      "amac": "ميّز الظنّ من الشكّ الذي يتساوى فيه الاحتمالان، وانتبه إلى تغيّر المتكلّم في النقل.",
+      "anlatim": [
+        "قد يتساوى احتمالان. فإذا رجّحت قرينةٌ أحدهما بقي الآخر ممكنًا. ونستعمل لفظ الظنّ في هذا الدرس بمعنى الاعتقاد الراجح.",
+        "يتحدّث ابن قدامة والغزالي عن درجات الظنّ. وفي مثال الخبر عند الغزالي قد يقوى الظنّ بتتابع ما يؤيّده. ونرى في مثال الواجب عند السرخسي أثر دليلٍ لا يفيد القطع في العمل.",
+        "اقرأ صفحتَي الشاطبي متتابعتين. يعرض أوّلًا موقفًا ينسبه إلى القاضي ابن الطيّب. ثم تأتي عبارة «قال المازريّ». انتبه بعد ذلك إلى صاحب لفظ «عندي»."
+      ],
+      "gorev": "افتح C32 ثم C14 ثم C33. ابحث عن الفعل الذي يدلّ على الانتقال إلى قولٍ آخر.",
+      "soru": "مَن صاحب كلمة «عندي» في C33؟"
+    },
+    "baslik": "Bir ihtimal ağır bastığında",
+    "amac": "Zannı, iki ihtimalin eşit kaldığı şüpheden ayır. Bir nakilde konuşanın değiştiğini fark et.",
+    "anlatim": [
+      "İki ihtimal eşit görünebilir. Yeni bir belirti biri lehine ağır bastığında diğer ihtimal hâlâ mümkündür. Bu derste “zan” kelimesini ağır basan kanaat anlamında kullanıyoruz.",
+      "İbn Kudâme ve Gazzâlî kanaatin derecelerinden söz eder. Gazzâlî’nin haber örneğinde destekleyici bilgiler biriktikçe kanaat güçlenebilir. Serahsî’nin vâcip örneğinde de kesin bilgi vermeyen bir delilin davranışa etkisini görürüz.",
+      "Şâtıbî’nin iki sayfasını arka arkaya oku. Önce Kādî İbnü’t-Tayyib’e nispet edilen tutum anlatılıyor. Ardından “Mâzerî dedi ki” ifadesi geliyor. Bundan sonra “bana göre” diyen kişinin kimliği değişiyor."
+    ],
+    "gorev": "C32, C14 ve C33’ü bu sırayla aç. İkinci görüşe geçildiğini bildiren fiili bul.",
+    "soru": "C33’teki “indî” sözü kime ait?",
+    "okuma": {
+      "pasaj": "C33",
+      "ibare": "قَالَ الْمَازِرِيُّ وَعِنْدِي",
+      "anlam": "Mâzerî dedi ki “Bana göre…”",
+      "kelimeler": [
+        {
+          "ar": "قَالَ",
+          "tr": "dedi"
+        },
+        {
+          "ar": "الْمَازِرِيّ",
+          "tr": "Mâzerî"
+        },
+        {
+          "ar": "عِنْدِي",
+          "tr": "bana göre"
+        }
+      ],
+      "not": "“Kāle” üçüncü kişi, “indî”deki son ek birinci kişidir. Bu geçiş, nakledilen sözün başladığını anlamaya yardım eder.",
+      "ar_not": "«قال» للغائب والياء في «عندي» للمتكلّم. يساعد هذا الانتقال على تمييز بداية الكلام المنقول."
+    }
+  },
+  {
+    "id": "aidiyet",
+    "duzey": "Bilginin derecesi",
+    "kavramlar": [
+      "subut",
+      "delalet"
+    ],
+    "pasajlar": [
+      "B10",
+      "C15",
+      "C16",
+      "C06"
+    ],
+    "secenekler": [
+      {
+        "metin": "Sübût.",
+        "dogru": false,
+        "gerekce": "Naklin kaynağa aidiyetini sorarken bu başlığa dön."
+      },
+      {
+        "metin": "Delâlet.",
+        "dogru": true,
+        "gerekce": "Kapsamı araştırırken sözün neyi gösterdiğini inceliyoruz."
+      },
+      {
+        "metin": "Baskı tespiti.",
+        "dogru": false,
+        "gerekce": "Baskıyı tespit ederken kullandığımız nüshayı tanıtırız."
+      }
+    ],
+    "ar": {
+      "secenekler": [
+        {
+          "metin": "الثبوت.",
+          "gerekce": "ارجع إلى هذا العنوان عند السؤال عن نسبة النقل إلى مصدره."
+        },
+        {
+          "metin": "الدلالة.",
+          "gerekce": "عند النظر في الشمول نبحث عمّا يدلّ عليه اللفظ."
+        },
+        {
+          "metin": "تعيين الطبعة.",
+          "gerekce": "نعرّف بالنسخة المستعملة عند تعيين الطبعة."
+        }
+      ],
+      "baslik": "هَلْ ثَبَتَ الْقَوْلُ وَهَلِ اتَّضَحَ مَعْنَاهُ؟",
+      "amac": "اكتب سؤالًا للثبوت وآخر للدلالة، وتعرّف على استعمالين للثبوت.",
+      "anlatim": [
+        "وجدت جملة في كتاب. سجّل أوّلًا موضعها في هذه الطبعة. ثم اسأل هل ثبتت عمّن نُقلت عنه؟ وبعد ذلك اسأل على ماذا تدلّ؟",
+        "يبحث السرخسي والغزالي التواتر في ثبوت اللفظ قرآنًا. والبحث في هاتين الصفحتين يتعلّق بطريق نقل النصّ. أمّا دلالة آية بعينها فلها أسئلة أخرى.",
+        "ارجع إلى عبارة ابن قدامة «ثبوت الأحكام في الذمّة». يدلّ الاسم نفسه هنا على تعلّق الحقوق بالشخص. وتساعدك الكلمة الثانية في الإضافة على تعيين موضوع الكلام."
+      ],
+      "gorev": "صنّف السؤالين تحت عنوانين مختلفين. مَن نقل الخبر؟ وهل يشمل اللفظ الجميع؟",
+      "soru": "إلى أيّ بحث ينتمي السؤال عن شمول اللفظ للجميع؟"
+    },
+    "baslik": "Söz sabit mi, anlamı açık mı?",
+    "amac": "Sübût ve delâlet için farklı sorular yaz. “Sübût”un iki kullanımını tanı.",
+    "anlatim": [
+      "Bir cümleyi bir kitapta buldun. Birinci kayıt cümlenin bu baskıdaki yeridir. İkinci soru sözün nakledildiği kişiye ait olup olmadığıdır. Üçüncü soru sözün neyi gösterdiğidir.",
+      "Serahsî ile Gazzâlî, bir lafzın Kur’an olarak sabit olmasında tevâtürü ele alır. Bu sayfalarda konuşulan, metnin nasıl nakledildiğidir. Belirli bir âyetin anlamını araştırmak için başka sorular gerekir.",
+      "İbn Kudâme’nin “hükümlerin zimmette sübûtu” ifadesine dön. Aynı isim bu defa hakların bir kişiye bağlanmasını anlatıyor. Arapça tamlamanın ikinci kelimesi, hangi konuyu okuduğunu anlamana yardım eder."
+    ],
+    "gorev": "“Haberi kim aktardı?” ve “Söz herkesi kapsıyor mu?” sorularını iki başlık altında topla.",
+    "soru": "“Söz herkesi kapsıyor mu?” sorusu hangi incelemeye girer?",
+    "okuma": {
+      "pasaj": "C06",
+      "ibare": "ثُبُوتِ الْأَحْكَامِ فِي الذِّمَّةِ",
+      "anlam": "Hükümlerin zimmette sabit olması",
+      "kelimeler": [
+        {
+          "ar": "ثُبُوت",
+          "tr": "sabit olma"
+        },
+        {
+          "ar": "الْأَحْكَام",
+          "tr": "hükümler"
+        },
+        {
+          "ar": "الذِّمَّة",
+          "tr": "zimmet"
+        }
+      ],
+      "not": "“Sübût”un sonundaki kesre önceki “ehliyyet” kelimesine bağlandığını gösterir. “Ahkâm”, neyin sabit olduğunu açıklar.",
+      "ar_not": "«ثبوتِ» مضاف إليه بعد «أهليّة»، وهو مضاف إلى «الأحكام» التي تبيّن ما يثبت."
+    }
+  },
+  {
+    "id": "nakilyolu",
+    "duzey": "Delilleri karşılaştırma",
+    "kavramlar": [
+      "tevatur",
+      "subut"
+    ],
+    "pasajlar": [
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "secenekler": [
+      {
+        "metin": "Yüz sayısını değişmez eşik kabul ederim.",
+        "dogru": false,
+        "gerekce": "C21’de İbn Kudâme böyle bir sayıyı tercih etmiyor."
+      },
+      {
+        "metin": "Yalnızca son paylaşımın tarihine bakarım.",
+        "dogru": false,
+        "gerekce": "Bu bilgi ilk aşamadaki nakli göstermez."
+      },
+      {
+        "metin": "Aktarımların hangi kaynaklara dayandığını incelerim.",
+        "dogru": true,
+        "gerekce": "Kopyaların ortak bir kaynağa dönüp dönmediğini önce böyle sınarsın."
+      }
+    ],
+    "ar": {
+      "secenekler": [
+        {
+          "metin": "أجعل المئة حدًّا ثابتًا.",
+          "gerekce": "لا يختار ابن قدامة في C21 عددًا محدّدًا كهذا."
+        },
+        {
+          "metin": "أكتفي بتاريخ آخر مشاركة.",
+          "gerekce": "لا يكشف هذا التاريخ عن طريق النقل في البداية."
+        },
+        {
+          "metin": "أفحص المصادر التي ترجع إليها النقول.",
+          "gerekce": "بهذا تبدأ باختبار رجوع النقول إلى مصدر واحد أو إلى مصادر مختلفة."
+        }
+      ],
+      "baslik": "نُسَخٌ كَثِيرَةٌ أَمْ طُرُقُ نَقْلٍ مُخْتَلِفَةٌ؟",
+      "amac": "افحص مصدر الخبر الأوّل وكلّ طبقة من طبقات نقله على حدة.",
+      "anlatim": [
+        "ينسخ مئة شخص إعلانًا من صفحة واحدة. رأيت في المرحلة الأخيرة مئة مشاركة. ولا يخبرك هذا العدد كم شخصًا شاهد الواقعة الأولى بنفسه.",
+        "يذكر السرخسي نقل جماعاتٍ لا يُتصوَّر تواطؤها على الكذب بعضها عن بعض. ويشترط الغزالي أن يستند علم المخبرين إلى الحسّ وأن تستمرّ الصفات المطلوبة في طبقات النقل.",
+        "يرجّح ابن قدامة أنّه لا عدد محدّدًا سلفًا. انتبه إلى الفرق بين كفاية العدد في كلّ طبقة وتساوي الأعداد في جميع الطبقات."
+      ],
+      "gorev": "استخرج من C20 لفظَين يدلّان على طرفَي السلسلة ووسطها. ارسم ثلاث مراحل للنقل واسأل عن المصدر في كلّ مرحلة.",
+      "soru": "ما أوّل ما تبحث عنه عند رؤية مئة مشاركة؟"
+    },
+    "baslik": "Çok sayıda kopya mı, farklı nakiller mi?",
+    "amac": "Naklin ilk kaynağını ve her aşamasını ayrı incele.",
+    "anlatim": [
+      "Bir duyuruyu yüz kişi aynı sayfadan kopyalıyor. Son aşamada yüz paylaşım gördün. İlk haberi kaç kişinin kendi gözüyle gördüğünü bu sayıdan öğrenemezsin.",
+      "Serahsî, yalan üzerinde birleşmeleri düşünülemeyen toplulukların birbirinden aktarımını anlatır. Gazzâlî, aktaranların bilgisinin duyuya dayanmasını ve ilgili niteliklerin nakil boyunca korunmasını şart koşar.",
+      "İbn Kudâme’nin tercih ettiği görüşte önceden belirlenmiş tek bir sayı yoktur. “Her tabakada yeterli sayı” ifadesiyle “her tabakada aynı sayı” ifadesi arasındaki farka dikkat et."
+    ],
+    "gorev": "C20’de zincirin iki ucunu ve ortasını anlatan iki kelimeyi bul. Üç aşamalı bir nakil çizerek her aşamada kaynağı sor.",
+    "soru": "Yüz paylaşım gördüğünde ilk araştıracağın husus nedir?",
+    "okuma": {
+      "pasaj": "C20",
+      "ibare": "أَنْ يَسْتَوِيَ طَرَفَاهُ وَوَاسِطَتُهُ",
+      "anlam": "İki ucunun ve ortasının eşit olması",
+      "kelimeler": [
+        {
+          "ar": "يَسْتَوِيَ",
+          "tr": "eşit olmak"
+        },
+        {
+          "ar": "طَرَفَاهُ",
+          "tr": "onun iki ucu"
+        },
+        {
+          "ar": "وَاسِطَتُهُ",
+          "tr": "onun ortası"
+        }
+      ],
+      "not": "“Tarafâ” ikil biçimdir. İyelik zamiri geldiğinde ikil ismin sonundaki nûn düşer. Devamını okuyarak hangi bakımdan eşitlik arandığını bul.",
+      "ar_not": "«طرفا» مثنّى حُذفت نونه للإضافة إلى الضمير. اقرأ بقيّة العبارة لتعرف فيمَ يُشترط الاستواء."
+    }
+  },
+  {
+    "id": "dayanakdegeri",
+    "duzey": "Delilleri karşılaştırma",
+    "kavramlar": [
+      "huccet",
+      "haber"
+    ],
+    "pasajlar": [
+      "B26",
+      "B25",
+      "C23",
+      "C22",
+      "C26",
+      "C24",
+      "C25"
+    ],
+    "secenekler": [
+      {
+        "metin": "“İhtilâfü’r-rivâye” yani rivayet farkı.",
+        "dogru": false,
+        "gerekce": "C26’da İbn Kudâme aktarımlar arasında fark bulunduğunu bildiriyor."
+      },
+      {
+        "metin": "“Ve bi-hâzâ nekūlü” yani biz de böyle diyoruz.",
+        "dogru": true,
+        "gerekce": "C22’nin sonundaki birinci çoğul şahıs fiili tercihi gösterir."
+      },
+      {
+        "metin": "“Cumhûrü’l-fukahâ” yani fakihlerin çoğu.",
+        "dogru": false,
+        "gerekce": "Bu, görüşün nispet edildiği topluluğu gösterir. Birinci şahıs beyanı ara."
+      }
+    ],
+    "ar": {
+      "secenekler": [
+        {
+          "metin": "اختلفت الرواية.",
+          "gerekce": "في C26 يخبر ابن قدامة باختلاف ما نُقل."
+        },
+        {
+          "metin": "وبهذا نقول.",
+          "gerekce": "فعل المتكلّم الجمع في آخر C22 يبيّن الاختيار."
+        },
+        {
+          "metin": "جمهور الفقهاء.",
+          "gerekce": "هذا اسم الجماعة المنسوب إليها القول. ابحث عن صيغة المتكلّم."
+        }
+      ],
+      "baslik": "عَلَامَ يَدُلُّ الْخَبَرُ وَفِيمَ يُحْتَجُّ بِهِ؟",
+      "amac": "بيّن من النصّ الفرق بين نقل قولٍ والتصريح باختياره.",
+      "anlatim": [
+        "إذا قال مؤلّف إنّ الخبر حجّة، فاسأل في أيّ أمر يُحتجّ به. أيقصد العمل بالخبر أم حصول العلم به أم الأمرين معًا؟",
+        "يفرّق القول الذي نقله السرخسي بين الحجّة للعمل وإفادة اليقين. وخبر الواحد في هذا الموضع عند الغزالي ما لم يبلغ حدّ التواتر. ويسجّل ابن قدامة اختلاف الرواية في حصول العلم به.",
+        "يختار ابن حزم أنّ خبر العدل عن مثله إلى رسول الله ﷺ يوجب العلم والعمل معًا. ويدلّ قوله «وبهذا نقول» على اختياره. دوّن شروط كلّ مؤلّف عند المقارنة."
+      ],
+      "gorev": "افتح B26 وC26 وC22. اختر عبارةً للنقل وأخرى لبيان الاختلاف وثالثةً للتصريح بالاختيار. ثم عيّن الدليل المبحوث في C24 وC25.",
+      "soru": "أيّ عبارة تدلّ على أنّ ابن حزم يختار القول بنفسه؟"
+    },
+    "baslik": "Bir haber neye dayanak olur?",
+    "amac": "Bir görüşü aktarmak ile açıkça benimsemek arasındaki farkı metinden göster.",
+    "anlatim": [
+      "Bir yazar “bu haber hüccettir” dediğinde önce hangi konuda delil saydığını sor. O habere göre davranmayı mı, haberin kesin bilgi sağladığını mı, yoksa her ikisini mi kastediyor?",
+      "Serahsî’nin naklettiği görüşte amele dayanak olmakla kesin bilgi sağlamak ayrılır. Gazzâlî’nin bu bölümde haber-i vâhid dediği sınıf tevâtüre ulaşmayan haberlerdir. İbn Kudâme ise bilgi meselesinde farklı rivayetlerin bulunduğunu kaydeder.",
+      "İbn Hazm, âdil kişinin yine âdil birinden Hz. Peygamber’e kadar naklettiği haber için hem bilgi hem amel sonucunu benimser. “Biz de böyle diyoruz” sözü onun tercihini işaret eder. Karşılaştırırken her yazarın koşullarını yaz."
+    ],
+    "gorev": "B26, C26 ve C22’yi aç. Nakil, ihtilaf bildirimi ve açık tercih için birer ibare seç. Sonra C24 ile C25’te hangi delilin incelendiğini söyle.",
+    "soru": "Hangi ibare İbn Hazm’ın görüşü kendisinin de benimsediğini gösterir?",
+    "okuma": {
+      "pasaj": "C22",
+      "ibare": "وَبِهَذَا نَقُولُ",
+      "anlam": "Biz de bu görüşü benimsiyoruz.",
+      "kelimeler": [
+        {
+          "ar": "وَ",
+          "tr": "ve"
+        },
+        {
+          "ar": "بِهَذَا",
+          "tr": "bu görüşü, bununla"
+        },
+        {
+          "ar": "نَقُولُ",
+          "tr": "biz söylüyoruz"
+        }
+      ],
+      "not": "“Nekūlü”nün başındaki nûn, konuşanın “biz” dediğini gösterir. “Hâzâ” önceki görüşe işaret eder.",
+      "ar_not": "النون في أوّل «نقول» تدلّ على المتكلّم بصيغة الجمع، و«هذا» يشير إلى القول السابق."
+    }
+  }
+]

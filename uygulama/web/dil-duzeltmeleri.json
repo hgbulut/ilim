@@ -1,0 +1,21 @@
+[
+  {
+    "ders": "soru",
+    "pasaj": "B01",
+    "alan": "gerekce",
+    "once": "Lâm, “ef‘âl” ismini cer eder. “Mükellefîn” ise tamlamanın ikinci ismidir. Çoğul olduğu için cer alâmeti yâdır.",
+    "sonra": "Lâm, “ef‘âl” ismini cer eder. “Mükellefîn” ise tamlamanın ikinci ismidir. Kurallı eril çoğul olduğu için cer alâmeti yâdır.",
+    "neden": "Çoğulun türü önemlidir. Yâ ile cer bütün çoğullara genellenemez.",
+    "dayanak": "https://shamela.ws/book/11371/4"
+  },
+  {
+    "ders": "terim",
+    "pasaj": "B04",
+    "alan": "sarf",
+    "kelime": "فَرْقَ",
+    "once": "فَرَقَ fiilinin فَعْل kalıbındaki mastarıdır. Burada iki ad arasındaki anlam farkı soruluyor.",
+    "sonra": "فَرَقَ fiilinin فَعْل kalıbındaki mastarıdır. Burada iki ad arasında anlam farkı bulunmadığı ifade ediliyor.",
+    "neden": "B04’te lâ, fark bulunmasını olumsuzlar. Cümle soru bildirmez.",
+    "dayanak": "https://shamela.ws/book/11371/26"
+  }
+]

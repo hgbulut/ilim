@@ -1,0 +1,119 @@
+[
+  {
+    "id": "islam-arsivi-kutuphanesi",
+    "title": "İslam Arşivi Kütüphanesi 1.0.6",
+    "group": "Masaüstü kütüphaneler",
+    "url": "https://islamarsivi.com/masaustu-kutuphane/",
+    "role": "Klasik eser ve neşir keşfi",
+    "observation": "Şâmile tasnifi, Arapça kök araması ve baskıya bağlı atıflar sunuyor. Kılavuzda notların Word, PDF ve Markdown çıktısı belgeleniyor.",
+    "limit": "Kurulum paketi imzasız. Türkçe kelime mealinin künyesi teyit edilmedi. Yayıncı toplu veri çekimi için yazılı izin istiyor."
+  },
+  {
+    "id": "gaitco-quran-database",
+    "title": "gaitco/quran-database",
+    "group": "Veri depoları",
+    "url": "https://github.com/gaitco/quran-database",
+    "role": "Kur’an veritabanı ve bütünlük denetimi için şema örneği.",
+    "observation": "Tanzil Osmanî metninin AlQuran Cloud üzerinden dağıtılan kopyasını, sûre ve âyet ilişkilerini, sürüm tablolarını ve sağlama toplamlarını belgeliyor.",
+    "limit": "Paket açılıp işlenmedi. Metnin basılı mushafla karşılaştırılması ve her meal, tefsir ve rükû kaynağının kullanım koşulları ayrı incelenir."
+  },
+  {
+    "id": "ahmedbaset-hadith-json",
+    "title": "AhmedBaset/hadith-json",
+    "group": "Veri depoları",
+    "url": "https://github.com/AhmedBaset/hadith-json",
+    "role": "Hadis veri biçimi ve numaralandırma eşleme örneği.",
+    "observation": "Sunnah.com’dan türetilen Arapça ve İngilizce JSON’da bölüm içi sıra, site referansından farklı olabiliyor. Müslim 223 bölüm dosyasında 1 numarasını taşıyor.",
+    "limit": "İncelenen dosyada matbu neşir ve cilt/sayfa alanı yok. Kaynak metin ve çevirilerin yeniden dağıtım izni doğrulanmadı."
+  },
+  {
+    "id": "kahf",
+    "title": "you0ssef/Kahf",
+    "group": "Veri depoları",
+    "url": "https://github.com/you0ssef/Kahf",
+    "role": "Android’de Kur’an okuma ve tefsire geçiş örneği.",
+    "observation": "Proje belgeleri âyetle eşzamanlı sesi, tefsir ve kelime aramasını tarif ediyor. Depoda renkli mushaf arşivinin Git LFS işaretçisi görüldü.",
+    "limit": "Mushaf arşivinin içeriği, baskısı ve kullanım hakkı doğrulanmadı. README ücretsiz uygulama erişimi ve saklı haklar bildiriyor."
+  },
+  {
+    "id": "mahfuz",
+    "title": "theilgaz/mahfuz",
+    "group": "Veri depoları",
+    "url": "https://github.com/theilgaz/mahfuz",
+    "role": "Çok katmanlı okuma ekranı ve tefsir veri akışı örneği.",
+    "observation": "Fâtiha örnekleri âyet, sayfa, cüz ve tefsir anahtarlarını gösteriyor. Bazı Türkçe kelime eşleştirmeleri otomatik çeviri veya yapay zekâ hizalamasından geliyor.",
+    "limit": "Bu eşleştirmeler kamus tanıklığı sayılmaz. Kod, meal, tefsir ve ses kullanım koşulları bileşen düzeyinde incelenir."
+  },
+  {
+    "id": "dorar",
+    "title": "Dürerü’s-seniyye / Dorar",
+    "group": "Başvuru kaynakları",
+    "url": "https://dorar.net/en",
+    "role": "Hadis tahrici ve modern akaid anlatımı için kurumsal başvuru.",
+    "observation": "Arapça hadis kaydı kaynak, cilt/sayfa, hüküm ve paralel rivayetler gösteriyor. İngilizce seçkide Buhârî 5’in âyet atfı ayrıca kontrol gerektiriyor.",
+    "limit": "Hadis API’si ürün bazlı onaya tabi. Toplu çekim ve yeniden dağıtım yasak. İngilizce seçkide yeniden kullanım izni doğrulanmadı."
+  },
+  {
+    "id": "sunnah-com",
+    "title": "Sunnah.com",
+    "group": "Başvuru kaynakları",
+    "url": "https://sunnah.com/",
+    "role": "Hadis derlemeleri, râviler ve referans numaraları için arama.",
+    "observation": "Buhârî 5 kaydı genel ve kitap içi numarayı 5, eski USC-MSA İngilizce şemasındaki numarayı 4 olarak gösteriyor.",
+    "limit": "Web verisinin kazınmasına ve tam kitapların toplu çoğaltılmasına izin verilmiyor. Anahtarlı API verinin bir bölümünü kapsıyor."
+  },
+  {
+    "id": "isav-pdf",
+    "title": "İSAV Kitap PDF Dosyaları",
+    "group": "Başvuru kaynakları",
+    "url": "https://www.isav.org.tr/kitap_pdf_dosyalari",
+    "role": "Türkçe usul, kelâm ve hadis araştırmaları için yayın dizini.",
+    "observation": "Metodoloji IV’te tebliğler ve müzakereler kendi yazar ve konumlarıyla izlenebiliyor. Basılı 400 sayfa, görüntüleyicide 416 PDF sayfasına karşılık geliyor.",
+    "limit": "Dizin başlıkları ve yinelenen bağlantılar iç kapak ve künyeden kontrol edilir. PDF’lerdeki telif beyanları yayın bazında kaydedilir."
+  },
+  {
+    "id": "iqra-3",
+    "title": "Oku / Iqra 3 tarihçesi",
+    "group": "Başvuru kaynakları",
+    "url": "https://okuyun.github.io/Kuran/history#iqra3",
+    "role": "Kur’an metni, meal ve kök aramasının birlikte kullanımı için örnek.",
+    "observation": "M. Akif Eyler’in tarihçesi Java’dan web’e geçişi gösteriyor. Mucem, bir kökten türeyen kelimelerin geçtiği âyetleri buluyor.",
+    "limit": "Verilen adres araçta açılmadı. Çalışan tarihçe https://okuyun.github.io/Kuran/history.html#iqra3. Kod, Corpus, Tanzil ve mealler ayrı hak bildirimlerine bağlı."
+  },
+  {
+    "id": "ulum-al-data-ibn-ashur",
+    "title": "ʿUlūm al-Data — İbn Âşûr",
+    "group": "Kur’an arayüzleri",
+    "url": "https://ulumaldata.substack.com/p/ibn-ashurs-quran-bil-quran-visualized",
+    "role": "Tefsir pasajından hedef âyete yönlü bağlantı örneği.",
+    "observation": "Yazı ve veri kartı, et-Taḥrîr ve’t-tenvîr’de bir âyet veya âyet grubunun açıklamasından başka âyetlere yapılan göndermeleri belgeliyor.",
+    "limit": "İngilizce açıklama ve sınıflama model üretimi. Pasaj kapsamı, gönderme konumu ve ilişki türü insan incelemesiyle doğrulanır."
+  },
+  {
+    "id": "ashurqbq-demo",
+    "title": "İbn Âşûr bağlantı grafiği",
+    "group": "Kur’an arayüzleri",
+    "url": "https://ashurqbq.netlify.app/",
+    "role": "Tefsir bağlantılarının görselleştirilmesi için demo adayı.",
+    "observation": "Uygulama betiği SVG bağlantı grafiği çiziyor. Grafik JSON’u HTTP başlığında 23,9 MB, Osmanî metin JSON’u 1,78 MB.",
+    "limit": "HTTP dosya boyutları ve betik incelendi. Tarayıcı aktarımı ve ilk etkileşim süresi ölçülmedi."
+  },
+  {
+    "id": "zerger-kuran",
+    "title": "Gürkan Zergeroğlu — Kur’an Veritabanı",
+    "group": "Kur’an arayüzleri",
+    "url": "https://zerger.com/Kuran/app.html",
+    "role": "Harf, kök, kelime biçimi ve âyet arasında gezinme fikri.",
+    "observation": "Uygulama HTML’inde kökten âyete gezinme ve kelime düzeyinde ses vurgusu var. Âyet, çeviri ve ses konumu ayrı HTTP uçlarından dönüyor.",
+    "limit": "Örnek yanıtlar incelendi. Çeviri hazırlığı sürüyor ve alt malzemelerin kullanım koşulları ayrıca ele alınmalı."
+  },
+  {
+    "id": "solid-glass",
+    "title": "Solid Glass",
+    "group": "Tasarım",
+    "url": "https://github.com/deeplethe/solid-glass",
+    "role": "Yerel araştırma panelinin görsel teması.",
+    "observation": "DeepLethe’nin shadcn/ui için hazırladığı CSS, yüzey, kenar ve opaklık değişkenleriyle görsel hiyerarşi kuruyor.",
+    "limit": "MIT lisansı ve telif bildirimi yerel CSS ile birlikte korunuyor. Özgün CSS Git blob kimliği debce9f0583b3f98905ae873f752e4fdc03fdc54."
+  }
+]

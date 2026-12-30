@@ -1,0 +1,111 @@
+[
+  {
+    "id": "tr.diyanet",
+    "kind": "meal",
+    "title": "Diyanet İşleri · eski dijital meal",
+    "file": "tr.diyanet.txt",
+    "sha256": "a9be7b4f291d8cf6f72dbd22dbc4b58f4716c137e56dbdc562aee3fc8c4bc4af",
+    "url": "https://tanzil.net/trans/tr.diyanet",
+    "literature": "Tanzil sürümü · 27 Aralık 2011. Matbu baskı künyesi belirlenmedi.",
+    "rights": "https://tanzil.net/trans/",
+    "use": "Tanzil, ticari olmayan kullanıma sunuyor."
+  },
+  {
+    "id": "tr.vakfi",
+    "kind": "meal",
+    "title": "Türkiye Diyanet Vakfı",
+    "file": "tr.vakfi.txt",
+    "sha256": "240672aaf33d7d872b5f97edcd12e24940699ed3acc98e33fab0d737a7068234",
+    "url": "https://tanzil.net/trans/tr.vakfi",
+    "literature": "Tanzil sürümü · 4 Haziran 2010. Matbu baskı künyesi belirlenmedi.",
+    "rights": "https://tanzil.net/trans/",
+    "use": "Tanzil, ticari olmayan kullanıma sunuyor."
+  },
+  {
+    "id": "tr.yazir",
+    "kind": "meal",
+    "title": "Elmalılı Hamdi Yazır",
+    "file": "tr.yazir.txt",
+    "sha256": "4c9a6bea6a1a093dde296c60fe22b7c5c06cdaedf808fb052c0589bd9910f926",
+    "url": "https://tanzil.net/trans/tr.yazir",
+    "literature": "Tanzil sürümü · 4 Haziran 2010. Özgün baskıyla tam karşılaştırma bekliyor.",
+    "rights": "https://tanzil.net/trans/",
+    "use": "Tanzil, ticari olmayan kullanıma sunuyor."
+  },
+  {
+    "id": "qac-0.4",
+    "kind": "morphology",
+    "title": "Quranic Arabic Corpus 0.4",
+    "file": "quranic-corpus-morphology-0.4.txt",
+    "sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+    "url": "https://corpus.quran.com/download/",
+    "mirror": "https://github.com/cltk/arabic_morphology_quranic-corpus/blob/master/quranic-corpus-morphology-0.4.txt",
+    "literature": "Kais Dukes, 2011. Kök, sözlük başı ve parçalar. Kaynak dosyanın Tanzil yazımı 1.0.2.",
+    "rights": "https://corpus.quran.com/download/",
+    "use": "GNU GPL ve dosyanın özgün atıf bildirimi."
+  },
+  {
+    "id": "qul-tr-99-pilot",
+    "kind": "gloss",
+    "title": "QUL · Türkçe kelime çevirisi pilotu",
+    "file": "qul-tr-wbw-pilot.json",
+    "sha256": "67f63ada974c05ccd5c030f9ed89a58fe64223e37464654097f3675089b44fb1",
+    "url": "https://qul.tarteel.ai/resources/translation/99",
+    "literature": "Herkese açık örnek ekranları · 24 Kasım 2026. Mütercim künyesi belirtilmemiş.",
+    "rights": "https://qul.tarteel.ai/resources/translation/99/licence",
+    "use": "Yerel kaynak incelemesi. QUL telif bilgisini belirtmiyor."
+  },
+  {
+    "id": "ashur-ce0df3c",
+    "kind": "candidate",
+    "title": "İbn Âşûr · Tefsir göndermesi adayları",
+    "file": "ibn-asur-gonderme-adaylari.json.gz",
+    "sha256": "00b63c7efb849ffc22637203457bcaa05b7f8ca82375290d661794f5ea7124d3",
+    "upstream_sha256": "2658e44a6a90104f032c76ff6ff04f86d2bfe06b58598cbbd7980a872f84cae7",
+    "url": "https://huggingface.co/datasets/ShahamFarooq/quran-bil-quran-connections/tree/ce0df3cae8f4777849e89fea7b7ee3fdaa1b25e9",
+    "method": "https://ulumaldata.substack.com/p/ibn-ashurs-quran-bil-quran-visualized",
+    "literature": "Shaham Farooq · ce0df3c. Âyet grupları, hedef, veri satırı ve pasaj dizinleri.",
+    "rights": "https://huggingface.co/datasets/ShahamFarooq/quran-bil-quran-connections",
+    "use": "Veri kartı Apache-2.0. Burada adres ve konum dizini kullanılır."
+  },
+  {
+    "id": "fatiha-sozluk-v1",
+    "kind": "dictionary-index",
+    "title": "Fâtiha · Klasik sözlük ve gramer",
+    "file": "fatiha-sozluk.json",
+    "sha256": "ef60f83fe7794559405c25fc7add67bb70e9f812a54d23830bd19aa738f0e6b3",
+    "url": "https://islamweb.net/ar/library/bookinfo.php?bk_no=122",
+    "literature": "Beş klasik eserin dijital neşirlerinden madde başı ve bölüm adresleri.",
+    "use": "Madde metinleri yerine kaynak konumları kayıtlı."
+  },
+  {
+    "id": "fatiha-yek-v1",
+    "kind": "dictionary-index",
+    "title": "Fâtiha · Yazma Eserler Kurumu kâmus neşirleri",
+    "file": "fatiha-yek.json",
+    "sha256": "b50de2b3946df9b8e29c3f1d1bf91e5776a96cb10ab48f58d1d730f6a7f17282",
+    "url": "https://kamus.yek.gov.tr/Home/Index_?n_id=2",
+    "literature": "Vankulu Lügati 2014 ve Kâmûsu’l-Muhît Tercümesi 2013, birinci ciltler.",
+    "use": "Altı madde başı için yayıncı PDF’si ve sayfa atfı."
+  },
+  {
+    "id": "altuntas-sahin-2011-fatiha",
+    "kind": "meal-witness",
+    "title": "Fâtiha · Altuntaş ve Şahin meali, 2011",
+    "file": "fatiha-meal.json",
+    "sha256": "3302d9299d9d447e29bd7fe792613475b08e25fa10201d24d64835d2badd92e8",
+    "url": "https://dijital.diyanet.gov.tr/File/Download?id=430&path=430_1.pdf",
+    "literature": "Diyanet İşleri Başkanlığı, 12. baskı, basılı s. 1–2.",
+    "use": "Yayıncının PDF sayfalarına atıf ve yerel meal karşılaştırması."
+  },
+  {
+    "id": "tiem73-unlu-2018-fatiha",
+    "kind": "gloss-witness",
+    "title": "Fâtiha · TİEM 73 satır arası tercümesi",
+    "file": "fatiha-kelime-tanigi.json",
+    "sha256": "03ebf5dc97518113076bb2f3c3e54a8d9df8f88cb031d10d8c160516887db185",
+    "url": "https://cdn0.selcuklu.bel.tr/selcuklu.bel.tr/Karahanl%C4%B1_Kuran-%C4%B1_Kerim_Meali-Cilt_1.pdf",
+    "literature": "Suat Ünlü neşri, 2018, c. 1, basılı s. 1–2.",
+    "use": "Yerel fişte âyet ölçeğinde atıf ve görüntü denetimi kayıtlı."
+  }
+]

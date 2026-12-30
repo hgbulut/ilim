@@ -1,0 +1,170 @@
+[
+  {
+    "baslik": {
+      "tr": "Kök ve vezin",
+      "ar": "الجذر والوزن"
+    },
+    "ornek": {
+      "tr": "yazan · yazılmış",
+      "ar": "كَاتِبٌ · مَكْتُوبٌ"
+    },
+    "aciklama": {
+      "tr": "İki kelimede ortak olan ك ت ب harfleri köktür. Bu üç harfi sırayla ف ع ل ile değiştirince kalıpları görürsün. İlk kelime فَاعِل, ikincisi مَفْعُول veznindedir. Derslerde vezni okurken “Esas biçim”e ve sarf notuna bak.",
+      "ar": "الحروف الأصليّة المشتركة هي ك ت ب. قابلها بالترتيب بالفاء والعين واللام. تجد أنّ وزن كَاتِب هو فَاعِل ووزن مَكْتُوب هو مَفْعُول. راجع خانة الصيغة والملاحظة الصرفيّة عند قراءة الوزن."
+    },
+    "basvurular": [
+      {
+        "baslik": "Hamlâvî · Şeẕe’l-ʿarf, s. 11",
+        "url": "https://thahabi.org/en/book/769/read/11"
+      },
+      {
+        "baslik": "TDV · Sarf",
+        "url": "https://islamansiklopedisi.org.tr/sarf--arap-dili"
+      }
+    ]
+  },
+  {
+    "baslik": {
+      "tr": "İ‘rab ve alâmet",
+      "ar": "الإعراب وعلامته"
+    },
+    "ornek": {
+      "tr": "Kitap faydalıdır. Kitabı okudum. Kitapta okudum.",
+      "ar": "الْكِتَابُ مُفِيدٌ. قَرَأْتُ الْكِتَابَ. قَرَأْتُ فِي الْكِتَابِ."
+    },
+    "aciklama": {
+      "tr": "“Kitap” kelimesinin sonunu dinle. İlk cümlede merfû, ikincide mansup, üçüncüde mecrurdur. Bu örneklerde ref‘ alâmeti damme, nasb alâmeti fetha, cer alâmeti kesredir. İ‘rabı belirleyen unsura âmil denir. Başka kelimelerde alâmet bir harf de olabilir.",
+      "ar": "تأمّل آخر كلمة «الكتاب». هي مرفوعة بالضمّة في الأولى، ومنصوبة بالفتحة في الثانية، ومجرورة بالكسرة في الثالثة. ما يؤثّر في الإعراب يُسمّى العامل. وقد تكون علامة الإعراب حرفًا في كلمات أخرى."
+    },
+    "basvurular": [
+      {
+        "baslik": "İbn Âcurrûm · İ‘rab, s. 6",
+        "url": "https://shamela.ws/book/11371/2"
+      },
+      {
+        "baslik": "İbn Âcurrûm · Ref‘, s. 6",
+        "url": "https://shamela.ws/book/11371/3"
+      },
+      {
+        "baslik": "İbn Âcurrûm · Nasb ve cer, s. 7",
+        "url": "https://shamela.ws/book/11371/4"
+      },
+      {
+        "baslik": "TDV · Nahiv",
+        "url": "https://islamansiklopedisi.org.tr/nahiv"
+      }
+    ]
+  },
+  {
+    "baslik": {
+      "tr": "Muzâf ve muzâfun ileyh",
+      "ar": "المضاف والمضاف إليه"
+    },
+    "ornek": {
+      "tr": "öğrencinin kitabı",
+      "ar": "كِتَابُ الطَّالِبِ"
+    },
+    "aciklama": {
+      "tr": "“Kimin kitabı?” diye sor. İlk isim كِتَابُ muzâftır ve tenvin almaz. İkinci isim الطَّالِبِ muzâfun ileyhtir. Bu isim tamlamasında ikinci isim mecrurdur. İlk ismin sonu cümledeki görevine göre değişebilir.",
+      "ar": "اسأل لِمَنِ الكتاب؟ كلمة «كتاب» مضاف، فلا تُنوّن هنا. وكلمة «الطالب» مضاف إليه مجرور. أمّا إعراب المضاف فيتغيّر بحسب موقعه من الجملة."
+    },
+    "basvurular": [
+      {
+        "baslik": "İbn Âcurrûm · Cer sebepleri, s. 22",
+        "url": "https://shamela.ws/book/11371/30"
+      }
+    ]
+  },
+  {
+    "baslik": {
+      "tr": "Fâil ve mef‘ûl bih",
+      "ar": "الفاعل والمفعول به"
+    },
+    "ornek": {
+      "tr": "Öğrenci kitabı okudu.",
+      "ar": "قَرَأَ الطَّالِبُ الْكِتَابَ."
+    },
+    "aciklama": {
+      "tr": "Önce قَرَأَ “okudu” fiilini bul. Kim okudu? Öğrenci, yani merfû fâil. Neyi okudu? Kitabı, yani mansup mef‘ûl bih. Fiilin anlamından hareket ederek isimlerin görevini ayır.",
+      "ar": "ابدأ بالفعل «قرأ». مَن قرأ؟ الطالبُ، وهو الفاعل المرفوع. ماذا قرأ؟ الكتابَ، وهو المفعول به المنصوب. استعن بمعنى الفعل لتعرف وظيفة كلّ اسم."
+    },
+    "basvurular": [
+      {
+        "baslik": "İbn Âcurrûm · Fâil, s. 11",
+        "url": "https://shamela.ws/book/11371/9"
+      },
+      {
+        "baslik": "İbn Âcurrûm · Mef‘ûl bih, s. 17",
+        "url": "https://shamela.ws/book/11371/20"
+      }
+    ]
+  },
+  {
+    "baslik": {
+      "tr": "Mübtedâ ve haber",
+      "ar": "المبتدأ والخبر"
+    },
+    "ornek": {
+      "tr": "Kitap faydalıdır.",
+      "ar": "الْكِتَابُ مُفِيدٌ."
+    },
+    "aciklama": {
+      "tr": "Hakkında konuştuğumuz isim الْكِتَابُ mübtedâdır. Ona yüklediğimiz özellik مُفِيدٌ haberdir. Bu cümlede ikisi de merfûdur. Haber başka örneklerde bir cümle de olabilir.",
+      "ar": "المبتدأ هنا «الكتاب» وهو ما نتحدّث عنه. والخبر «مفيد» وهو ما أسندناه إليه. كلاهما مرفوع هنا. وقد يأتي الخبر جملةً في أمثلة أخرى."
+    },
+    "basvurular": [
+      {
+        "baslik": "İbn Âcurrûm · Mübtedâ ve haber, s. 12",
+        "url": "https://shamela.ws/book/11371/11"
+      }
+    ]
+  },
+  {
+    "baslik": {
+      "tr": "Edat ve mebnî kelime",
+      "ar": "الحرف والمبنيّ"
+    },
+    "ornek": {
+      "tr": "kitapta · kitap ve kalem",
+      "ar": "فِي الْكِتَابِ · الْكِتَابُ وَالْقَلَمُ"
+    },
+    "aciklama": {
+      "tr": "İlk örnekte فِي harf-i cerdir ve kitabı gösteren ismi cer eder. İkincide وَ iki ismi birbirine bağlar. Her iki edat da mebnîdir, sonları âmile göre değişmez. Bu harflere kök ve vezin verilmez.",
+      "ar": "في المثال الأوّل جرّت «في» اسم «الكتاب». وفي الثاني عطفت الواو «القلم» على «الكتاب». والحرفان مبنيّان، فلا يتغيّر آخرهما بتغيّر العوامل، ولا يُطلب لهما جذر أو وزن."
+    },
+    "basvurular": [
+      {
+        "baslik": "İbn Âcurrûm · Cer sebepleri, s. 22",
+        "url": "https://shamela.ws/book/11371/30"
+      },
+      {
+        "baslik": "İbn Âcurrûm · Atıf, s. 15",
+        "url": "https://shamela.ws/book/11371/16"
+      }
+    ]
+  },
+  {
+    "baslik": {
+      "tr": "Muzâride ref‘, nasb ve cezm",
+      "ar": "رفع المضارع ونصبه وجزمه"
+    },
+    "ornek": {
+      "tr": "yazar · yazmayacak · yazmadı",
+      "ar": "يَكْتُبُ · لَنْ يَكْتُبَ · لَمْ يَكْتُبْ"
+    },
+    "aciklama": {
+      "tr": "Aynı fiilin sonundaki bâya bak. İlkinde damme ref‘ alâmetidir. لَنْ fiili nasb eder, sonunda fetha görürsün. لَمْ fiili cezm eder, bu örnekte cezm alâmeti sükûndur.",
+      "ar": "انظر إلى الباء في آخر الفعل. في الأوّل الضمّة علامة الرفع. ونصبت «لن» الفعل بالفتحة. وجزمت «لم» الفعل، وعلامة الجزم هنا السكون."
+    },
+    "basvurular": [
+      {
+        "baslik": "İbn Âcurrûm · Fiiller, s. 10",
+        "url": "https://shamela.ws/book/11371/7"
+      },
+      {
+        "baslik": "İbn Âcurrûm · Cezm, s. 8",
+        "url": "https://shamela.ws/book/11371/5"
+      }
+    ]
+  }
+]

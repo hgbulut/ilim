@@ -1,0 +1,1350 @@
+{
+  "surum": 1,
+  "durum": "İlmî inceleme bekliyor",
+  "uyari": "Türkçe ve Arapça dersler, açıklamalar ve alıştırmalar yapay zekâ destekli taslaklardır. Yalnız “Özgün ibare” alanı kaynaktan aynen aktarılır. Mezhep adı müellifin ilmî çevresini belirtir. Görüşün kime ait olduğunu her pasajda ayrıca incele.",
+  "muellifler": [
+    {
+      "ad": "Gazzâlî",
+      "mezhep": "Şâfiî",
+      "biyografi": "https://islamansiklopedisi.org.tr/gazzali",
+      "kitaplar": [
+        5459
+      ],
+      "adlar": [
+        "Gazali",
+        "Gazâlî",
+        "Gazzali",
+        "الغزالي"
+      ]
+    },
+    {
+      "ad": "İbn Kudâme",
+      "mezhep": "Hanbelî",
+      "biyografi": "https://islamansiklopedisi.org.tr/ibn-kudame-muvaffakuddin",
+      "kitaplar": [
+        12010
+      ],
+      "adlar": [
+        "ابن قدامة"
+      ]
+    },
+    {
+      "ad": "Serahsî",
+      "mezhep": "Hanefî",
+      "biyografi": "https://islamansiklopedisi.org.tr/serahsi-semsuleimme",
+      "kitaplar": [
+        6301,
+        5423
+      ],
+      "adlar": [
+        "السرخسي"
+      ]
+    },
+    {
+      "ad": "İmam Şâfiî",
+      "mezhep": "Şâfiî",
+      "biyografi": "https://islamansiklopedisi.org.tr/safii",
+      "kitaplar": [
+        8180,
+        1655
+      ],
+      "adlar": [
+        "الشافعي"
+      ]
+    },
+    {
+      "ad": "İbn Rüşd el-Hafîd",
+      "mezhep": "Mâlikî",
+      "biyografi": "https://islamansiklopedisi.org.tr/ibn-rusd--torun",
+      "kitaplar": [
+        21739
+      ],
+      "adlar": [
+        "İbn Rüşd",
+        "ابن رشد"
+      ]
+    },
+    {
+      "ad": "İbn Hazm",
+      "mezhep": "Zâhirî",
+      "biyografi": "https://islamansiklopedisi.org.tr/ibn-hazm",
+      "kitaplar": [
+        10432
+      ],
+      "adlar": [
+        "ابن حزم"
+      ]
+    },
+    {
+      "ad": "Cüveynî",
+      "mezhep": "Şâfiî",
+      "biyografi": "https://islamansiklopedisi.org.tr/cuveyni-imamul-haremeyn",
+      "kitaplar": [
+        7439
+      ],
+      "adlar": [
+        "الجويني"
+      ]
+    },
+    {
+      "ad": "Zencânî",
+      "mezhep": "Şâfiî",
+      "biyografi": "https://islamansiklopedisi.org.tr/zencani-sehabeddin",
+      "kitaplar": [
+        6298
+      ],
+      "adlar": [
+        "الزنجاني"
+      ]
+    },
+    {
+      "ad": "Şâtıbî",
+      "mezhep": "Mâlikî",
+      "biyografi": "https://islamansiklopedisi.org.tr/satibi-ibrahim-b-musa",
+      "kitaplar": [
+        11435
+      ],
+      "adlar": [
+        "الشاطبي"
+      ]
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "fikih",
+      "tr": "Fıkıh",
+      "ar": "الفِقْه",
+      "adlar": [
+        "fıkh",
+        "فقه"
+      ],
+      "tanim": "İnsanın yaptıklarına ilişkin dinî hükümleri bilmeyi konu alan ilim. Kelime dilde bir şeyi anlamayı da ifade eder.",
+      "arapca": "يبحث الفقه في أحكام أفعال الناس.",
+      "ornek": "“Bu abdest geçerli mi?” sorusu belli bir davranışın hükmünü araştırır.",
+      "ayrim": "Sözlükteki geniş anlam ile bir ilim dalının adını ayır. İki metinde de insanın fiili tarifin merkezinde.",
+      "ilgili": [
+        "usul",
+        "hukum",
+        "sihhat"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/fikih",
+        "yazar": "Hayreddin Karaman",
+        "bolum": "Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B01"
+          ],
+          "tur": "Tarif",
+          "baslik": "Sorumlu kişinin fiilleri",
+          "aciklama": "Gazzâlî kelimenin anlama ile ilgili geniş kullanımından hareket eder. Fakihlerin kullanımında kapsamı dinen sorumlu kişilerin fiillerine bağlı şer‘î hükümlerle sınırlar."
+        },
+        {
+          "pasajlar": [
+            "B02"
+          ],
+          "tur": "Tarif",
+          "baslik": "Hükümlerin çeşitleri",
+          "aciklama": "İbn Kudâme fiillerin şer‘î hükümlerini bilmekten söz eder. Helâl ve haramın yanına sıhhat ve fesadı da koyar. Bir işlemin geçerliliği de bu alanın içindedir."
+        }
+      ]
+    },
+    {
+      "id": "usul",
+      "tr": "Fıkıh usulü",
+      "ar": "أُصُول الفِقْه",
+      "adlar": [
+        "usûl-i fıkıh",
+        "usul",
+        "اصول الفقه"
+      ],
+      "tanim": "Bir hükme hangi dayanaklarla ve hangi kurallarla ulaşılabileceğini inceleyen ilim.",
+      "arapca": "يدرس أصول الفقه أدلة الأحكام وطرق فهمها.",
+      "ornek": "Bir metinde emir geçiyor. Emir hangi şartlarda bir davranışı zorunlu kılar? Bu bir usul sorusudur.",
+      "ayrim": "İbn Kudâme incelemenin genel düzeyini, Gazzâlî ise bu incelemenin aşamalarını öne çıkarır.",
+      "ilgili": [
+        "fikih",
+        "delil",
+        "delalet",
+        "ictihad"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/usul-i-fikih",
+        "yazar": "Asım Cüneyd Köksal ve İbrahim Kâfi Dönmez",
+        "bolum": "Usûl-i Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B03",
+            "B11"
+          ],
+          "tur": "Tarif",
+          "baslik": "Genel olarak deliller",
+          "aciklama": "İbn Kudâme delilleri topluca ele alan usul incelemesini belli bir mesele için tek tek delil incelemekten ayırır. Ardından delillerin hükmü nasıl gösterdiğini sorar."
+        },
+        {
+          "pasajlar": [
+            "B10",
+            "A02"
+          ],
+          "tur": "Tarif",
+          "baslik": "Kaynak, anlam ve çıkarım",
+          "aciklama": "Gazzâlî burada Kitap, sünnet ve icmâın nasıl sabit olduğunu, geçerlilik şartlarını ve hükümlere nasıl delâlet ettiğini inceler. Hükmün delilden nasıl elde edildiğini ayrıca ele alır."
+        }
+      ]
+    },
+    {
+      "id": "hukum",
+      "tr": "Hüküm",
+      "ar": "الحُكْم",
+      "adlar": [
+        "ahkâm",
+        "hükm",
+        "الحكم الشرعي",
+        "أحكام"
+      ],
+      "tanim": "Bir davranışın dinen nasıl değerlendirildiğini konuşurken kullandığımız terim. Bazı tariflerde bildirimin kendisi, bazılarında bildirimle ortaya çıkan sonuç öne çıkar.",
+      "arapca": "قد يُراد بالحكم خطاب الشرع أو أثر ذلك الخطاب.",
+      "ornek": "Bir metin bir işi yapmayı istiyor. Bu istek ile o işin zorunlu oluşu arasındaki farkı düşün.",
+      "ayrim": "Beyânûnî, kelâmcı usulcülerin hitaba, Hanefî fakihlerin hitabın eserine ağırlık veren tariflerini karşılaştırır. Bu ayrım TDV maddesinden alınan ikincil bilgidir. Buradaki Hanefî metni doğrudan bir hüküm tarifi vermiyor.",
+      "ilgili": [
+        "delil",
+        "farz",
+        "sihhat",
+        "mukellef",
+        "teklif"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/hukum",
+        "yazar": "Muhammad Abu al-Fath Bayanuni",
+        "bolum": "Hüküm · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B07"
+          ],
+          "tur": "Tarif",
+          "baslik": "Davranışa yönelen hitap",
+          "aciklama": "Gazzâlî hükmü, dinen sorumlu kişilerin fiilleriyle ilgili olduğu yönüyle şer‘in hitabı olarak tarif eder. Hitap burada dinî bildirimi anlatır."
+        },
+        {
+          "pasajlar": [
+            "B21"
+          ],
+          "tur": "Tasnif",
+          "baslik": "Yapmak, bırakmak ve seçim",
+          "aciklama": "İbn Kudâme yükümlülükle ilgili hükümleri vâcip, mendup, mubah, mekruh ve yasak olarak beşe ayırır. Fiilin istenmesini, terk edilmesinin istenmesini ve seçimin kişiye bırakılmasını inceler."
+        },
+        {
+          "pasajlar": [
+            "A03"
+          ],
+          "tur": "Kullanım",
+          "baslik": "Hükmün metinden çıkarılması",
+          "aciklama": "Serahsî bir hükmün hangi yollarla metne dayandırıldığını sınıflandırır. Bu bağlamda okurun aradığı şey sözün hangi hükmü gösterdiğidir."
+        }
+      ]
+    },
+    {
+      "id": "delil",
+      "tr": "Delil",
+      "ar": "الدَّلِيل",
+      "adlar": [
+        "edille",
+        "أدلة",
+        "دليل"
+      ],
+      "tanim": "Bir iddiayı neye dayanarak kabul ettiğimizi gösteren dayanak. Teknik kullanımda bu dayanağın ne ölçüde kesinlik sağladığı da sorulur.",
+      "arapca": "الدليل ما يُستدلّ به على المطلوب.",
+      "ornek": "Bir araştırmacı bir âyeti kaynak gösteriyor. Âyeti bulduktan sonra savunduğu sonuca o ifadeden nasıl ulaştığını da sor.",
+      "ayrim": "Bardakoğlu’nun aktardığı geniş kullanım kesin ve zannî dayanakları içerir. Dar kullanımda delil kesin bilgiyle sınırlanabilir. Aşağıdaki pasajlar bu iki teknik tarifi müelliflere atfetmek için yeterli değildir.",
+      "ilgili": [
+        "hukum",
+        "delalet",
+        "haber",
+        "kiyas",
+        "huccet",
+        "kati",
+        "zanni"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/delil",
+        "yazar": "Ali Bardakoğlu",
+        "bolum": "Delil · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "A01"
+          ],
+          "tur": "Kullanım",
+          "baslik": "Bilginin dayandığı yön",
+          "aciklama": "Şâfiî bir şey hakkında konuşanın bilgisini nereye dayandırdığını sorar. Kitap, sünnet, icmâ ve kıyası sayar. Bu pasaj delilin işlevini gösterir."
+        },
+        {
+          "pasajlar": [
+            "B03"
+          ],
+          "tur": "Kullanım",
+          "baslik": "Delilin genel türü",
+          "aciklama": "İbn Kudâme fıkıh usulünü tarif ederken delilleri genel biçimde ele alır. Bir âyetin incelenmesiyle âyetlerden hüküm çıkarmanın genel kuralları farklı ölçeklerdedir."
+        },
+        {
+          "pasajlar": [
+            "B26"
+          ],
+          "tur": "Nakil",
+          "baslik": "Amel için dayanak",
+          "aciklama": "Serahsî, farklı beldelerin fakihlerinden güvenilir bir kişinin haberinin amel için hüccet olduğunu aktarır. Burada hüccet, davranışı dayandırmaya elverişli gerekçeyi anlatır."
+        }
+      ]
+    },
+    {
+      "id": "farz",
+      "tr": "Farz",
+      "ar": "الفَرْض",
+      "adlar": [
+        "فرض",
+        "farîza",
+        "فريضة"
+      ],
+      "tanim": "Yapılması bağlayıcı biçimde istenen fiil için kullanılan terim. Bazı usulcüler farz adını kullanmak için dayanağın kesin olmasını da arar.",
+      "arapca": "الفرض مطلوب على وجه الإلزام، وقد يُشترط في تسميته قطعيّة الدليل.",
+      "ornek": "Bir ders kitabında “farz” ve “vâcip” iki ayrı başlıkta. Başka bir kitapta ikisi aynı başlıkta. Önce yazarların hangi ölçüyü kullandığını bul.",
+      "ayrim": "Serahsî’nin ayrımını Gazzâlî’nin cümlesine taşırsan metne yazarın kullanmadığı bir derece farkı ekleyebilirsin.",
+      "ilgili": [
+        "vacip",
+        "hukum",
+        "delil",
+        "kati"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/farz",
+        "yazar": "İbrahim Kâfi Dönmez",
+        "bolum": "Farz"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B06",
+            "B08"
+          ],
+          "tur": "Tarif",
+          "baslik": "Delilin kesinliği",
+          "aciklama": "Serahsî farzın kesin bilgi sağlayan bir delille sabit olduğunu söyler. Vâciple ortak yönü her ikisinin de yerine getirilmesinin gerekmesidir."
+        },
+        {
+          "pasajlar": [
+            "B04"
+          ],
+          "tur": "Terim tercihi",
+          "baslik": "İki ad, aynı anlam",
+          "aciklama": "Gazzâlî kendi kullanımında farz ile vâcibi eş anlamlı sayar. Delillerin farklı kesinlik derecelerinde olması ile bu farkın adlandırmaya yansıması ayrı sorulardır."
+        },
+        {
+          "pasajlar": [
+            "B05",
+            "B09"
+          ],
+          "tur": "İki rivayet",
+          "baslik": "Eşitlik ve daha güçlü oluş",
+          "aciklama": "İbn Kudâme bir rivayette farzın vâcip ile bir olduğunu, diğerinde farzın daha güçlü sayıldığını kaydeder. İkinci rivayetin açıklamalarından biri kesinlik ölçüsüdür."
+        }
+      ]
+    },
+    {
+      "id": "vacip",
+      "tr": "Vâcip",
+      "ar": "الوَاجِب",
+      "adlar": [
+        "واجب",
+        "vacib",
+        "vücûb",
+        "وجوب"
+      ],
+      "tanim": "Yerine getirilmesi zorunlu görülen fiil. Terimin farzla ilişkisi okuduğun esere göre değişebilir.",
+      "arapca": "الواجب ما يلزم فعله، وعلاقته بالفرض تختلف باختلاف الاصطلاح.",
+      "ornek": "Bir yazar bir davranışa yalnızca “vâcip” demiş. Bu tek kelimeden yazarın delili kesin saymadığı sonucuna varabilir misin?",
+      "ayrim": "Önce yazarın sözlüğünü belirle. Serahsî’nin ayırımında kesin bilgi vermeyen delil de davranışı bağlayabilir. Gazzâlî’nin vâcip kelimesinden tek başına delilin derecesi okunamaz.",
+      "ilgili": [
+        "farz",
+        "hukum",
+        "haber",
+        "zanni"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/vacip--fikih",
+        "yazar": "İbrahim Kâfi Dönmez",
+        "bolum": "Vâcip"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B08",
+            "B06"
+          ],
+          "tur": "Tarif",
+          "baslik": "Yapılması gerekli, delili kesinlik vermiyor",
+          "aciklama": "Serahsî vâcibi, yerine getirilmesi gerektiği halde delili kesin bilgi vermeyen yükümlülük için kullanır. Zannî burada delilin kesinlik derecesini anlatır. Fiil yine bağlayıcıdır."
+        },
+        {
+          "pasajlar": [
+            "B04"
+          ],
+          "tur": "Terim tercihi",
+          "baslik": "Farz ile eş anlamlı",
+          "aciklama": "Gazzâlî her iki adı aynı bağlayıcı talep için kullanır. Buradan hareketle vâcibe kendiliğinden daha düşük bir derece verilemez."
+        },
+        {
+          "pasajlar": [
+            "B21",
+            "B05",
+            "B09"
+          ],
+          "tur": "Tasnif ve nakil",
+          "baslik": "Beş hüküm içinde vâcip",
+          "aciklama": "İbn Kudâme beşli tasnifte vâcibi sayar. Farzla ilişkisine geçtiğinde iki ayrı rivayet sunar. İlk başlığın adına bakarak tartışmayı kapatmamak gerekir."
+        }
+      ]
+    },
+    {
+      "id": "sihhat",
+      "tr": "Sıhhat",
+      "ar": "الصِّحَّة",
+      "adlar": [
+        "صحيح",
+        "sahih",
+        "geçerlilik",
+        "صحة"
+      ],
+      "tanim": "Bir ibadetin veya işlemin geçerli sayılması. İbadette aranan şartlara uygunluk ile sonradan yeniden yapma borcunun düşmesi bazen ayrı ölçülerdir.",
+      "arapca": "تُبحث صحّة العبادة من جهة موافقة الشرع أو سقوط القضاء.",
+      "ornek": "Bir kişi gerekli şartları yerine getirdiğini sanarak ibadet ediyor. Sonra bir eksiklik öğreniyor. O andaki uygunluk ile tekrar borcunu ayrı ayrı sor.",
+      "ayrim": "Gazzâlî’nin aktardığı iki grup birer mezhep etiketi değildir. Abdest örneğindeki müellifler ise geçerliliği somut bir şart üzerinden tartışıyor.",
+      "ilgili": [
+        "niyet",
+        "hukum",
+        "fikih",
+        "ehliyet"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/sihhat",
+        "yazar": "H. Yunus Apaydın",
+        "bolum": "Sıhhat"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B13"
+          ],
+          "tur": "Nakil",
+          "baslik": "Kelâmcıların ölçüsü",
+          "aciklama": "Gazzâlî kelâmcıların ibadette şer‘e uygunluğu esas aldığını aktarır. Bu kullanımda sonradan kazâ gerekmesi tek başına ilk nitelemeyi belirlemez."
+        },
+        {
+          "pasajlar": [
+            "B14"
+          ],
+          "tur": "Nakil",
+          "baslik": "Fakihlerin ölçüsü",
+          "aciklama": "Gazzâlî’nin fakihlere nispet ettiği kullanımda ibadetin yeterli olması ve kazâ borcunu düşürmesi öne çıkar. Kazâ, burada ibadeti vakti geçtikten sonra yerine getirmektir."
+        },
+        {
+          "pasajlar": [
+            "B18"
+          ],
+          "tur": "Kullanım",
+          "baslik": "İşlemden doğan sonuç",
+          "aciklama": "Gazzâlî, bir hükmü doğurması beklenen sebebin o sonucu vermesi üzerinden sıhhati açıklar. Bir işlemin hedeflenen hukukî etkiyi doğurması bunun örneğidir."
+        },
+        {
+          "pasajlar": [
+            "A09"
+          ],
+          "tur": "Uygulama",
+          "baslik": "Abdestin yeterli olması",
+          "aciklama": "Şâfiî’nin metninde “yeterli olma” anlamındaki ifade niyete bağlanır. Bu örnek, sıhhat başlığında aranan soruyu gösterir."
+        },
+        {
+          "pasajlar": [
+            "A10"
+          ],
+          "tur": "Uygulama",
+          "baslik": "Geçerlilik için aranan şart",
+          "aciklama": "Serahsî aynı işlemde niyeti şart koşmayı metne ilâve sayar. Bu gerekçeyle niyetsiz abdestin geçerliliğini kabul eder."
+        }
+      ]
+    },
+    {
+      "id": "niyet",
+      "tr": "Niyet",
+      "ar": "النِّيَّة",
+      "adlar": [
+        "نية",
+        "قصد",
+        "kast"
+      ],
+      "tanim": "Bir işi hangi maksatla yaptığımızı belirleyen iç yöneliş. Fıkıhta bunun bir ibadetin geçerliliği için şart olup olmadığı ayrıca araştırılır.",
+      "arapca": "النية قصد الفعل، ويُبحث اشتراطها في العبادة.",
+      "ornek": "Serinlemek için yıkanmak ile ibadet maksadıyla yıkanmak dışarıdan benzer görünebilir. Burada tartıştığımız örnek yalnızca abdesttir.",
+      "ayrim": "Şâfiî ve Serahsî’nin metinlerinde birer hüküm ve gerekçe ara. İbn Rüşd’ün metninde iki görüşün neden ayrıldığını bul. Bu son görevdeki açıklamayı onun kişisel tercihi olarak kaydetme.",
+      "ilgili": [
+        "sihhat",
+        "nesih",
+        "fikih"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/niyet",
+        "yazar": "İbrahim Kâfi Dönmez",
+        "bolum": "Niyet"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "A09"
+          ],
+          "tur": "Uygulama",
+          "baslik": "Yeterlilik için niyet",
+          "aciklama": "Şâfiî, abdestin ancak niyetle yeterli olacağını bildirir. Alıntıdaki “illâ” sözü istisnayı, dolayısıyla burada aranan şartı görmeye yardım eder."
+        },
+        {
+          "pasajlar": [
+            "A10"
+          ],
+          "tur": "Gerekçe",
+          "baslik": "Şart ekleme sorusu",
+          "aciklama": "Serahsî, niyeti abdestin geçerlilik şartı yapmayı nassın bildirdiğine bir ilâve sayar. Nass bu tartışmada hükmün dayandığı metindir."
+        },
+        {
+          "pasajlar": [
+            "A11"
+          ],
+          "tur": "İhtilaf açıklaması",
+          "baslik": "Abdestin hangi yönü ağır basıyor?",
+          "aciklama": "İbn Rüşd ihtilafı, abdestin sırf ibadet olma yönüyle temizlik yönü arasında nasıl konumlandırıldığına bağlar. Burada iki yaklaşımın gerekçesini anlatır."
+        },
+        {
+          "pasajlar": [
+            "A13"
+          ],
+          "tur": "Uygulama",
+          "baslik": "Usul kuralının örneği",
+          "aciklama": "Zencânî, kendi çevresindeki niyet şartını metne ilâve tartışmasının örnekleri arasında verir. Bu nüshanın dijital sayfa eşleştirmesi yeniden incelenmeli."
+        }
+      ]
+    },
+    {
+      "id": "haber",
+      "tr": "Haber-i vâhid",
+      "ar": "خَبَر الوَاحِد",
+      "adlar": [
+        "âhâd",
+        "خبر الآحاد",
+        "haber-i vahid",
+        "sübût",
+        "ثبوت",
+        "ahad haber"
+      ],
+      "tanim": "Bir aktarımın hangi yolla bize ulaştığını anlatan terim. Gazzâlî’nin buradaki kullanımında aktarım, kesin bilgi sağlayan yaygın nakil düzeyine ulaşmamıştır. Bu düzeye tevâtür denir.",
+      "arapca": "خبر الواحد عند الغزالي هنا ما لم يبلغ حدّ التواتر.",
+      "ornek": "Bir haberi beş kişi anlatmış. Sadece bu sayıya bakarak Gazzâlî’nin onu bu başlığın dışında tuttuğunu söyleyebilir misin?",
+      "ayrim": "Sübût, haberin kaynağına aidiyetinin ne ölçüde ortaya konduğudur. Bir haberin bu grupta sayılması, tek başına onun uydurma yahut güvenilir olduğunu göstermez. Kabul şartları ayrıca incelenir.",
+      "ilgili": [
+        "delalet",
+        "delil",
+        "vacip",
+        "tevatur",
+        "subut",
+        "huccet"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/haber-i-vahid",
+        "yazar": "H. Yunus Apaydın",
+        "bolum": "Haber-i Vâhid · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B25"
+          ],
+          "tur": "Tarif",
+          "baslik": "Tek kişiyle sınırlı olmayan kullanım",
+          "aciklama": "Gazzâlî bu bölümde tevâtüre ulaşmamış haberleri kapsayan bir terim kullandığını açıklar. Birkaç kişinin naklini de örnek verir. Bu tarifi bütün usulcülerin tasnifine taşımamak gerekir."
+        },
+        {
+          "pasajlar": [
+            "B26"
+          ],
+          "tur": "Nakil",
+          "baslik": "Amel ve kesin bilginin ayrılması",
+          "aciklama": "Serahsî, farklı beldelerin fakihlerine nispetle adalet vasfı taşıyan kişinin haberinin dinî konularda amele dayanak olabileceğini, kesin bilgi sağlamadığını aktarır. İbare haberle ne yapılabileceğini tartışır."
+        }
+      ]
+    },
+    {
+      "id": "delalet",
+      "tr": "Delâlet",
+      "ar": "الدَّلَالَة",
+      "adlar": [
+        "دلالة",
+        "دلالات",
+        "ibare",
+        "işaret",
+        "iktizâ"
+      ],
+      "tanim": "Bir sözün bir anlamı göstermesi. Bir metinle hüküm arasında nasıl bağ kurulduğunu incelerken bu terimi kullanırız.",
+      "arapca": "الدلالة هي الطريق من اللفظ إلى المعنى.",
+      "ornek": "Bir ifade bir şeyi açıkça söylüyor. Aynı ifadeden dolaylı bir başka sonuç çıkarıldığında o sonuca hangi yolla ulaşıldığı da açıklanmalı.",
+      "ayrim": "Serahsî’nin dörtlü ayırımında “nassın delâleti” özel bir yolun adıdır. Gazzâlî ve İbn Kudâme’deki genel “delâlet yolları” ifadesini bu tek başlığa indirgeme.",
+      "ilgili": [
+        "haber",
+        "delil",
+        "usul",
+        "subut"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/delalet",
+        "yazar": "Ali Bardakoğlu",
+        "bolum": "Delâlet · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "A03"
+          ],
+          "tur": "Tasnif",
+          "baslik": "Dört farklı yol",
+          "aciklama": "Serahsî metnin doğrudan ifadesini (ibare), dolaylı işaretini, anlamının başka bir durumu da kapsamasını (nassın delâleti) ve sözün gerektirdiği örtük unsuru (iktizâ) ayırır. Bunlar ilk okuma için kısa karşılıklardır."
+        },
+        {
+          "pasajlar": [
+            "B10"
+          ],
+          "tur": "Kullanım",
+          "baslik": "Kaynağı belirledikten sonra anlam",
+          "aciklama": "Gazzâlî, dayanağın sabit olması ve geçerlilik şartları yanında onun hükmü nasıl gösterdiğini ayrı bir inceleme konusu yapar."
+        },
+        {
+          "pasajlar": [
+            "B11"
+          ],
+          "tur": "Kullanım",
+          "baslik": "Nakledilen delilin hükme yöneltmesi",
+          "aciklama": "İbn Kudâme usulcünün işini anlatırken nakle dayalı delillerin hükümlere nasıl delâlet ettiğini araştırmaktan söz eder. Bu cümle belli bir dörtleme vermiyor."
+        }
+      ]
+    },
+    {
+      "id": "icma",
+      "tr": "İcmâ",
+      "ar": "الإِجْمَاع",
+      "adlar": [
+        "icmâ‘",
+        "إجماع",
+        "ittifak"
+      ],
+      "tanim": "Bir dinî meselede yetkili sayılan kimselerin görüş birliği. Kimin katılımının arandığı ve bu birliğin nasıl bilindiği tanımın önemli parçalarıdır.",
+      "arapca": "من أسئلة الإجماع مَن يتّفق وكيف يُعرف اتّفاقهم.",
+      "ornek": "Üç kitapta aynı sonuç yazıyor. Bu üç kayıt bize kimlerin görüşünü bildiriyor? Diğer görüşleri nerede araştıracağız?",
+      "ayrim": "İcmâ tarifi, nasıl gerçekleştiği, tespit edilmesi ve niçin bağlayıcı olduğu ayrı meselelerdir. Birkaç benzer görüş bulmak icmâ kaydı açmaya yetmez.",
+      "ilgili": [
+        "delil",
+        "kiyas",
+        "ictihad",
+        "huccet"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/icma",
+        "yazar": "İbrahim Kâfi Dönmez",
+        "bolum": "İcmâ"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B16"
+          ],
+          "tur": "Tarif",
+          "baslik": "Dinî konuda ittifak",
+          "aciklama": "Gazzâlî tarifine Muhammed ümmetinin dinî bir husustaki ittifakıyla başlar. Kimin görüşünün hesaba katılacağı için ilerideki kayıt ve ayrıntılar da okunmalıdır."
+        },
+        {
+          "pasajlar": [
+            "B17"
+          ],
+          "tur": "Tasnif",
+          "baslik": "İttifak nasıl beliriyor?",
+          "aciklama": "Serahsî icmâın rüknünü azîmet ve ruhsat diye ayırır. Azîmette, ilgili kişilerin tamamının sözle veya fiille anlaşmasını ele alır. Bir konunun herkesi ilgilendirip ilgilendirmediğini de sorar."
+        },
+        {
+          "pasajlar": [
+            "B19"
+          ],
+          "tur": "Gerekçe",
+          "baslik": "İttifak ne zaman yeterli?",
+          "aciklama": "İbn Kudâme bir kuşağın sona ermesini bekleme tartışmasında asıl dayanağı kişilerin görüş birliğinde görür. İttifakın daha sonra sürmesi ile ilk gerçekleşme anını ayırır."
+        },
+        {
+          "pasajlar": [
+            "A05"
+          ],
+          "tur": "Tartışma",
+          "baslik": "Mümkün oluş ve bağlayıcılık",
+          "aciklama": "Cüveynî icmâın gerçekleşebilmesi ile onun hüccet olduğunu gösteren yolları ele alır. Bir olgunun meydana gelmesi ve delil sayılması farklı araştırma sorularıdır."
+        }
+      ]
+    },
+    {
+      "id": "kiyas",
+      "tr": "Kıyas",
+      "ar": "القِيَاس",
+      "adlar": [
+        "قياس",
+        "illet",
+        "asıl",
+        "fer‘"
+      ],
+      "tanim": "Ortak bir gerekçe sebebiyle bir olayın hükmünü başka bir olay için de ele alma yolu. Bu yöntemin geçerliliği hakkında farklı görüşler vardır.",
+      "arapca": "في القياس يُربط الفرع بالأصل لجامع بينهما.",
+      "ornek": "Bir araştırmacı yeni bir olayı eski bir olaya benzetiyor. İki olayda ortak gördüğü özellik ne? Hükmün o özelliğe bağlı olduğunu nasıl gösteriyor?",
+      "ayrim": "Bir metin kıyasın yapısını anlatabilir, bir başkası onu içtihatla birlikte ele alabilir, bir üçüncüsü delil olmasına itiraz edebilir. Önce metnin hangi soruya cevap verdiğini belirle.",
+      "ilgili": [
+        "ictihad",
+        "delil",
+        "icma"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/kiyas",
+        "yazar": "H. Yunus Apaydın",
+        "bolum": "Kıyas · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B27",
+            "A06"
+          ],
+          "tur": "Tarif",
+          "baslik": "Dört unsur",
+          "aciklama": "İbn Kudâme, ortak bir özellik sebebiyle yeni olayın hüküm bakımından asla bağlanmasını anlatır. İlk olay asıl, yeni olay fer‘, hükmü bağlayan gerekçe illet, taşınan değerlendirme ise hükümdür."
+        },
+        {
+          "pasajlar": [
+            "B15"
+          ],
+          "tur": "Terim tercihi",
+          "baslik": "İçtihatla aynı anlam",
+          "aciklama": "Şâfiî er-Risâle’nin bu soru ve cevaplarında kıyas ve içtihadı bir anlamın iki adı olarak kullanır. Bu pasajı sonraki bütün yazarların sözlüğüne genellememek gerekir."
+        },
+        {
+          "pasajlar": [
+            "A07"
+          ],
+          "tur": "İtiraz",
+          "baslik": "Kıyası reddedenin ispat sorumluluğu",
+          "aciklama": "İbn Hazm kıyası geçerli bir delil olarak kabul etmez. Burada dikkat çektiği husus, bu reddin doğruluğunu savunanların da gerekçe göstermekle yükümlü olmasıdır."
+        }
+      ]
+    },
+    {
+      "id": "ictihad",
+      "tr": "İçtihat",
+      "ar": "الاِجْتِهَاد",
+      "adlar": [
+        "ictihad",
+        "içtihad",
+        "اجتهاد",
+        "müçtehit"
+      ],
+      "tanim": "İlmî yeterliliği olan bir kişinin, bir meselenin hükmünü dayanaklarından anlayabilmek için gücünü sonuna kadar kullanması.",
+      "arapca": "يبذل المجتهد وسعه في طلب الحكم من أدلته.",
+      "ornek": "Bir usulcü genel bir ifadenin kapsamını araştırıyor. Bu çabayı içtihat saymak için mutlaka iki olay arasında kıyas kurması gerekir mi?",
+      "ayrim": "Aynı Şâfiî geleneği içinde iki farklı kullanım görünüyor. Şâfiî’nin bu pasajı ve Gazzâlî’nin itirazı, mezhep adının tek başına terimin kapsamını belirlemediğini gösteriyor.",
+      "ilgili": [
+        "kiyas",
+        "usul",
+        "delalet"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/ictihad",
+        "yazar": "H. Yunus Apaydın",
+        "bolum": "İctihad"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B15"
+          ],
+          "tur": "Terim tercihi",
+          "baslik": "Kıyasla birlikte kullanım",
+          "aciklama": "Şâfiî’ye bu iki kelimenin farklı olup olmadığı sorulur. Burada aynı anlama geldiklerini söyler ve hükmü araştırma çabasını kıyasla ifade eder."
+        },
+        {
+          "pasajlar": [
+            "B22",
+            "B23"
+          ],
+          "tur": "Tarif",
+          "baslik": "Kıyastan daha geniş bir çaba",
+          "aciklama": "Gazzâlî içtihadın hükmü ararken bütün gücü kullanmayı anlattığını söyler. Genel ifadelerin kapsamını araştırmak da bu alana girer. Dolayısıyla kıyas onun bir parçasıdır."
+        },
+        {
+          "pasajlar": [
+            "B24"
+          ],
+          "tur": "Gerekçe",
+          "baslik": "Genel ifadeleri inceleme örneği",
+          "aciklama": "İbn Kudâme, genel ifadeleri ve diğer delil yollarını inceleyerek de içtihat yapılabildiğini belirtir. İki terimi özdeş tutmaya bu örnekle itiraz eder."
+        },
+        {
+          "pasajlar": [
+            "A08"
+          ],
+          "tur": "İlke",
+          "baslik": "Fiilin sonuçlarını gözetmek",
+          "aciklama": "Şâtıbî içtihat bahsinde davranışların nereye varacağını hesaba katmaya yer verir. Bu pasaj içtihadın uygulanmasına dair bir ilkeyi gösterir."
+        }
+      ]
+    },
+    {
+      "id": "nesih",
+      "tr": "Nesih",
+      "ar": "النَّسْخ",
+      "adlar": [
+        "nesh",
+        "نسخ",
+        "nassa ziyade",
+        "الزيادة على النص"
+      ],
+      "tanim": "Önceki bir şer‘î hükmün yürürlüğünün daha sonra gelen bir bildirimle sona ermesini konu alan terim. Bu ilişkinin nasıl tarif edildiği tartışmalıdır.",
+      "arapca": "يتناول النسخ انتهاء العمل بحكم سابق بدليل شرعي متأخّر.",
+      "ornek": "Bir metin şartlardan birini bildiriyor. Başka bir metin ek şart getiriyorsa ilk hükmün kapsamı nasıl etkilenir? Usulcüler bu soruda ayrılabiliyor.",
+      "ayrim": "Hükmün süresinin açıklanması ile hükmün kaldırılması iki farklı anlatımdır. Somut bir nesih iddiası için metinleri, sıralarını, kapsamlarını ve birlikte uygulanma ihtimalini ayrıca incele.",
+      "ilgili": [
+        "niyet",
+        "delalet",
+        "hukum"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/nesih--seriat",
+        "yazar": "Ferhat Koca",
+        "bolum": "Nesih · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B20",
+            "A04"
+          ],
+          "tur": "Tarif ve uygulama",
+          "baslik": "Hükmün süresini açıklama",
+          "aciklama": "Serahsî, hükmün ne kadar sürdüğünün açıklanmasını vurgular. Haber-i vâhid bağlamında nassa ilâveyi de nesih kapsamında ele alır. Bu son cümleyi geçtiği şartlardan koparmamak gerekir."
+        },
+        {
+          "pasajlar": [
+            "B12"
+          ],
+          "tur": "Tarif",
+          "baslik": "Hükmü kaldırma",
+          "aciklama": "Gazzâlî neshin özünü kaldırma olarak ifade eder. Sonraki bildirim gelmeseydi önceki hükmün devam edecek olması bu anlatımda önemlidir."
+        },
+        {
+          "pasajlar": [
+            "A12"
+          ],
+          "tur": "İtiraz",
+          "baslik": "Nassa ilâvenin niteliği",
+          "aciklama": "Zencânî kendi usul çevresi adına nassa ilâveyi nesih saymadıklarını söyler. Bu pasajdaki konum uyuşmazlığı çözülmeden matbu sayfa atfını kesinleştirmemek gerekir."
+        }
+      ]
+    },
+    {
+      "id": "mukellef",
+      "tr": "Mükellef",
+      "ar": "الْمُكَلَّف",
+      "adlar": [
+        "مكلّف",
+        "المحكوم عليه",
+        "mahkûm aleyh",
+        "yükümlü"
+      ],
+      "tanim": "Dinî hitabın bir işi yapma veya bırakma talebine muhatap olan kişi. Usulcü, bu kişinin hitabı anlayıp ona bilinçli olarak uyabilmesinin şartlarını inceler.",
+      "arapca": "الْمُكَلَّفُ هُوَ مَنْ يَتَوَجَّهُ إِلَيْهِ خِطَابُ التَّكْلِيفِ.",
+      "ornek": "Bir çocuk adına mal kaydedilmiş. Malın ona ait olması, onun bütün yükümlülükleri şahsen yerine getirmesinin istendiğini gösterir mi?",
+      "ayrim": "Gazzâlî ile İbn Kudâme’nin ifadeleri birbirine çok yakındır. Serahsî burada tam edâ ehliyetinin ölçüsüne yoğunlaşır. Muhatabın vasıflarını bir fiilin geçerli oluşundan ayır.",
+      "ilgili": [
+        "ehliyet",
+        "teklif",
+        "hukum"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/teklif",
+        "yazar": "Mustafa Sinanoğlu",
+        "bolum": "Teklif"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "C01",
+            "C02"
+          ],
+          "tur": "Tarif",
+          "baslik": "Hitabı anlayan muhatap",
+          "aciklama": "Gazzâlî hükmün muhatabını mükellef diye adlandırır. Akıl ve hitabı anlama şartını, kişinin emre uymaya niyet edebilmesiyle açıklar."
+        },
+        {
+          "pasajlar": [
+            "C05",
+            "C06"
+          ],
+          "tur": "Şart",
+          "baslik": "Anlama ve hakların sabit olması",
+          "aciklama": "İbn Kudâme muhatabın hitabı anlayacak akla sahip olmasını arar. Aynı tartışmada bir çocuğun zimmetinde hakların sabit olabilmesini ayrıca açıklar."
+        },
+        {
+          "pasajlar": [
+            "C08",
+            "C10"
+          ],
+          "tur": "Ölçü",
+          "baslik": "Anlama gücünün görünür işareti",
+          "aciklama": "Serahsî, tam edâ ehliyetinde hitabı kavrama gücüyle fiili yapabilme gücünü ayırır. Aklın ne kadar olgunlaştığını tek tek ölçmenin güçlüğü sebebiyle akıl ile birlikte buluğun ölçü alınmasını açıklar."
+        }
+      ]
+    },
+    {
+      "id": "ehliyet",
+      "tr": "Ehliyet",
+      "ar": "الْأَهْلِيَّة",
+      "adlar": [
+        "أهلية الوجوب",
+        "أهلية الأداء",
+        "zimmet",
+        "vücûb ehliyeti",
+        "edâ ehliyeti",
+        "ذمة"
+      ],
+      "tanim": "Kişinin haklara ve borçlara sahip olabilmesi veya kendi fiilleriyle geçerli sonuçlar doğurabilmesi bakımından taşıdığı elverişlilik. Bu iki yön ayrı incelenir.",
+      "arapca": "تَتَعَلَّقُ أَهْلِيَّةُ الْوُجُوبِ بِثُبُوتِ الْحُقُوقِ، وَأَهْلِيَّةُ الْأَدَاءِ بِأَفْعَالِ الشَّخْصِ.",
+      "ornek": "Çocuğun mirastan pay alabilmesi ile o malı kendi kararıyla satabilmesi iki farklı ehliyet sorusudur.",
+      "ayrim": "Serahsî’nin iki başlıklı tasnifi ile Gazzâlî ve İbn Kudâme’nin zimmet açıklamaları aynı sorunun farklı yönlerini aydınlatır. Son iki ibareden bu müelliflerin tasniflerinin her ayrıntıda özdeş olduğu çıkarılamaz.",
+      "ilgili": [
+        "mukellef",
+        "teklif",
+        "sihhat"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/ehliyet",
+        "yazar": "Ali Bardakoğlu",
+        "bolum": "Ehliyet"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "C07",
+            "C08",
+            "C09"
+          ],
+          "tur": "Tasnif",
+          "baslik": "Vücûb ve edâ",
+          "aciklama": "Serahsî önce vücûb ve edâ ehliyetini ayırır. Ardından eksik ve tam edâ ehliyetini ele alır. Bir fiilin geçerli olabilmesi ile yerine getirilmesinin kişiden istenmesini bu bağlamda farklılaştırır."
+        },
+        {
+          "pasajlar": [
+            "C03"
+          ],
+          "tur": "Gerekçe",
+          "baslik": "İnsan olma vasfı",
+          "aciklama": "Gazzâlî, kişinin zimmetinde hükümlerin sabit olabilmesini insan oluşuyla açıklar. Zimmet, hak ve borçların kişiye bağlandığını anlatan bir hukuk terimidir."
+        },
+        {
+          "pasajlar": [
+            "C06"
+          ],
+          "tur": "Gerekçe",
+          "baslik": "Hak ile edânın muhatabı",
+          "aciklama": "İbn Kudâme, çocuğun zimmetinde bir hakkın sabit olmasıyla o hakkı o anda edâ etmek üzere veliye hitap edilmesini ayırır. İbarede elverişliliğin dayanağı insan olmaktır."
+        }
+      ]
+    },
+    {
+      "id": "teklif",
+      "tr": "Teklif",
+      "ar": "التَّكْلِيف",
+      "adlar": [
+        "تكليف",
+        "emir",
+        "nehiy",
+        "المكلّف به",
+        "hitap"
+      ],
+      "tanim": "Bir kişiden dinî bir hitapla bir davranışın istenmesi veya bir davranışı bırakmasının istenmesi. Muhatap, talep ve istenen fiil ayrı ayrı incelenir.",
+      "arapca": "فِي التَّكْلِيفِ نَبْحَثُ عَنِ الْخِطَابِ وَالْمُكَلَّفِ وَالْفِعْلِ الْمَطْلُوبِ.",
+      "ornek": "“Kitabı geri getir” cümlesinde kimden ne isteniyor? Bu gündelik örneği yalnızca cümlenin parçalarını bulmak için kullan.",
+      "ayrim": "İbn Kudâme hitabın biçimini tarif ediyor. Gazzâlî o talebe bilinçli uymanın imkânını, Serahsî ise edânın ne zaman gerekli olduğunu inceliyor. Üç metin üç ayrı soruya cevap veriyor.",
+      "ilgili": [
+        "mukellef",
+        "ehliyet",
+        "hukum",
+        "vacip"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/teklif",
+        "yazar": "Mustafa Sinanoğlu",
+        "bolum": "Teklif"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "C04",
+            "C05"
+          ],
+          "tur": "Tarif",
+          "baslik": "Emir veya yasak",
+          "aciklama": "İbn Kudâme şer‘î kullanımı emir ya da yasak içeren hitapla açıklar. Şartların bir bölümü kişiye, bir bölümü ondan istenen fiile aittir."
+        },
+        {
+          "pasajlar": [
+            "C02",
+            "C01"
+          ],
+          "tur": "Gerekçe",
+          "baslik": "İtaat ve imtisal",
+          "aciklama": "Gazzâlî teklifin gereğini itaat ve emre uyma olarak açıklar. Emre uymayı amaçlamak, ne istendiğini anlamayı gerektirir."
+        },
+        {
+          "pasajlar": [
+            "C08",
+            "C09"
+          ],
+          "tur": "Uygulama",
+          "baslik": "Edâ talebinin yönelmesi",
+          "aciklama": "Serahsî’nin edâ ehliyeti tartışmasında tam ehliyet, edânın zorunlu oluşu ve buna ilişkin hitabın yönelmesiyle bağlantılıdır. Bu açıklama teklifin bütün türlerini tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "id": "kati",
+      "tr": "Kat‘î",
+      "ar": "الْقَطْعِيّ",
+      "adlar": [
+        "katî",
+        "kat'i",
+        "قطعي",
+        "قطعية",
+        "مقطوع",
+        "yakīn",
+        "اليقين"
+      ],
+      "tanim": "İncelenen yönden karşı ihtimale yer bırakmayacak kesinlikte görülen. Bir metnin aidiyetiyle o metinden çıkarılan anlamın kesinlik derecesi ayrı sorulardır.",
+      "arapca": "قَدْ يَكُونُ النَّصُّ قَطْعِيَّ الثُّبُوتِ وَتَحْتَمِلُ دَلَالَتُهُ أَكْثَرَ مِنْ مَعْنًى.",
+      "ornek": "Eldeki sözün kime ait olduğunu kesin biliyoruz. Bu, cümlenin kapsamıyla ilgili bütün yorum sorunlarını çözmüş olur mu?",
+      "ayrim": "Kat‘î bir niteleme, yakīn bilgi hâli, maktû‘ ise kesin kabul edilen şey için kullanılabilir. Burada birbirine yakın bu kelimelerin hangi nesneye uygulandığını karşılaştırıyoruz.",
+      "ilgili": [
+        "zanni",
+        "subut",
+        "delalet",
+        "farz"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/delil",
+        "yazar": "Ali Bardakoğlu",
+        "bolum": "Delil · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B06"
+          ],
+          "tur": "Terim tercihi",
+          "baslik": "Farzın dayanağı",
+          "aciklama": "Serahsî farzın kesin bilgi veren bir delille sabit olması üzerinde durur. Buradaki kesinlik, yükümlülüğün dayanağına ilişkindir."
+        },
+        {
+          "pasajlar": [
+            "C11"
+          ],
+          "tur": "Ayrım",
+          "baslik": "Zorunluluğun bilgi derecesi",
+          "aciklama": "Gazzâlî vâcibi kesin bilinen ve zanna dayanan diye ayırmayı kabul eder. Bu ayırım için iki ayrı ad kullanmayı gerekli görmez."
+        },
+        {
+          "pasajlar": [
+            "C12",
+            "C13"
+          ],
+          "tur": "İlke",
+          "baslik": "Usulün küllî dayanakları",
+          "aciklama": "Şâtıbî ilk mukaddimede usulün dindeki asıllarının kesinliğini savunur. Delillerin bir bütün halinde taranmasını ifade eden küllî istikrâyı da bu bağlamda ele alır. Bütün tekil fıkıh sonuçlarını bu nitelemeye dahil etme."
+        },
+        {
+          "pasajlar": [
+            "C27"
+          ],
+          "tur": "İlgili tarif",
+          "baslik": "Yakīn ve kesin tasdik",
+          "aciklama": "İbn Kudâme burada yakīni anlatır. Kişinin bir önermeyi kesin biçimde kabul etmesiyle birlikte bu kesinliğin doğruluğundan da emin oluşunu vurgular. Bu pasaj kat‘î lafzının sözlük tarifi olarak kullanılmamalıdır."
+        }
+      ]
+    },
+    {
+      "id": "zanni",
+      "tr": "Zannî",
+      "ar": "الظَّنِّيّ",
+      "adlar": [
+        "ظني",
+        "ظن",
+        "ظنية",
+        "مظنون",
+        "zan",
+        "zann-ı galip"
+      ],
+      "tanim": "Bir ihtimalin diğerine ağır bastığı, karşı ihtimalin ise büsbütün kapanmadığı değerlendirme. Zannın kuvveti aynı kalmayabilir.",
+      "arapca": "فِي الظَّنِّ يَرْجَحُ أَحَدُ الِاحْتِمَالَيْنِ مَعَ بَقَاءِ الِاحْتِمَالِ الْآخَرِ.",
+      "ornek": "Aynı olayı ikinci bir kişi de anlatıyor. Olayı kendisi mi gördü, yoksa ilk kişiden mi duydu? Yeni aktarımın ilkine ne kattığını bu bilgi etkiler.",
+      "ayrim": "Zan, eşit iki ihtimal arasında kalmaktan da bir haberi asılsız saymaktan da ayrılır. Zannın derecesi, amele etkisi ve usul ilmine hangi ayrıntıların dahil olduğu ayrı tartışmalardır.",
+      "ilgili": [
+        "kati",
+        "subut",
+        "haber",
+        "vacip"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/zan",
+        "yazar": "H. Yunus Apaydın",
+        "bolum": "Zan · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "C30",
+            "C31"
+          ],
+          "tur": "Tasnif",
+          "baslik": "Kuvveti değişen kanaat",
+          "aciklama": "Gazzâlî, zannın artıp azalabileceğini anlatır. Haber örneğinde destek arttıkça kanaatin güçlenmesini ve tevâtür sınırında bilgiye dönüşmesini ele alır."
+        },
+        {
+          "pasajlar": [
+            "C28",
+            "C29"
+          ],
+          "tur": "Tarif",
+          "baslik": "Karşı ihtimali kabul edebilme",
+          "aciklama": "İbn Kudâme, kişinin bir şeye inanırken aksinin mümkün olduğuna bütünüyle kapanmamasını anlatır. Bunun çok sayıda derecesi olabileceğini belirtir."
+        },
+        {
+          "pasajlar": [
+            "B08"
+          ],
+          "tur": "Uygulama",
+          "baslik": "Kesin bilgi vermeyen dayanak",
+          "aciklama": "Serahsî’nin vâcip örneğinde delil kesin bilgi sağlamasa da edâ gerekebilir. Bu pasaj, delilin bilgi değeri ile amelî sonucunu ayırmaya yarar."
+        },
+        {
+          "pasajlar": [
+            "C32",
+            "C14",
+            "C33"
+          ],
+          "tur": "Nakil ve itiraz",
+          "baslik": "Usul kitaplarındaki ayrıntılar",
+          "aciklama": "Şâtıbî, Kādî İbnü’t-Tayyib’in bazı ayrıntıları kesin olmadıkları için asıllar arasında saymamasını anlatır. Ardından Mâzerî’nin bu konuları usule katmakta sakınca görmediğini nakleder. Son cümlenin konuşanı Mâzerî’dir."
+        }
+      ]
+    },
+    {
+      "id": "subut",
+      "tr": "Sübût",
+      "ar": "الثُّبُوت",
+      "adlar": [
+        "sübut",
+        "ثبوت",
+        "قطعي الثبوت",
+        "ظني الثبوت",
+        "sabit olma",
+        "aidiyet"
+      ],
+      "tanim": "Bir söz veya metnin kendisine nispet edildiği kaynağa ait olduğunun ne ölçüde ortaya konduğu. Kelime başka bağlamlarda bir hakkın sabit olmasını da anlatabilir.",
+      "arapca": "نَسْأَلُ عَنْ ثُبُوتِ الْخَبَرِ قَبْلَ أَنْ نَبْحَثَ فِي دَلَالَتِهِ.",
+      "ornek": "Bir kitapta “Peygamber buyurdu” cümlesini buldun. İfadeyi kitapta görmüş olman, nakledilen sözün Peygamber’e aidiyetini tek başına ispatlar mı?",
+      "ayrim": "Kur’an metninin nakli, belirli bir rivayetin bilgi değeri ve hakların zimmette sabit olması birbirine karıştırılmamalı. Sübût kelimesinin bağlandığı isme bak.",
+      "ilgili": [
+        "delalet",
+        "tevatur",
+        "haber",
+        "kati",
+        "zanni"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/delil",
+        "yazar": "Ali Bardakoğlu",
+        "bolum": "Delil · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "C15"
+          ],
+          "tur": "Ölçü",
+          "baslik": "Kur’an olarak sabit olma",
+          "aciklama": "Serahsî tevâtürün altında kalan bir nakille bir lafzın Kur’an olarak sabit sayılamayacağını açıklar. Bu cümle her türlü haberin kabulünü aynı şarta bağlamıyor."
+        },
+        {
+          "pasajlar": [
+            "B10",
+            "C16"
+          ],
+          "tur": "Yöntem",
+          "baslik": "Kaynağa aidiyet ve anlam",
+          "aciklama": "Gazzâlî önce delillerin nasıl sabit olduğunun araştırılmasını ayrı bir başlık olarak tanır. Kur’an bahsinde tevâtür şartını o metnin aidiyeti hakkında bilgi edinme amacıyla açıklar."
+        },
+        {
+          "pasajlar": [
+            "C06"
+          ],
+          "tur": "İkinci anlam",
+          "baslik": "Zimmette sabit olma",
+          "aciklama": "İbn Kudâme’nin ehliyet tartışmasında sübût kelimesinin tamamlayıcısı hükümlerdir. Burada soru bir hakkın kimin zimmetinde yer aldığıdır. Bu, kelimenin nakil incelemesinden farklı bir kullanımıdır."
+        }
+      ]
+    },
+    {
+      "id": "tevatur",
+      "tr": "Tevâtür",
+      "ar": "التَّوَاتُر",
+      "adlar": [
+        "تواتر",
+        "متواتر",
+        "المتواتر",
+        "mütevâtir",
+        "mütevatir"
+      ],
+      "tanim": "Bir haberin, aktarım boyunca yalan üzerinde birleşmeleri olağan görülmeyen topluluklar yoluyla bilgi sağlayacak şekilde nakledilmesi. Bu niteliği taşıyan habere mütevâtir denir.",
+      "arapca": "التَّوَاتُرُ وَصْفٌ لِطَرِيقِ النَّقْلِ، وَالْخَبَرُ الْمَنْقُولُ بِهَذَا الطَّرِيقِ مُتَوَاتِرٌ.",
+      "ornek": "Bir haber yüz sayfada paylaşılmış. Hepsi aynı tek kayda dayanıyorsa paylaşım sayısından ilk aktarımın niteliğini öğrenebilir miyiz?",
+      "ayrim": "Serahsî nakil zincirinin yapısını, Gazzâlî ilk bilginin dayanağını ve şartların sürekliliğini, İbn Kudâme ise sayı tartışmasını öne çıkarıyor. Şartları tek bir rakamda özetleme.",
+      "ilgili": [
+        "subut",
+        "haber",
+        "kati",
+        "huccet"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/mutevatir",
+        "yazar": "H. Yunus Apaydın",
+        "bolum": "Mütevâtir"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "C17",
+            "C18"
+          ],
+          "tur": "Tarif ve nakil",
+          "baslik": "Toplulukların birbirinden nakli",
+          "aciklama": "Serahsî sayı ve yer farklılıkları sebebiyle yalan üzerinde anlaşmaları düşünülemeyen toplulukların benzer topluluklardan naklini anlatır. Kesin bilgi verdiği görüşünü fakihlerin çoğunluğuna nispet eder."
+        },
+        {
+          "pasajlar": [
+            "C19",
+            "C20"
+          ],
+          "tur": "Şart",
+          "baslik": "Duyusal dayanak ve bütün tabakalar",
+          "aciklama": "Gazzâlî haberi verenlerin bilgisinin duyuya dayanmasını arar. Aranan nitelikler ve sayı yeterliliği başta, ortada ve sonda korunmalıdır. Bu, her tabakada kişi sayısının birebir eşit olmasını gerektirmez."
+        },
+        {
+          "pasajlar": [
+            "C21"
+          ],
+          "tur": "Tercih",
+          "baslik": "Sabit sayı arayışı",
+          "aciklama": "İbn Kudâme sayı hakkındaki görüşleri tartıştıktan sonra önceden belirlenmiş tek bir sayı bulunmadığı görüşünü tercih eder. Pasajın başındaki “es-sahîh” sözü tercihi gösterir."
+        }
+      ]
+    },
+    {
+      "id": "huccet",
+      "tr": "Hüccet",
+      "ar": "الْحُجَّة",
+      "adlar": [
+        "حجة",
+        "حجية",
+        "حجّيّة",
+        "hücciyet",
+        "ihticâc",
+        "احتجاج"
+      ],
+      "tanim": "Bir iddiayı gerekçelendirmek veya bir davranışı temellendirmek için geçerli sayılan dayanak. Hücciyet, o dayanağın ilgili konuda delil olarak kabul edilmesidir.",
+      "arapca": "نَسْأَلُ عَنْ حُجِّيَّةِ الدَّلِيلِ وَعَمَّا يُثْبِتُهُ فِي الْمَسْأَلَةِ.",
+      "ornek": "Bir metinde “amel için hüccet” deniliyor. Yazar, haberin kesin bilgi verdiğini de söylemiş mi? Cümlenin devamını kontrol et.",
+      "ayrim": "İcmâın hücciyeti ile bir haberin ne sağladığı iki ayrı örnektir. Haber örneğinde Gazzâlî’nin terim sınırı ile İbn Hazm’ın râvi ve zincir şartlarını ayrı yaz. Her iki yazarın bütün âhâd haberlerden aynı şeyi anladığını varsayma.",
+      "ilgili": [
+        "delil",
+        "haber",
+        "icma",
+        "tevatur"
+      ],
+      "okuma": {
+        "adres": "https://islamansiklopedisi.org.tr/delil",
+        "yazar": "Ali Bardakoğlu",
+        "bolum": "Delil · Fıkıh"
+      },
+      "kullanimlar": [
+        {
+          "pasajlar": [
+            "B26"
+          ],
+          "tur": "Nakil",
+          "baslik": "Amel için hüccet",
+          "aciklama": "Serahsî’nin belde fakihlerinden aktardığı görüşte âdil kişinin haberi dinî konularda amele dayanak olur. Bu görüş aynı haberle yakīn elde edildiğini kabul etmez."
+        },
+        {
+          "pasajlar": [
+            "C25"
+          ],
+          "tur": "Gerekçe",
+          "baslik": "İcmâa tanınan değer",
+          "aciklama": "Serahsî bu ümmetin ittifakına şer‘an hüccet değeri tanınmasını açıklar. Sadece çok sayıda insanın birleşmesinden hareket etmez."
+        },
+        {
+          "pasajlar": [
+            "C24"
+          ],
+          "tur": "Yöntem",
+          "baslik": "İcmâın hücciyetini ispat",
+          "aciklama": "Gazzâlî icmâın delil sayılacağını savunan kişiden önce ne kastettiğini açıklamasını ister. İmkân, tespit ve delil oluşu hakkında ayrı sorular sorar."
+        },
+        {
+          "pasajlar": [
+            "B25",
+            "C23"
+          ],
+          "tur": "Bilgi değeri",
+          "baslik": "Haberin sağladığı bilgi",
+          "aciklama": "Gazzâlî bu bahiste haber-i vâhidi tevâtüre ulaşmayan haber için kullanır. Bu yolla tek başına kesin bilgi elde edildiğini kabul etmez. Bu tespit, amelin geçerliliği sorusunu tek başına cevaplamaz."
+        },
+        {
+          "pasajlar": [
+            "C22"
+          ],
+          "tur": "Açık tercih",
+          "baslik": "Bilgi ile amel birlikte",
+          "aciklama": "İbn Hazm, âdil kişinin yine âdil kişiden Hz. Peygamber’e kadar aktardığı haberi söz konusu eder. Bu şarttaki haberin hem bilgi hem amel gerektirdiğini “biz de böyle diyoruz” ifadesiyle benimser."
+        },
+        {
+          "pasajlar": [
+            "C26"
+          ],
+          "tur": "Nakil",
+          "baslik": "Mezhep içinde farklı rivayetler",
+          "aciklama": "İbn Kudâme haber-i vâhidle bilgi elde edilmesi hakkında imamlarından farklı rivayetler geldiğini kaydeder. Bu giriş cümlesinden tek başına şahsî tercih çıkarılamaz."
+        }
+      ]
+    }
+  ]
+}

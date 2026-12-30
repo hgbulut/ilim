@@ -1,0 +1,453 @@
+{
+  "baslik": "İlim · Fıkıh usulü denemesinin Arapça sayfa tanıkları",
+  "surum": 1,
+  "kaynak": "İslam Arşivi MCP",
+  "araclar": {
+    "eser_bilgisi": "Yayıncı künye alanlarının seçimi. Boş alanlar tamamlanmadı.",
+    "sayfa_oku": "Aramada harekeler dikkate alınmadan yer saptandı. İbareler dönen dijital metnin değiştirilmemiş kısa parçalarıdır. Konu ifadeleri İlim araştırma taslağına aittir.",
+    "basili_sayfa_bul": "Ters sorgu kaynak sistemin beyanıdır. Uyuşmazlıkta bu konumla otomatik atıf yapılamaz.",
+    "pdf_sayfa_gorsel": "Tarama kontrolü yalnız görseli ayrı açılan sayfalarda var. Baskı aidiyetini ayrıca inceleyin."
+  },
+  "durum": "Araştırma taslağı. İnsan incelemesi yok. null denetlenmedi veya veri sağlanmadı anlamındadır.",
+  "eserler": [
+    {
+      "kitap_id": 1655,
+      "eser": "el-Üm li'ş-Şâfiî (el-Fikr bs.)",
+      "eser_ozgun": "الأم للشافعي - ط الفكر",
+      "muellif": "eş-Şâfiî",
+      "muellif_ozgun": "الشافعي",
+      "muhakkik": null,
+      "yayinevi": "Dârü'l-fikr",
+      "baski": "2. baskı, 1403 h. - 1983 m. (1410 h. - 1990 m.'de tıpkıbasımı yeniden yapıldı)",
+      "yil": "1403/1983",
+      "eksik_alanlar": [
+        "muhakkik"
+      ],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu sayfa sayfa doğrulandı (doğrulama #28309)",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/1655/",
+      "kunye_erisim_utc": "2026-12-23T23:33:53+00:00"
+    },
+    {
+      "kitap_id": 5423,
+      "eser": "el-Mebsût li's-Serahsî",
+      "eser_ozgun": "المبسوط للسرخسي",
+      "muellif": "Şemsü'l-eimme es-Serahsî",
+      "muellif_ozgun": "شمس الأئمة السرخسي",
+      "muhakkik": null,
+      "yayinevi": "Matbaatü's-Saâde",
+      "baski": null,
+      "yil": null,
+      "eksik_alanlar": [
+        "muhakkik",
+        "yıl"
+      ],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu sayfa sayfa doğrulandı (doğrulama #25298)",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/5423/",
+      "kunye_erisim_utc": "2026-12-23T23:33:53+00:00"
+    },
+    {
+      "kitap_id": 5459,
+      "eser": "el-Müstasfâ",
+      "eser_ozgun": "المستصفى",
+      "muellif": "Ebû Hâmid el-Gazâlî",
+      "muellif_ozgun": "أبو حامد الغزالي",
+      "muhakkik": "Muhammed Abdüsselâm Abdüşşâfî",
+      "yayinevi": "Dârü'l-kütübi'l-ilmiyye",
+      "baski": "1. baskı, 1413 h. - 1993 m.",
+      "yil": "1413/1993",
+      "eksik_alanlar": [],
+      "pdf_metin_iliskisi": null,
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/5459/",
+      "kunye_erisim_utc": "2026-12-23T23:31:34+00:00"
+    },
+    {
+      "kitap_id": 6298,
+      "eser": "Tahrîcü'l-fürû ale'l-usûl",
+      "eser_ozgun": "تخريج الفروع على الأصول",
+      "muellif": "Şihâbüddin ez-Zencânî",
+      "muellif_ozgun": "شهاب الدين الزنجاني",
+      "muhakkik": "Muhammed Edîb Sâlih [ö. 1438 h.]",
+      "yayinevi": "Müessesetü'r-Risâle",
+      "baski": "2. baskı, 1398 h. - 1978 m.",
+      "yil": "1398/1978",
+      "eksik_alanlar": [],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu doğrulanmadı",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/6298/",
+      "kunye_erisim_utc": "2026-12-23T23:32:55+00:00"
+    },
+    {
+      "kitap_id": 6301,
+      "eser": "Usûlü's-Serahsî = Temhîdü'l-fusûl fi'l-usûl (nşr. el-Efgânî)",
+      "eser_ozgun": "أصول السرخسي = تمهيد الفصول في الأصول - ت الأفغاني",
+      "muellif": "Şemsü'l-eimme es-Serahsî",
+      "muellif_ozgun": "شمس الأئمة السرخسي",
+      "muhakkik": "Ebü'l-Vefâ el-Efgānî",
+      "yayinevi": "Lecnetü İhyâü'l-Maârif en-Nu‘mâniyye",
+      "baski": null,
+      "yil": null,
+      "eksik_alanlar": [
+        "yıl"
+      ],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu sayfa sayfa doğrulandı (doğrulama #29813)",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/6301/",
+      "kunye_erisim_utc": "2026-12-23T23:31:34+00:00"
+    },
+    {
+      "kitap_id": 7439,
+      "eser": "el-Burhân fî usûli'l-fıkh",
+      "eser_ozgun": "البرهان في أصول الفقه",
+      "muellif": "el-Cüveynî, Ebü'l-Meâlî",
+      "muellif_ozgun": "الجويني، أبو المعالي",
+      "muhakkik": "Salâh b. Muhammed b. Uvayza",
+      "yayinevi": "Dârü'l-kütübi'l-ilmiyye Beyrut",
+      "baski": "1. baskı, 1418 h. - 1997 m.",
+      "yil": "1418/1997",
+      "eksik_alanlar": [],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu doğrulanmadı",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/7439/",
+      "kunye_erisim_utc": "2026-12-23T23:32:55+00:00"
+    },
+    {
+      "kitap_id": 8180,
+      "eser": "er-Risâle li'ş-Şâfiî",
+      "eser_ozgun": "الرسالة للشافعي",
+      "muellif": "eş-Şâfiî",
+      "muellif_ozgun": "الشافعي",
+      "muhakkik": "Ahmed Muhammed Şâkir",
+      "yayinevi": "Mustafa el-Bâbî el-Halebî ve Evlâd",
+      "baski": "1. baskı, 1357 h. - 1938 m.",
+      "yil": "1357/1938",
+      "eksik_alanlar": [],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu sayfa sayfa doğrulandı (doğrulama #30297)",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/8180/",
+      "kunye_erisim_utc": "2026-12-23T23:31:34+00:00"
+    },
+    {
+      "kitap_id": 10432,
+      "eser": "el-İhkâm fî usûli'l-ahkâm - İbn Hazm",
+      "eser_ozgun": "الإحكام في أصول الأحكام - ابن حزم",
+      "muellif": "İbn Hazm",
+      "muellif_ozgun": "ابن حزم",
+      "muhakkik": "Şeyh Ahmed Muhammed Şâkir",
+      "yayinevi": "Dârü'l-Âfâki'l-cedîde",
+      "baski": null,
+      "yil": null,
+      "eksik_alanlar": [
+        "yıl"
+      ],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu doğrulanmadı",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/10432/",
+      "kunye_erisim_utc": "2026-12-23T23:33:53+00:00"
+    },
+    {
+      "kitap_id": 11435,
+      "eser": "el-Muvâfakāt",
+      "eser_ozgun": "الموافقات",
+      "muellif": "eş-Şâtıbî el-usûlî en-nahvî",
+      "muellif_ozgun": "الشاطبي الأصولي النحوي",
+      "muhakkik": "Ebû Ubeyde Meşhûr b. Hasan Âl Selmân",
+      "yayinevi": "Dâru İbn Affân",
+      "baski": "1. baskı, 1417 h. - 1997 m.",
+      "yil": "1417/1997",
+      "eksik_alanlar": [],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu doğrulanmadı",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/11435/",
+      "kunye_erisim_utc": "2026-12-23T23:31:34+00:00"
+    },
+    {
+      "kitap_id": 12010,
+      "eser": "Ravdatü'n-nâzır ve cünnetü'l-münâzır (nşr. Şa'bân)",
+      "eser_ozgun": "روضة الناظر وجنة المناظر - ت شعبان",
+      "muellif": "İbn Kudâme",
+      "muellif_ozgun": "ابن قدامة",
+      "muhakkik": null,
+      "yayinevi": "Müessesetü'r-Reyyân li't-Tıbâa ve'n-Neşr ve't-Tevzî‘",
+      "baski": "2. baskı, 1423 h. - 2002 m.",
+      "yil": "1423/2002",
+      "eksik_alanlar": [
+        "muhakkik"
+      ],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu doğrulanmadı",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/12010/",
+      "kunye_erisim_utc": "2026-12-23T23:32:55+00:00"
+    },
+    {
+      "kitap_id": 21739,
+      "eser": "Bidâyetü'l-müctehid ve nihâyetü'l-muktesid",
+      "eser_ozgun": "بداية المجتهد ونهاية المقتصد",
+      "muellif": "İbn Rüşd el-Hafîd",
+      "muellif_ozgun": "ابن رشد الحفيد",
+      "muhakkik": null,
+      "yayinevi": "Dârü'l-Hadîs",
+      "baski": "baskı belirtilmemiş",
+      "yil": "1425/2004",
+      "eksik_alanlar": [
+        "muhakkik"
+      ],
+      "pdf_metin_iliskisi": "Metinle aynı baskı olduğu doğrulanmadı",
+      "katalog": "https://islamarsivi.com/kutuphane/kitap/21739/",
+      "kunye_erisim_utc": "2026-12-23T23:31:34+00:00"
+    }
+  ],
+  "pasajlar": [
+    {
+      "id": "A01",
+      "kitap_id": 8180,
+      "konu": "§120. Dayanak gösterme",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 39,
+      "dijital_sira": 132,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/8180/sayfa/132/",
+      "okuma_erisim_utc": "2026-12-23T23:30:56+00:00",
+      "ibare": "وجهةُ العلم الخبرُ في الكتاب أو السنة أو الاجماع أو القياس",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": {
+        "sayfa": 132,
+        "cilt": 1,
+        "basili_sayfa": "39",
+        "pdf_dosya_sayfasi": 39,
+        "dayanak": "sayfa_eslemesi",
+        "baglanti": "https://islamarsivi.com/kutuphane/kitap/8180/sayfa/132/"
+      },
+      "tarama_kontrolu": null,
+      "konum_celiskisi": false
+    },
+    {
+      "id": "A02",
+      "kitap_id": 5459,
+      "konu": "Dört kutup ve çıkarımı yapan kişi",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 7,
+      "dijital_sira": 5,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/5459/sayfa/5/",
+      "okuma_erisim_utc": "2026-12-23T23:30:56+00:00",
+      "ibare": "كَيْفِيَّةِ اقْتِبَاسِ الْأَحْكَامِ مَنْ الْأَدِلَّةِ،",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": null,
+      "tarama_kontrolu": null,
+      "konum_celiskisi": null
+    },
+    {
+      "id": "A03",
+      "kitap_id": 6301,
+      "konu": "Lafzın delâlet yolları",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 236,
+      "dijital_sira": 228,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/6301/sayfa/228/",
+      "okuma_erisim_utc": "2026-12-23T23:30:56+00:00",
+      "ibare": "الثَّابِت بِعِبَارَة النَّص وَالثَّابِت بإشارته وَالثَّابِت بدلالته وَالثَّابِت بِمُقْتَضَاهُ",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": {
+        "sayfa": 228,
+        "cilt": 1,
+        "basili_sayfa": "236",
+        "pdf_dosya_sayfasi": 236,
+        "dayanak": "sayfa_eslemesi",
+        "baglanti": "https://islamarsivi.com/kutuphane/kitap/6301/sayfa/228/"
+      },
+      "tarama_kontrolu": null,
+      "konum_celiskisi": false
+    },
+    {
+      "id": "A04",
+      "kitap_id": 6301,
+      "konu": "Haber-i vâhid ve nassa ziyade",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 112,
+      "dijital_sira": 104,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/6301/sayfa/104/",
+      "okuma_erisim_utc": "2026-12-23T23:32:38+00:00",
+      "ibare": "الزِّيَادَة على النَّص نسخ",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": null,
+      "tarama_kontrolu": null,
+      "konum_celiskisi": null
+    },
+    {
+      "id": "A05",
+      "kitap_id": 7439,
+      "konu": "§617. İcmâın imkânı ve hücciyeti",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 259,
+      "dijital_sira": 274,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/7439/sayfa/274/",
+      "okuma_erisim_utc": "2026-12-23T23:33:38+00:00",
+      "ibare": "والأخرى في المسالك الدالة على كون الإجماع",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": null,
+      "tarama_kontrolu": null,
+      "konum_celiskisi": null
+    },
+    {
+      "id": "A06",
+      "kitap_id": 12010,
+      "konu": "Kıyasın unsurları",
+      "cilt": 2,
+      "basili_sayfa_bildirimi": 248,
+      "dijital_sira": 947,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/12010/sayfa/947/",
+      "okuma_erisim_utc": "2026-12-23T23:32:38+00:00",
+      "ibare": "وهي أربعة: أصل، وفرع، وعلة، وحكم١.",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": null,
+      "tarama_kontrolu": null,
+      "konum_celiskisi": null
+    },
+    {
+      "id": "A07",
+      "kitap_id": 10432,
+      "konu": "Kıyasın reddine ilişkin yöntem beyanı",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 77,
+      "dijital_sira": 75,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/10432/sayfa/75/",
+      "okuma_erisim_utc": "2026-12-23T23:33:38+00:00",
+      "ibare": "علينا البرهان في صحة قولنا بإبطاله",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": null,
+      "tarama_kontrolu": null,
+      "konum_celiskisi": null
+    },
+    {
+      "id": "A08",
+      "kitap_id": 11435,
+      "konu": "İctihad bahsi, onuncu mesele. Fiilin sonuçları",
+      "cilt": 5,
+      "basili_sayfa_bildirimi": 177,
+      "dijital_sira": 2468,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/11435/sayfa/2468/",
+      "okuma_erisim_utc": "2026-12-23T23:32:38+00:00",
+      "ibare": "النَّظَرُ فِي مَآلَاتِ١ الْأَفْعَالِ مُعْتَبَرٌ مَقْصُودٌ شَرْعًا",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": null,
+      "tarama_kontrolu": null,
+      "konum_celiskisi": null
+    },
+    {
+      "id": "A09",
+      "kitap_id": 1655,
+      "konu": "Abdestte niyet ve söz sahiplerinin ayrımı",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 44,
+      "dijital_sira": 29,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/1655/sayfa/29/",
+      "okuma_erisim_utc": "2026-12-23T23:33:38+00:00",
+      "ibare": "وَلَا يُجْزِئُ الْوُضُوءُ إلَّا بِنِيَّةٍ",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": {
+        "sayfa": 29,
+        "cilt": 1,
+        "basili_sayfa": "44",
+        "pdf_dosya_sayfasi": 44,
+        "dayanak": "sayfa_eslemesi",
+        "baglanti": "https://islamarsivi.com/kutuphane/kitap/1655/sayfa/29/"
+      },
+      "tarama_kontrolu": {
+        "pdf_cilt": 1,
+        "pdf_sayfa": 44,
+        "basili_sayfa": "44",
+        "gözlem": "Sayfa numarası ve pasajın yeri görüldü. Harf harf matbu metin tashihi yapılmadı."
+      },
+      "konum_celiskisi": false
+    },
+    {
+      "id": "A10",
+      "kitap_id": 5423,
+      "konu": "Abdestte niyet ve usul bağlantısı",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 72,
+      "dijital_sira": 71,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/5423/sayfa/71/",
+      "okuma_erisim_utc": "2026-12-23T23:33:38+00:00",
+      "ibare": "فَاشْتِرَاطُ النِّيَّةِ يَكُونُ زِيَادَةً عَلَى النَّصِّ",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": {
+        "sayfa": 71,
+        "cilt": 1,
+        "basili_sayfa": "72",
+        "pdf_dosya_sayfasi": 72,
+        "dayanak": "sayfa_eslemesi",
+        "baglanti": "https://islamarsivi.com/kutuphane/kitap/5423/sayfa/71/"
+      },
+      "tarama_kontrolu": {
+        "pdf_cilt": 1,
+        "pdf_sayfa": 72,
+        "basili_sayfa": "72",
+        "gözlem": "Sayfa numarası ve pasajın yeri görüldü. Harf harf matbu metin tashihi yapılmadı."
+      },
+      "konum_celiskisi": false
+    },
+    {
+      "id": "A11",
+      "kitap_id": 21739,
+      "konu": "Abdestin şartları, ilk mesele. İhtilaf açıklaması",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 15,
+      "dijital_sira": 7,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/21739/sayfa/7/",
+      "okuma_erisim_utc": "2026-12-23T23:30:56+00:00",
+      "ibare": "تَرَدُّدُ الْوُضُوءِ بَيْنَ أَنْ يَكُونَ عِبَادَةً مَحْضَةً",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": {
+        "sayfa": 7,
+        "cilt": 1,
+        "basili_sayfa": "15",
+        "pdf_dosya_sayfasi": 16,
+        "dayanak": "sayfa_eslemesi",
+        "baglanti": "https://islamarsivi.com/kutuphane/kitap/21739/sayfa/7/"
+      },
+      "tarama_kontrolu": null,
+      "konum_celiskisi": false
+    },
+    {
+      "id": "A12",
+      "kitap_id": 6298,
+      "konu": "Neshin tanımı ve nassa ziyade",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 50,
+      "dijital_sira": 36,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/6298/sayfa/36/",
+      "okuma_erisim_utc": "2026-12-23T23:32:38+00:00",
+      "ibare": "الزيادة على النص ليست نسخا عندنا",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": {
+        "sayfa": 18,
+        "cilt": 1,
+        "basili_sayfa": "50",
+        "pdf_dosya_sayfasi": 29,
+        "dayanak": "sayfa_eslemesi",
+        "baglanti": "https://islamarsivi.com/kutuphane/kitap/6298/sayfa/18/"
+      },
+      "tarama_kontrolu": null,
+      "konum_celiskisi": true
+    },
+    {
+      "id": "A13",
+      "kitap_id": 6298,
+      "konu": "Nassa ziyadenin abdestte niyete tatbiki",
+      "cilt": 1,
+      "basili_sayfa_bildirimi": 51,
+      "dijital_sira": 37,
+      "baglanti": "https://islamarsivi.com/kutuphane/kitap/6298/sayfa/37/",
+      "okuma_erisim_utc": "2026-12-23T23:32:38+00:00",
+      "ibare": "منها أن النية واجبة في الوضوء عندنا",
+      "metinde_aynen_bulundu": true,
+      "ters_sorgu": {
+        "sayfa": 19,
+        "cilt": 1,
+        "basili_sayfa": "51",
+        "pdf_dosya_sayfasi": 33,
+        "dayanak": "sayfa_eslemesi",
+        "baglanti": "https://islamarsivi.com/kutuphane/kitap/6298/sayfa/19/"
+      },
+      "tarama_kontrolu": {
+        "pdf_cilt": 1,
+        "pdf_sayfa": 51,
+        "basili_sayfa": "51",
+        "gözlem": "Sayfa numarası ve pasajın yeri görüldü. Harf harf matbu metin tashihi yapılmadı."
+      },
+      "konum_celiskisi": true
+    }
+  ]
+}

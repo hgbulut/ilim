@@ -1,0 +1,53 @@
+{
+  "edition": "tanzil-uthmani-1.1",
+  "label": "Tanzil Uthmani 1.1",
+  "publisher": "Tanzil Project",
+  "released": "2021-02",
+  "reading": "Âsım",
+  "transmission": "Hafs",
+  "numbering": "Kûfe",
+  "script": "Osmanî",
+  "project_url": "https://tanzil.net/",
+  "license_url": "https://tanzil.net/docs/Text_License",
+  "copyright": "Tanzil Quran Text. Copyright (C) 2007-2021 Tanzil Project. Creative Commons Attribution 3.0. Verbatim use with attribution and original notice.",
+  "downloaded_on": "2026-11-24",
+  "options": {
+    "marks": true,
+    "sajdah": true,
+    "rub": true,
+    "tatweel": true,
+    "stanween": false
+  },
+  "files": {
+    "text": {
+      "file": "quran-uthmani.xml",
+      "url": "https://tanzil.net/pub/download/index.php?marks=true&sajdah=true&rub=true&tatweel=true&quranType=uthmani&agree=true&outType=xml",
+      "sha256": "c5052534d63d3856ce25413ff464d0b609f90169a202a1615aa8707efec81244",
+      "bytes": 1541984
+    },
+    "numbered": {
+      "file": "quran-uthmani.txt",
+      "url": "https://tanzil.net/pub/download/index.php?marks=true&sajdah=true&rub=true&tatweel=true&quranType=uthmani&agree=true&outType=txt-2",
+      "sha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+      "bytes": 1396684
+    },
+    "metadata": {
+      "file": "quran-data.xml",
+      "url": "https://tanzil.net/res/text/metadata/quran-data.xml",
+      "sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+      "bytes": 77234
+    },
+    "font": {
+      "file": "AmiriQuran-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/amiriquran/AmiriQuran-Regular.ttf",
+      "sha256": "e2a47644762d16bdfb6d33e0d8db8c6ff30beae84150ef5a705316bbd829455c",
+      "bytes": 136920
+    },
+    "font_license": {
+      "file": "AmiriQuran-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/amiriquran/OFL.txt",
+      "sha256": "b32e3b24e2a943b8acbf6ab8d5499bfed737d5176091b7341a8c1e7fbcdeb0fa",
+      "bytes": 4392
+    }
+  }
+}

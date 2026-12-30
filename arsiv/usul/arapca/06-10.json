@@ -1,0 +1,458 @@
+[
+  {
+    "id": "ittifak",
+    "pasaj": "B19",
+    "kelimeler": [
+      {
+        "yuzey": "وَالْحُجَّةُ",
+        "esas": "حُجَّةٌ",
+        "kok": "حجج",
+        "vezin": "فُعْلَة",
+        "anlam": {
+          "tr": "dayanak, delil",
+          "ar": "الدليل الذي يُحتجّ به"
+        },
+        "sarf": {
+          "tr": "İsmin başındaki bağlayıcı vâv ile belirleyici el takısını ayır. Şeddeli cîm, kökün ikinci ve üçüncü harflerini birlikte gösterir. Vezinde bunlar ayrı sayılır.",
+          "ar": "افصل الواو و«أل» عن الاسم. الجيم المشدّدة جيمان أُدغمت إحداهما في الأخرى، وهما عين الكلمة ولامها في الميزان."
+        },
+        "irab": {
+          "tr": "İsim cümlesinin ilk öğesi olan mübtedâdır. Merfûdur, alâmeti sondaki dammedir.",
+          "ar": "مبتدأ مرفوع وعلامة رفعه الضمّة الظاهرة على آخره."
+        }
+      },
+      {
+        "yuzey": "فِي",
+        "esas": "فِي",
+        "kok": null,
+        "vezin": null,
+        "anlam": {
+          "tr": "içinde, …de",
+          "ar": "للدلالة على الظرفيّة"
+        },
+        "sarf": {
+          "tr": "Bu bir harf-i cerdir. Çekimli bir kelime olmadığı için ona kök ve vezin verilmez.",
+          "ar": "حرف جرّ لا يدخله التصريف، فلا يُطلب له جذر ولا وزن."
+        },
+        "irab": {
+          "tr": "Sükûn üzere mebnîdir, cümlede i‘rab mahalli yoktur. Ardından gelen ismi cer eder.",
+          "ar": "حرف جرّ مبنيّ على السكون لا محلّ له من الإعراب، يجرّ الاسم بعده."
+        }
+      },
+      {
+        "yuzey": "اتِّفَاقِهِمْ",
+        "esas": "اِتِّفَاقٌ",
+        "kok": "وفق",
+        "vezin": "اِفْتِعَال",
+        "anlam": {
+          "tr": "onların görüş birliği",
+          "ar": "اجتماعهم على رأي واحد"
+        },
+        "sarf": {
+          "tr": "İttefeka fiilinin mastarıdır. Kökün başındaki vâv tâya dönüşür, ardından gelen tâ ile birleşir. Sondaki hüm zamiri vezne girmez.",
+          "ar": "مصدر «اِتَّفَقَ». أُبدلت واو الجذر تاءً وأُدغمت في تاء الافتعال. وضمير «هم» خارج الوزن."
+        },
+        "irab": {
+          "tr": "Fî sebebiyle mecrurdur. Kesre kāf üzerindedir. İsim muzaf, bitişik hüm zamiri ise mahallen mecrur muzafun ileyhtir.",
+          "ar": "اسم مجرور بفي، وعلامة جرّه الكسرة الظاهرة على القاف. وهو مضاف، و«هم» ضمير متّصل في محلّ جرّ مضاف إليه."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "وَ",
+        "yer": 0,
+        "gorev": {
+          "tr": "Önceki açıklamaya yeni bir isim cümlesi bağlar. Merfû okunan ismin sonuna etki etmez.",
+          "ar": "تصل الجملة الاسميّة بما قبلها، ولا تعمل في إعراب المبتدأ."
+        }
+      },
+      {
+        "bicim": "الْـ",
+        "yer": 0,
+        "gorev": {
+          "tr": "Hüccet ismini belirli kılar. Tartışılan dayanağı gösterir.",
+          "ar": "تعرّف اسم «حجّة» وتشير إلى الدليل محلّ البحث."
+        }
+      },
+      {
+        "bicim": "فِي",
+        "yer": 1,
+        "gorev": {
+          "tr": "Burada mecazî yer bildirir. “Dayanak nerede?” sorusuna onu izleyen isimle birlikte cevap verir.",
+          "ar": "تفيد الظرفيّة المجازيّة. ومع مجرورها تجيب عن السؤال «أين موضع الحجّة؟»."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "Fî ile başlayan söz grubu haber görevini üstlenir. İbn Kudâme, pasajın devamındaki «لا في موتهم» sözüyle ittifakın delil oluşunu katılanların ölümünden ayırır. Hüm zamiri her iki yerde de aynı topluluğa döner.",
+      "ar": "شبه الجملة «في اتّفاقهم» في موضع الخبر. ويقابل ابن قدامة بين الاتّفاق والموت بقوله «لا في موتهم»، فيجعل الحجّة في حصول الاتّفاق. ويعود «هم» في الموضعين إلى الجماعة نفسها."
+    }
+  },
+  {
+    "id": "karsilastirma",
+    "pasaj": "B27",
+    "kelimeler": [
+      {
+        "yuzey": "حَمْلُ",
+        "esas": "حَمْلٌ",
+        "kok": "حمل",
+        "vezin": "فَعْل",
+        "anlam": {
+          "tr": "bir şeyi diğerine bağlama",
+          "ar": "إلحاق شيء بشيء"
+        },
+        "sarf": {
+          "tr": "Hamele fiilinin üç harfli mastarıdır. Burada bir olayın başka bir olaya hüküm bakımından bağlanmasını anlatır.",
+          "ar": "مصدر الفعل الثلاثيّ «حَمَلَ». يدلّ هنا على إلحاق واقعة بأخرى في الحكم."
+        },
+        "irab": {
+          "tr": "Tarifin başındaki «وهو في الشرع» dikkate alındığında hüve zamirinin haberidir. Damme ile merfûdur ve sonraki isme muzaftır.",
+          "ar": "بالنظر إلى صدر التعريف «وهو في الشرع»، «حَمْلُ» خبر المبتدأ «هو»، مرفوع بالضمّة الظاهرة، وهو مضاف."
+        }
+      },
+      {
+        "yuzey": "فَرْعٍ",
+        "esas": "فَرْعٌ",
+        "kok": "فرع",
+        "vezin": "فَعْل",
+        "anlam": {
+          "tr": "hükmü araştırılan yeni olay",
+          "ar": "الواقعة المطلوب معرفة حكمها"
+        },
+        "sarf": {
+          "tr": "Üç kök harfi de görülen bir isimdir. Sondaki kesreli tenvin vezne katılmaz.",
+          "ar": "اسم تظهر فيه حروف الجذر الثلاثة. ولا يدخل تنوين الكسر في الوزن."
+        },
+        "irab": {
+          "tr": "Muzafun ileyh olarak kesreyle mecrurdur. Anlam bakımından bağlama işinin nesnesidir. Bağlanan şey fer‘dir.",
+          "ar": "مضاف إليه مجرور بالكسرة الظاهرة. وهو مفعول المصدر في المعنى، فالفرع هو الذي يُحمَل على الأصل."
+        }
+      },
+      {
+        "yuzey": "عَلَى",
+        "esas": "عَلَى",
+        "kok": null,
+        "vezin": null,
+        "anlam": {
+          "tr": "üzerine, …e",
+          "ar": "لبيان ما يُحمَل عليه الفرع"
+        },
+        "sarf": {
+          "tr": "Bu bir harf-i cerdir. Bu görevde isme veya fiile özgü bir kök ve vezin aranmaz.",
+          "ar": "حرف جرّ لا يدخله التصريف، فلا يُطلب له جذر ولا وزن."
+        },
+        "irab": {
+          "tr": "Sükûn üzere mebnîdir, i‘rab mahalli yoktur. Sonraki ismi cer eder.",
+          "ar": "حرف جرّ مبنيّ على السكون لا محلّ له من الإعراب، يجرّ ما بعده."
+        }
+      },
+      {
+        "yuzey": "أَصْلٍ",
+        "esas": "أَصْلٌ",
+        "kok": "أصل",
+        "vezin": "فَعْل",
+        "anlam": {
+          "tr": "kıyasta esas alınan olay",
+          "ar": "الواقعة التي يُقاس عليها"
+        },
+        "sarf": {
+          "tr": "Başındaki hemze ilk kök harfidir. Kelimeyi çözümlerken onu koru.",
+          "ar": "الهمزة في أوّل الاسم أصليّة وهي فاء الكلمة، فاحتفظ بها عند استخراج الجذر."
+        },
+        "irab": {
+          "tr": "Alâ sebebiyle mecrurdur. Cer alâmeti sondaki kesredir. Harf-i cer ve bağlı isim, haml mastarına bağlanır.",
+          "ar": "اسم مجرور بعلى وعلامة جرّه الكسرة الظاهرة. والجارّ والمجرور متعلّقان بالمصدر «حَمْل»."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "عَلَى",
+        "yer": 2,
+        "gorev": {
+          "tr": "Haml ile birlikte kullanıldığında kıyasta hangi olayın esas alındığını gösterir.",
+          "ar": "تدلّ مع «حَمْل» على تعيين المقيس عليه."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "İki isim de kesre taşır. Fer‘ ilk isme tamlamayla bağlanır, asıl ise alâ ile mecrur olur. İbn Kudâme tarifin devamında «في حكم بجامع بينهما» diyerek hükmü ve iki olayın ortak yönünü de belirtir.",
+      "ar": "يشترك «فرع» و«أصل» في الكسرة، لكنّ الأوّل مجرور بالإضافة والثاني بحرف الجرّ. ويذكر ابن قدامة الحكم والوصف الجامع في تتمّة التعريف «في حكم بجامع بينهما»."
+    }
+  },
+  {
+    "id": "degisim",
+    "pasaj": "B20",
+    "kelimeler": [
+      {
+        "yuzey": "النَّسْخُ",
+        "esas": "نَسْخٌ",
+        "kok": "نسخ",
+        "vezin": "فَعْل",
+        "anlam": {
+          "tr": "nesih",
+          "ar": "النَّسْخ في اصطلاح الأصوليّين"
+        },
+        "sarf": {
+          "tr": "Neseha fiilinin mastarıdır. Belirleyici el takısının lâmı nûna katılarak okunduğundan nûn şeddelidir.",
+          "ar": "مصدر «نَسَخَ». أُدغمت لام التعريف في النون نطقًا، فظهرت الشدّة على النون."
+        },
+        "irab": {
+          "tr": "Alıştırmayı tek başına okuyunca النَّسْخُ merfû mübtedâdır. Tam cümlede أَنَّ النَّسْخَ okunur. Enne’nin ismi fetha ile mansuptur.",
+          "ar": "في التدريب المستقلّ النَّسْخُ مبتدأ مرفوع، وفي السياق أَنَّ النَّسْخَ، فهو اسم أنّ منصوب بالفتحة."
+        }
+      },
+      {
+        "yuzey": "بَيَانُ",
+        "esas": "بَيَانٌ",
+        "kok": "بين",
+        "vezin": "فَعَال",
+        "anlam": {
+          "tr": "açıklama",
+          "ar": "إيضاح"
+        },
+        "sarf": {
+          "tr": "Ortadaki yâ kökün ikinci harfidir. Ondan sonraki elif vezinde yer alan ilâve harftir.",
+          "ar": "الياء عين الكلمة من الجذر «ب ي ن»، والألف بعدها زائدة في صيغة «فَعَال»."
+        },
+        "irab": {
+          "tr": "Bağımsız okuyuşta mübtedânın, asıl bağlamda enne’nin haberidir. İki halde de dammeyle merfûdur ve sonraki isme muzaftır.",
+          "ar": "خبر المبتدأ عند الاستقلال وخبر أنّ في السياق، مرفوع بالضمّة في الحالتين، وهو مضاف."
+        }
+      },
+      {
+        "yuzey": "مُدَّةِ",
+        "esas": "مُدَّةٌ",
+        "kok": "مدد",
+        "vezin": "فُعْلَة",
+        "anlam": {
+          "tr": "süre",
+          "ar": "فترة زمنيّة"
+        },
+        "sarf": {
+          "tr": "Şeddeli dâl iki kök harfini karşılar. Kapalı tâ da ismin kalıbında gösterilir.",
+          "ar": "الدال المشدّدة تقابل عين الجذر ولامه. وتُثبَت التاء المربوطة في وزن الاسم."
+        },
+        "irab": {
+          "tr": "Beyânın muzafun ileyhi olduğu için kesre ile mecrurdur. Kendisi de bekā kelimesine muzaftır.",
+          "ar": "مضاف إليه مجرور بالكسرة الظاهرة بعد «بيان»، وهو في الوقت نفسه مضاف إلى «بقاء»."
+        }
+      },
+      {
+        "yuzey": "بَقَاءِ",
+        "esas": "بَقَاءٌ",
+        "kok": "بقي",
+        "vezin": "فَعَال",
+        "anlam": {
+          "tr": "devam etme",
+          "ar": "استمرار"
+        },
+        "sarf": {
+          "tr": "Bakiye fiilinin mastarıdır. Kökün sonundaki yâ, kelime sonunda ilâve eliften sonra geldiği için hemzeye dönüşür.",
+          "ar": "مصدر «بَقِيَ». قُلبت ياء الجذر همزةً لتطرّفها بعد ألف زائدة."
+        },
+        "irab": {
+          "tr": "Müdde kelimesinin muzafun ileyhidir. Hemzenin altındaki kesre cer alâmetidir. Kendisi de hüküm kelimesine muzaftır.",
+          "ar": "مضاف إليه مجرور بعد «مدّة»، وعلامة جرّه الكسرة الظاهرة على الهمزة. وهو مضاف إلى «الحكم»."
+        }
+      },
+      {
+        "yuzey": "الْحُكْمِ",
+        "esas": "حُكْمٌ",
+        "kok": "حكم",
+        "vezin": "فُعْل",
+        "anlam": {
+          "tr": "dinî hüküm",
+          "ar": "الحكم الشرعيّ"
+        },
+        "sarf": {
+          "tr": "Belirleyici el takısını ayırınca üç kök harfi kalır. Vezindeki ilk harf dammeli, ikinci harf sâkindir.",
+          "ar": "بعد فصل «أل» تبقى حروف الجذر الثلاثة. فاء الوزن مضمومة وعينه ساكنة."
+        },
+        "irab": {
+          "tr": "Bekā kelimesinin muzafun ileyhidir. Mecrurdur, alâmeti sondaki kesredir. Bu isimle tamlama zinciri biter.",
+          "ar": "مضاف إليه مجرور بعد «بقاء»، وعلامة جرّه الكسرة الظاهرة. وبه تنتهي سلسلة الإضافات."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "الـ",
+        "yer": 0,
+        "gorev": {
+          "tr": "Nesih terimini belirli kılar. Lâmın sesi sonraki şemsî harf olan nûna katılır.",
+          "ar": "تعرّف «نسخًا»، وتُدغم اللام في النون الشمسيّة."
+        }
+      },
+      {
+        "bicim": "الْـ",
+        "yer": 4,
+        "gorev": {
+          "tr": "Hüküm kelimesini belirli kılar. Hâ kamerî harf olduğu için lâm duyulur.",
+          "ar": "تعرّف «حكمًا»، وتُظهَر اللام لأنّ الحاء قمريّة."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "Tamlama zincirini sondan başa doğru kur. Önce hükmün devamını, sonra bunun süresini, en son sürenin açıklanmasını bulursun. Serahsî’nin süreye yaptığı vurgu, isimlerin izafetle birbirine bağlanmasında görülür.",
+      "ar": "اقرأ سلسلة الإضافة من آخرها، فتجد بقاء الحكم ثمّ مدّة بقائه ثمّ بيان تلك المدّة. ويظهر من ترابط الأسماء بالإضافة اهتمام السرخسي بمدّة الحكم."
+    }
+  },
+  {
+    "id": "muhatap",
+    "pasaj": "C01",
+    "kelimeler": [
+      {
+        "yuzey": "يَفْهَمُ",
+        "esas": "يَفْهَمُ",
+        "kok": "فهم",
+        "vezin": "يَفْعَلُ",
+        "anlam": {
+          "tr": "anlar",
+          "ar": "يُدرك المعنى"
+        },
+        "sarf": {
+          "tr": "Fehime fiilinin muzâriidir. Baştaki yâ burada üçüncü tekil eril şahsı gösterir. Vezin bu çekimli biçime aittir.",
+          "ar": "مضارع «فَهِمَ». الياء حرف مضارعة يدلّ هنا على الغائب المفرد المذكّر. والوزن للصيغة المضارعة."
+        },
+        "irab": {
+          "tr": "Merfû bir muzâri fiildir. Alâmeti sondaki dammedir. Gizli özne hüve, hükmün muhatabına döner.",
+          "ar": "فعل مضارع مرفوع بالضمّة الظاهرة. فاعله ضمير مستتر تقديره «هو» يعود إلى المحكوم عليه."
+        }
+      },
+      {
+        "yuzey": "الْخِطَابَ",
+        "esas": "خِطَابٌ",
+        "kok": "خطب",
+        "vezin": "فِعَال",
+        "anlam": {
+          "tr": "kişiye yöneltilen söz",
+          "ar": "الكلام الموجّه إلى المخاطَب"
+        },
+        "sarf": {
+          "tr": "Hâtabe fiilinin mastarlarındandır. El takısını ayır. Geriye kalan isimde tâdan sonraki elif, fiâl kalıbındaki ilâve harftir.",
+          "ar": "من مصادر «خَاطَبَ». بعد فصل «أل» ترى الألف الزائدة بعد الطاء في وزن «فِعَال»."
+        },
+        "irab": {
+          "tr": "Yefhemü fiilinin mef‘ûlün bihidir. Anlaşılan sözü gösterir. Mansuptur, alâmeti sondaki fethadır.",
+          "ar": "مفعول به للفعل «يفهم» يدلّ على ما يُفهَم. وهو منصوب بالفتحة الظاهرة."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "الْـ",
+        "yer": 1,
+        "gorev": {
+          "tr": "Hitap ismini belirli kılar. Kelimenin sonundaki fethayı, cümledeki nesne görevi açıklar.",
+          "ar": "تعرّف كلمة «خطاب». وتأتي الفتحة في آخر الكلمة لوقوعها مفعولًا به."
+        }
+      },
+      {
+        "bicim": "أَنْ",
+        "yer": null,
+        "gorev": {
+          "tr": "Özgün ibarede kendisinden sonra gelen yekûne fiilini nasbeder. Daha sonraki yefhemü fiili merfû kalır.",
+          "ar": "في النصّ الأصليّ تنصب «أنْ» الفعل «يكونَ» بعدها، ويبقى الفعل «يفهمُ» مرفوعًا."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "Gazzâlî’nin cümlesinde «يفهم الخطاب» sözünü, önceki belirsiz «عاقلًا» kelimesini niteleyen bir cümle olarak okuyabiliriz. Bu okumada fiilin kendisi merfû, niteleyici cümle ise mahallen mansuptur. Böylece akıl sahibi olmanın hitabı anlayabilme yönü öne çıkar.",
+      "ar": "يمكن قراءة جملة «يفهم الخطاب» في كلام الغزالي نعتًا للنكرة «عاقلًا». وعلى هذه القراءة يكون الفعل مرفوعًا والجملة في محلّ نصب. ويبرز بذلك من معنى العقل فهم الخطاب."
+    }
+  },
+  {
+    "id": "ehliyet",
+    "pasaj": "C07",
+    "kelimeler": [
+      {
+        "yuzey": "أَهْلِيَّةُ",
+        "esas": "أَهْلِيَّةٌ",
+        "kok": "أهل",
+        "vezin": "فَعْلِيَّة",
+        "anlam": {
+          "tr": "ehliyet, elverişlilik",
+          "ar": "الصلاحيّة"
+        },
+        "sarf": {
+          "tr": "Ehl ismine şeddeli yâ ve kapalı tâ eklenerek soyut bir nitelik adı yapılır. Bu türe mastar-ı sınâî denir.",
+          "ar": "مصدر صناعيّ صيغ من «أَهْل» بزيادة ياء مشدّدة وتاء مربوطة للدلالة على معنى مجرّد."
+        },
+        "irab": {
+          "tr": "Dersin merfû okumasında iki tamlamayı birlikte, önceki “iki tür” sözünü açan bedel olarak okuyabiliriz. İlk isim damme ile merfûdur ve muzaftır.",
+          "ar": "على قراءة الرفع يجوز اعتبار الاسمين معًا بدل تفصيل من «نوعانِ». الأوّل مرفوع بالضمّة الظاهرة، وهو مضاف."
+        }
+      },
+      {
+        "yuzey": "الْوُجُوبِ",
+        "esas": "وُجُوبٌ",
+        "kok": "وجب",
+        "vezin": "فُعُول",
+        "anlam": {
+          "tr": "burada hak veya borcun sabit olması",
+          "ar": "ثبوت الحقّ للشخص أو عليه هنا"
+        },
+        "sarf": {
+          "tr": "Vecebe fiilinin mastarıdır. Baştaki vâv kök harfi, cîmden sonraki vâv ise fuûl kalıbının uzun ünlüsüdür.",
+          "ar": "مصدر «وَجَبَ». الواو الأولى أصليّة والواو بعد الجيم حرف مدّ زائد في وزن «فُعُول»."
+        },
+        "irab": {
+          "tr": "İlk ehliyet kelimesinin muzafun ileyhidir. Mecrurdur, alâmeti sonundaki kesredir.",
+          "ar": "مضاف إليه مجرور بعد «أهليّة» الأولى، وعلامة جرّه الكسرة الظاهرة."
+        }
+      },
+      {
+        "yuzey": "وَأَهْلِيَّةُ",
+        "esas": "أَهْلِيَّةٌ",
+        "kok": "أهل",
+        "vezin": "فَعْلِيَّة",
+        "anlam": {
+          "tr": "elverişlilik, ehliyet",
+          "ar": "الصلاحيّة"
+        },
+        "sarf": {
+          "tr": "Baştaki bağlayıcı vâvı ayırınca aynı mastar-ı sınâî tekrar görünür. Hangi yeterliliğin kastedildiğini sonraki isim belirler.",
+          "ar": "بعد فصل واو العطف يتكرّر المصدر الصناعيّ نفسه. ويحدّد الاسم التالي نوع الصلاحيّة."
+        },
+        "irab": {
+          "tr": "Atıf vâvıyla ilk ehliyet kelimesine bağlanır. Onun gibi damme ile merfûdur. Sonraki isme muzaftır.",
+          "ar": "معطوف على «أهليّة» الأولى، مرفوع مثلها بالضمّة الظاهرة، وهو مضاف."
+        }
+      },
+      {
+        "yuzey": "الْأَدَاءِ",
+        "esas": "أَدَاءٌ",
+        "kok": "أدي",
+        "vezin": "فَعَال",
+        "anlam": {
+          "tr": "yerine getirme",
+          "ar": "القيام بما يُطلب من الشخص"
+        },
+        "sarf": {
+          "tr": "İbn Fâris bu kelimeyi أدي, Kahire Dil Akademisi’nin el-Mu‘cemü’l-vasît’i ise أدو kökünde ele alır. Burada İbn Fâris’in sıralamasını izliyoruz. Faâl kalıbının sonunda illet harfi hemzeye dönüşmüştür.",
+          "ar": "أورد ابن فارس اللفظ في «أدي» وأورده المعجم الوسيط لمجمع القاهرة في «أدو». نتبع هنا ترتيب ابن فارس. وقُلب حرف العلّة في آخر صيغة «فَعَال» همزةً."
+        },
+        "irab": {
+          "tr": "İkinci ehliyet kelimesinin muzafun ileyhidir. Mecrurdur, alâmeti hemzenin altındaki kesredir.",
+          "ar": "مضاف إليه مجرور بعد «أهليّة» الثانية، وعلامة جرّه الكسرة الظاهرة على الهمزة."
+        }
+      }
+    ],
+    "edatlar": [
+      {
+        "bicim": "وَ",
+        "yer": 2,
+        "gorev": {
+          "tr": "İkinci tamlamayı ilkine bağlar. İki ehliyet kelimesi de bu okumada merfûdur.",
+          "ar": "تعطف التركيب الثاني على الأوّل. وكلتا كلمتَي «أهليّة» مرفوعة في هذه القراءة."
+        }
+      }
+    ],
+    "baglam": {
+      "tr": "Serahsî’nin sözünde «نوعان» iki başlık geleceğini bildirir. Tekrarlanan «أهلية» ortak noktayı, her tamlamanın ikinci kelimesi ise ayrımı gösterir. Kaynak ibaresinde son harekelerin tamamı yazılmadığından merfû okuma dil çalışmasında seçilmiştir.",
+      "ar": "تُمهّد كلمة «نوعان» في عبارة السرخسي لتفصيل قسمين. يُظهر تكرار «أهليّة» المعنى المشترك، ويبيّن المضاف إليه في كلّ تركيب وجه الاختلاف. اخترنا الرفع في التدريب لأنّ حركات الإعراب لا تظهر كلّها في النصّ المنقول."
+    }
+  }
+]

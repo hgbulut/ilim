@@ -1,0 +1,940 @@
+{
+  "kaynaklar": {
+    "2": [
+      "İbn Âcurrûm · الآجرّوميّة · الإعراب",
+      "https://shamela.ws/book/11371/2"
+    ],
+    "3": [
+      "İbn Âcurrûm · الآجرّوميّة · الرفع",
+      "https://shamela.ws/book/11371/3"
+    ],
+    "4": [
+      "İbn Âcurrûm · الآجرّوميّة · النصب والخفض",
+      "https://shamela.ws/book/11371/4"
+    ],
+    "7": [
+      "İbn Âcurrûm · الآجرّوميّة · الأفعال",
+      "https://shamela.ws/book/11371/7"
+    ],
+    "9": [
+      "İbn Âcurrûm · الآجرّوميّة · الفاعل",
+      "https://shamela.ws/book/11371/9"
+    ],
+    "11": [
+      "İbn Âcurrûm · الآجرّوميّة · المبتدأ والخبر",
+      "https://shamela.ws/book/11371/11"
+    ],
+    "12": [
+      "İbn Âcurrûm · الآجرّوميّة · الخبر",
+      "https://shamela.ws/book/11371/12"
+    ],
+    "14": [
+      "İbn Âcurrûm · الآجرّوميّة · العوامل، ص ١٤",
+      "https://shamela.ws/book/11371/14"
+    ],
+    "16": [
+      "İbn Âcurrûm · الآجرّوميّة · العطف",
+      "https://shamela.ws/book/11371/16"
+    ],
+    "18": [
+      "İbn Âcurrûm · الآجرّوميّة · البدل",
+      "https://shamela.ws/book/11371/18"
+    ],
+    "20": [
+      "İbn Âcurrûm · الآجرّوميّة · المفعول به",
+      "https://shamela.ws/book/11371/20"
+    ],
+    "22": [
+      "İbn Âcurrûm · الآجرّوميّة · الظرف",
+      "https://shamela.ws/book/11371/22"
+    ],
+    "25": [
+      "İbn Âcurrûm · الآجرّوميّة · الاستثناء",
+      "https://shamela.ws/book/11371/25"
+    ],
+    "26": [
+      "İbn Âcurrûm · الآجرّوميّة · لا",
+      "https://shamela.ws/book/11371/26"
+    ],
+    "30": [
+      "İbn Âcurrûm · الآجرّوميّة · المخفوضات",
+      "https://shamela.ws/book/11371/30"
+    ],
+    "فعل": [
+      "İbn Fâris · مقاييس اللغة · فعل",
+      "https://www.islamweb.net/ar/library/content/124/3435/باب-الفاء-والعين-وما-يثلثهما"
+    ],
+    "كلف": [
+      "İbn Fâris · مقاييس اللغة · كلف",
+      "https://www.islamweb.net/ar/library/content/124/3722/باب-الكاف-واللام-وما-يثلثهما"
+    ],
+    "خطب": [
+      "İbn Fâris · مقاييس اللغة · خطب",
+      "https://islamweb.net/ar/library/content/124/1163/باب-الخاء-والطاء-وما-يثلثهما"
+    ],
+    "شرع": [
+      "İbn Fâris · مقاييس اللغة · شرع",
+      "https://www.islamweb.net/ar/library/content/124/2361/?idfrom=&idto=&start="
+    ],
+    "فرق": [
+      "İbn Fâris · مقاييس اللغة · فرق",
+      "https://www.islamweb.net/amp/ar/library/content/124/3390/باب-الفاء-والراء-وما-يثلثهما"
+    ],
+    "عند": [
+      "İbn Fâris · مقاييس اللغة · عند",
+      "https://islamweb.net/ar/library/content/124/2878/باب-العين-والنون-وما-يثلثهما"
+    ],
+    "بين": [
+      "İbn Fâris · مقاييس اللغة · بين",
+      "https://www.islamweb.net/ar/library/content/124/402/باب-الباء-والياء-وما-يثلثهما"
+    ],
+    "جزأ": [
+      "İbn Fâris · مقاييس اللغة · جزأ",
+      "https://www.islamweb.net/ar/library/content/124/667/باب-الجيم-والزاء-وما-يثلثهما"
+    ],
+    "وضأ": [
+      "İbn Fâris · مقاييس اللغة · وضأ",
+      "https://www.islamweb.net/ar/library/content/124/4968/باب-الواو-والضاد-وما-يثلثهما"
+    ],
+    "وتر": [
+      "İbn Fâris · مقاييس اللغة · وتر",
+      "https://www.islamweb.net/ar/library/content/124/4859/باب-الواو-والتاء-وما-يثلثهما"
+    ],
+    "وفق": [
+      "İbn Fâris · مقاييس اللغة · وفق",
+      "https://www.islamweb.net/ar/library/content/124/5003/باب-الواو-والفاء-وما-يثلثهما"
+    ],
+    "حمل": [
+      "İbn Fâris · مقاييس اللغة · حمل",
+      "https://www.islamweb.net/ar/library/content/124/967/باب-الحاء-والميم-وما-يثلثهما"
+    ],
+    "فرع": [
+      "İbn Fâris · مقاييس اللغة · فرع",
+      "https://www.islamweb.net/ar/library/content/124/3388/باب-الفاء-والراء-وما-يثلثهما"
+    ],
+    "أصل": [
+      "İbn Fâris · مقاييس اللغة · أصل",
+      "https://islamweb.net/ar/library/content/124/112/باب-الهمزة-والصاد-وما-بعدهما-في-الثلاثي"
+    ],
+    "نسخ": [
+      "İbn Fâris · مقاييس اللغة · نسخ",
+      "https://www.islamweb.net/ar/library/content/124/4479/باب-النون-والسين-وما-يثلثهما"
+    ],
+    "فهم": [
+      "İbn Fâris · مقاييس اللغة · فهم",
+      "https://islamweb.net/ar/library/content/124/3304/باب-الفاء-والهاء-وما-يثلثهما"
+    ],
+    "أهل": [
+      "İbn Fâris · مقاييس اللغة · أهل",
+      "https://www.islamweb.net/ar/library/content/124/165/باب-الهمزة-والهاء-وما-بعدهما-في-الثلاثي"
+    ],
+    "وجب": [
+      "İbn Fâris · مقاييس اللغة · وجب",
+      "https://www.islamweb.net/ar/library/content/124/4882/باب-الواو-والجيم-وما-يثلثهما"
+    ],
+    "أدي": [
+      "İbn Fâris · مقاييس اللغة · أدي",
+      "https://www.islamweb.net/ar/library/content/124/70/باب-الهمزة-والدال-وما-معهما-في-الثلاثي"
+    ],
+    "أمر": [
+      "İbn Fâris · مقاييس اللغة · أمر",
+      "https://islamweb.net/ar/library/content/124/150/باب-الهمزة-والميم-وما-بعدهما-في-الثلاثي"
+    ],
+    "نهي": [
+      "İbn Fâris · مقاييس اللغة · نهي",
+      "https://www.islamweb.net/ar/library/content/124/4322/باب-النون-والهاء-وما-يثلثهما"
+    ],
+    "قطع": [
+      "İbn Fâris · مقاييس اللغة · قطع",
+      "https://www.islamweb.net/ar/library/content/124/3627/باب-القاف-والطاء-وما-يثلثهما"
+    ],
+    "قول": [
+      "İbn Fâris · مقاييس اللغة · قول",
+      "https://www.islamweb.net/ar/library/content/124/3528/باب-القاف-والواو-وما-يثلثهما"
+    ],
+    "ثبت": [
+      "İbn Fâris · مقاييس اللغة · ثبت",
+      "https://www.islamweb.net/ar/library/content/124/588/باب-الثاء-والباء-وما-يثلثهما"
+    ],
+    "سوي": [
+      "İbn Fâris · مقاييس اللغة · سوي",
+      "https://www.islamweb.net/ar/library/content/124/2072/?idfrom=&idto=&start="
+    ],
+    "طرف": [
+      "İbn Fâris · مقاييس اللغة · طرف",
+      "https://www.islamweb.net/ar/library/content/124/2751/?idfrom=&idto=&start="
+    ],
+    "وسط": [
+      "İbn Fâris · مقاييس اللغة · وسط",
+      "https://www.islamweb.net/ar/library/content/124/4935/باب-الواو-والسين-وما-يثلثهما"
+    ],
+    "حدد": [
+      "İbn Fâris · مقاييس اللغة · حدد",
+      "https://www.islamweb.net/ar/library/content/124/824/?idfrom=&idto=&start="
+    ],
+    "حجج": [
+      "İbn Fâris · مقاييس اللغة · حجج",
+      "https://islamweb.net/ar/library/content/124/844/باب-ما-جاء-من-كلام-العرب-في-المضاعف-والمطابق-أوله-حاء-وتفريع-مقاييسه"
+    ],
+    "مدد": [
+      "İbn Fâris · مقاييس اللغة · مدد",
+      "https://www.islamweb.net/ar/library/content/124/4081/باب-الميم-وما-بعدها-في-المضاعف-والمطابق"
+    ],
+    "بقي": [
+      "İbn Fâris · مقاييس اللغة · بقي",
+      "https://www.islamweb.net/ar/library/content/124/332/باب-الباء-والقاف-وما-يثلثهما-في-الثلاثي"
+    ],
+    "حكم": [
+      "İbn Fâris · مقاييس اللغة · حكم",
+      "https://islamweb.net/ar/library/content/124/942/باب-الحاء-والكاف-وما-يثلثهما"
+    ],
+    "ظنن": [
+      "İbn Fâris · مقاييس اللغة · ظنن",
+      "https://islamweb.net/ar/library/content/124/2775/باب-الظاء-وما-معها-في-المضاعف-والمطابق"
+    ],
+    "ذمم": [
+      "İbn Fâris · مقاييس اللغة · ذمم",
+      "https://islamweb.net/ar/library/content/124/1486/باب-الذال-وما-معها-في-الثنائي-والمطابق"
+    ],
+    "نوي": [
+      "Ömer el-Eşkar · مقاصد المكلفين، ص ٢٠",
+      "https://shamela.ws/book/97808/15"
+    ],
+    "sarf": [
+      "Hamlâvî · شذا العرف · الميزان الصرفي",
+      "https://makteb.org/book/perfume-of-the-art-of-morphology"
+    ],
+    "la": [
+      "خطى متعثّرة على طريق تجديد النحو العربي · اسم لا، ص ١٨٥",
+      "https://books.rafed.net/view/1986/page/185"
+    ],
+    "nevevi": [
+      "Nevevî · شرح صحيح مسلم · باب فضل الوضوء",
+      "https://www.islamweb.net/ar/library/content/53/638/باب-فضل-الوضوء"
+    ],
+    "zarf": [
+      "Fîrûzâbâdî · القاموس المحيط · عند",
+      "https://www.islamweb.net/ar/library/content/123/2045/فصل-العين"
+    ],
+    "haber": [
+      "Sâmerrâî · معاني النحو · الخبر شبه الجملة",
+      "https://elearning.univ-bejaia.dz/pluginfile.php/1131004/mod_resource/content/1/معاني النحو1.pdf#page=189"
+    ],
+    "maz": [
+      "جامعة نيويورك · المجموعة العربية على الإنترنت · مازر، ص ٧٣",
+      "https://mc.dlib.nyu.edu/files/books/columbia_aco000077/columbia_aco000077_lo.pdf#page=83"
+    ],
+    "kahire": [
+      "مجمع اللغة العربية بالقاهرة · المعجم الوسيط · أدّى",
+      "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أدى"
+    ],
+    "ser": [
+      "Serahsî · أصول السرخسي · باب النسخ، «والثاني أن النسخ»",
+      "https://www.islamicbook.ws/asol/aswl-alsrkhsi-004.html"
+    ]
+  },
+  "dersler": [
+    {
+      "id": "soru",
+      "pasaj": "B01",
+      "kelimeler": [
+        {
+          "yuzey": "لِأَفْعَالِ",
+          "kok": "فعل",
+          "vezin": "أَفْعَال",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "لِأَفْعَالِ"
+        },
+        {
+          "yuzey": "الْمُكَلَّفِينَ",
+          "kok": "كلف",
+          "vezin": "مُفَعَّل",
+          "nahiv": [
+            "30",
+            "4"
+          ],
+          "fark": null,
+          "asil": "الْمُكَلَّفِينَ"
+        }
+      ]
+    },
+    {
+      "id": "dayanak",
+      "pasaj": "B07",
+      "kelimeler": [
+        {
+          "yuzey": "خِطَابِ",
+          "kok": "خطب",
+          "vezin": "فِعَال",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "خِطَابِ"
+        },
+        {
+          "yuzey": "الشَّرْعِ",
+          "kok": "شرع",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "الشَّرْعِ"
+        }
+      ]
+    },
+    {
+      "id": "terim",
+      "pasaj": "B04",
+      "kelimeler": [
+        {
+          "yuzey": "لَا",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "26"
+          ],
+          "fark": null,
+          "asil": "لَا"
+        },
+        {
+          "yuzey": "فَرْقَ",
+          "kok": "فرق",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "26"
+          ],
+          "fark": [
+            "ihtilaf",
+            "Basralıların çoğuna göre lâ’nın bu ismi fetha üzere mebnî, mahallen mansuptur.",
+            "عند جمهور البصريين اسم لا هنا مبني على الفتح في محل نصب.",
+            "Kûfelilere ve bazı Basralılara göre mu‘rab ve mansuptur. İki yorumda da فَرْقَ okunur.",
+            "عند الكوفيين وبعض البصريين معرب منصوب. واللفظ في الوجهين فَرْقَ.",
+            "la"
+          ],
+          "asil": "فَرْقَ"
+        },
+        {
+          "yuzey": "عِنْدَنَا",
+          "kok": "عند",
+          "vezin": "فِعْل",
+          "nahiv": [
+            "22"
+          ],
+          "fark": [
+            "varyant",
+            "عِنْد biçimi bu ibarede kesreli.",
+            "وردت عِنْد هنا بالكسر.",
+            "Fîrûzâbâdî ilk harfin fetha veya damme ile de okunabildiğini kaydeder. Bu bir sözlük kaydıdır.",
+            "ذكر الفيروزآبادي الفتح والضمّ أيضًا، وهما لغتان.",
+            "zarf"
+          ],
+          "asil": "عِنْدَنَا"
+        },
+        {
+          "yuzey": "بَيْنَهُمَا",
+          "kok": "بين",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "22"
+          ],
+          "fark": null,
+          "asil": "بَيْنَهُمَا"
+        }
+      ]
+    },
+    {
+      "id": "gecerlilik",
+      "pasaj": "A09",
+      "kelimeler": [
+        {
+          "yuzey": "وَلَا",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "7"
+          ],
+          "fark": null,
+          "asil": "وَلَا"
+        },
+        {
+          "yuzey": "يُجْزِئُ",
+          "kok": "جزأ",
+          "vezin": "يُفْعِلُ",
+          "nahiv": [
+            "7"
+          ],
+          "fark": null,
+          "asil": "يُجْزِئُ"
+        },
+        {
+          "yuzey": "الْوُضُوءُ",
+          "kok": "وضأ",
+          "vezin": "فُعُول",
+          "nahiv": [
+            "9"
+          ],
+          "fark": [
+            "varyant",
+            "Yaygın ayrımda وُضُوء abdest alma fiilini, وَضُوء suyu gösterir. Buradaki okuma dammelidir.",
+            "المشهور الضم للفعل والفتح للماء، وهنا الضم.",
+            "Nevevî, her iki anlamda fethayı ve her ikisinde dammeyi de nakleder.",
+            "نقل النووي الفتح فيهما وحكى الضم فيهما أيضًا.",
+            "nevevi"
+          ],
+          "asil": "الْوُضُوءُ"
+        },
+        {
+          "yuzey": "إِلَّا",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "25"
+          ],
+          "fark": null,
+          "asil": "إلَّا"
+        },
+        {
+          "yuzey": "بِنِيَّةٍ",
+          "kok": "نوي",
+          "vezin": "فِعْلَة",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "بِنِيَّةٍ"
+        }
+      ]
+    },
+    {
+      "id": "nakil",
+      "pasaj": "B25",
+      "kelimeler": [
+        {
+          "yuzey": "إِلَى",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "إلَى"
+        },
+        {
+          "yuzey": "حَدِّ",
+          "kok": "حدد",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "حَدِّ"
+        },
+        {
+          "yuzey": "التَّوَاتُرِ",
+          "kok": "وتر",
+          "vezin": "تَفَاعُل",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "التَّوَاتُرِ"
+        }
+      ]
+    },
+    {
+      "id": "ittifak",
+      "pasaj": "B19",
+      "kelimeler": [
+        {
+          "yuzey": "وَالْحُجَّةُ",
+          "kok": "حجج",
+          "vezin": "فُعْلَة",
+          "nahiv": [
+            "11"
+          ],
+          "fark": null,
+          "asil": "والحجة"
+        },
+        {
+          "yuzey": "فِي",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "في"
+        },
+        {
+          "yuzey": "اتِّفَاقِهِمْ",
+          "kok": "وفق",
+          "vezin": "اِفْتِعَال",
+          "nahiv": [
+            "30",
+            "12"
+          ],
+          "fark": [
+            "vecih",
+            "Haber konumundaki فِي اتِّفَاقِهِمْ için fiil takdiri yapılabilir.",
+            "يجوز تقدير فعل نحو استقرّ للجار والمجرور في الخبر.",
+            "İsim takdirinde مستقرّ veya كائن düşünülür. Bu genel kuralın ibareye uygulanışıdır.",
+            "ويقدّر اسم مثل مستقرّ أو كائن. هذا تطبيق للقاعدة.",
+            "haber"
+          ],
+          "asil": "اتفاقهم"
+        }
+      ]
+    },
+    {
+      "id": "karsilastirma",
+      "pasaj": "B27",
+      "kelimeler": [
+        {
+          "yuzey": "حَمْلُ",
+          "kok": "حمل",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "11"
+          ],
+          "fark": null,
+          "asil": "حمل"
+        },
+        {
+          "yuzey": "فَرْعٍ",
+          "kok": "فرع",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "فرع"
+        },
+        {
+          "yuzey": "عَلَى",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "على"
+        },
+        {
+          "yuzey": "أَصْلٍ",
+          "kok": "أصل",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "أصل"
+        }
+      ]
+    },
+    {
+      "id": "degisim",
+      "pasaj": "B20",
+      "kelimeler": [
+        {
+          "yuzey": "النَّسْخُ",
+          "kok": "نسخ",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "11",
+            "14"
+          ],
+          "fark": [
+            "baglam",
+            "Bağımsız alıştırmada النَّسْخُ mübtedâdır.",
+            "في التدريب المستقلّ النَّسْخُ مبتدأ.",
+            "Serahsî’nin tam cümlesinde أَنَّ النَّسْخَ okunur. Şâmile’de sayfa geçişindeki diziliş sorunlu. Bu bir bağlam farkıdır.",
+            "في السياق المتصل أَنَّ النَّسْخَ، فهو اسم أنّ. وترتيب الكلمات عند فاصل الصفحة في الشاملة مضطرب.",
+            "ser"
+          ],
+          "asil": "النّسخ"
+        },
+        {
+          "yuzey": "بَيَانُ",
+          "kok": "بين",
+          "vezin": "فَعَال",
+          "nahiv": [
+            "11",
+            "14"
+          ],
+          "fark": null,
+          "asil": "بَيَان"
+        },
+        {
+          "yuzey": "مُدَّةِ",
+          "kok": "مدد",
+          "vezin": "فُعْلَة",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "مُدَّة"
+        },
+        {
+          "yuzey": "بَقَاءِ",
+          "kok": "بقي",
+          "vezin": "فَعَال",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "بَقَاء"
+        },
+        {
+          "yuzey": "الْحُكْمِ",
+          "kok": "حكم",
+          "vezin": "فُعْل",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "الحكم"
+        }
+      ]
+    },
+    {
+      "id": "muhatap",
+      "pasaj": "C01",
+      "kelimeler": [
+        {
+          "yuzey": "يَفْهَمُ",
+          "kok": "فهم",
+          "vezin": "يَفْعَلُ",
+          "nahiv": [
+            "7"
+          ],
+          "fark": null,
+          "asil": "يَفْهَمُ"
+        },
+        {
+          "yuzey": "الْخِطَابَ",
+          "kok": "خطب",
+          "vezin": "فِعَال",
+          "nahiv": [
+            "20"
+          ],
+          "fark": null,
+          "asil": "الْخِطَابَ"
+        }
+      ]
+    },
+    {
+      "id": "ehliyet",
+      "pasaj": "C07",
+      "kelimeler": [
+        {
+          "yuzey": "أَهْلِيَّةُ",
+          "kok": "أهل",
+          "vezin": "فَعْلِيَّة",
+          "nahiv": [
+            "18",
+            "11"
+          ],
+          "fark": null,
+          "asil": "أَهْلِيَّة"
+        },
+        {
+          "yuzey": "الْوُجُوبِ",
+          "kok": "وجب",
+          "vezin": "فُعُول",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "الْوُجُوب"
+        },
+        {
+          "yuzey": "وَأَهْلِيَّةُ",
+          "kok": "أهل",
+          "vezin": "فَعْلِيَّة",
+          "nahiv": [
+            "16",
+            "18"
+          ],
+          "fark": null,
+          "asil": "وأهلية"
+        },
+        {
+          "yuzey": "الْأَدَاءِ",
+          "kok": "أدي",
+          "vezin": "فَعَال",
+          "nahiv": [
+            "30"
+          ],
+          "fark": [
+            "ihtilaf",
+            "İbn Fâris, أدي maddesinde ele alır. Ders bu tasnifi izler.",
+            "أورده ابن فارس في أدي وهو ترتيب الدرس.",
+            "Kahire Arap Dil Akademisi أدّى ve أداءً için أدو kaydını verir. Fark sözlük tasnifindedir.",
+            "أدرج مجمع القاهرة أدّى وأداءً تحت أدو. الاختلاف في ترتيب المادة.",
+            "kahire"
+          ],
+          "asil": "الْأَدَاء"
+        }
+      ]
+    },
+    {
+      "id": "teklif",
+      "pasaj": "C04",
+      "kelimeler": [
+        {
+          "yuzey": "الْخِطَابُ",
+          "kok": "خطب",
+          "vezin": "فِعَال",
+          "nahiv": [
+            "11"
+          ],
+          "fark": null,
+          "asil": "الخطاب"
+        },
+        {
+          "yuzey": "بِأَمْرٍ",
+          "kok": "أمر",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "بأمر"
+        },
+        {
+          "yuzey": "أَوْ",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "16"
+          ],
+          "fark": null,
+          "asil": "أو"
+        },
+        {
+          "yuzey": "نَهْيٍ",
+          "kok": "نهي",
+          "vezin": "فَعْل",
+          "nahiv": [
+            "16",
+            "30"
+          ],
+          "fark": null,
+          "asil": "نهي"
+        }
+      ]
+    },
+    {
+      "id": "kesinlik",
+      "pasaj": "C11",
+      "kelimeler": [
+        {
+          "yuzey": "إِلَى",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "إلَى"
+        },
+        {
+          "yuzey": "مَقْطُوعٍ",
+          "kok": "قطع",
+          "vezin": "مَفْعُول",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "مَقْطُوعٍ"
+        },
+        {
+          "yuzey": "وَمَظْنُونٍ",
+          "kok": "ظنن",
+          "vezin": "مَفْعُول",
+          "nahiv": [
+            "16",
+            "30"
+          ],
+          "fark": null,
+          "asil": "وَمَظْنُونٍ"
+        }
+      ]
+    },
+    {
+      "id": "kanaat",
+      "pasaj": "C33",
+      "kelimeler": [
+        {
+          "yuzey": "قَالَ",
+          "kok": "قول",
+          "vezin": "فَعَلَ",
+          "nahiv": [
+            "7"
+          ],
+          "fark": null,
+          "asil": "قَالَ"
+        },
+        {
+          "yuzey": "الْمَازِرِيُّ",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "9"
+          ],
+          "fark": [
+            "varyant",
+            "Şâtıbî’nin buradaki dijital metninde zâ kesrelidir.",
+            "ضبطت الزاي بالكسر في نص الشاطبي الرقمي هنا.",
+            "Yer adı مَازَر için fetha da kaydedilmiştir. Bu kaydı metinde farklı bir nüsha bulunduğu şeklinde okumayın.",
+            "ورد فتح الزاي كذلك في اسم البلد مازَر. ولا يثبت بذلك اختلاف نسخ هذا النص.",
+            "maz"
+          ],
+          "asil": "الْمَازِرِيُّ"
+        },
+        {
+          "yuzey": "وَعِنْدِي",
+          "kok": "عند",
+          "vezin": "فِعْل",
+          "nahiv": [
+            "22"
+          ],
+          "fark": [
+            "varyant",
+            "عِنْد biçimi bu ibarede kesreli.",
+            "وردت عِنْد هنا بالكسر.",
+            "Fîrûzâbâdî ilk harfin fetha veya damme ile de okunabildiğini kaydeder. Bu bir sözlük kaydıdır.",
+            "ذكر الفيروزآبادي الفتح والضمّ أيضًا، وهما لغتان.",
+            "zarf"
+          ],
+          "asil": "وَعِنْدِي"
+        }
+      ]
+    },
+    {
+      "id": "aidiyet",
+      "pasaj": "C06",
+      "kelimeler": [
+        {
+          "yuzey": "ثُبُوتِ",
+          "kok": "ثبت",
+          "vezin": "فُعُول",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "ثبوت"
+        },
+        {
+          "yuzey": "الْأَحْكَامِ",
+          "kok": "حكم",
+          "vezin": "أَفْعَال",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "الأحكام"
+        },
+        {
+          "yuzey": "فِي",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "في"
+        },
+        {
+          "yuzey": "الذِّمَّةِ",
+          "kok": "ذمم",
+          "vezin": "فِعْلَة",
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "الذمة"
+        }
+      ]
+    },
+    {
+      "id": "nakilyolu",
+      "pasaj": "C20",
+      "kelimeler": [
+        {
+          "yuzey": "أَنْ",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "7"
+          ],
+          "fark": null,
+          "asil": "أَنْ"
+        },
+        {
+          "yuzey": "يَسْتَوِيَ",
+          "kok": "سوي",
+          "vezin": "يَفْتَعِلُ",
+          "nahiv": [
+            "7"
+          ],
+          "fark": null,
+          "asil": "يَسْتَوِيَ"
+        },
+        {
+          "yuzey": "طَرَفَاهُ",
+          "kok": "طرف",
+          "vezin": "فَعَل",
+          "nahiv": [
+            "3",
+            "9"
+          ],
+          "fark": null,
+          "asil": "طَرَفَاهُ"
+        },
+        {
+          "yuzey": "وَوَاسِطَتُهُ",
+          "kok": "وسط",
+          "vezin": "فَاعِلَة",
+          "nahiv": [
+            "16",
+            "3"
+          ],
+          "fark": null,
+          "asil": "وَوَاسِطَتُهُ"
+        }
+      ]
+    },
+    {
+      "id": "dayanakdegeri",
+      "pasaj": "C22",
+      "kelimeler": [
+        {
+          "yuzey": "وَبِهَذَا",
+          "kok": null,
+          "vezin": null,
+          "nahiv": [
+            "30"
+          ],
+          "fark": null,
+          "asil": "وبهذا"
+        },
+        {
+          "yuzey": "نَقُولُ",
+          "kok": "قول",
+          "vezin": "نَفْعُلُ",
+          "nahiv": [
+            "7"
+          ],
+          "fark": null,
+          "asil": "نقول"
+        }
+      ]
+    }
+  ]
+}

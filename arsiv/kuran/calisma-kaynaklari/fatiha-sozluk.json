@@ -1,0 +1,288 @@
+{
+  "sources": {
+    "lisan-al-arab": {
+      "title": "لسان العرب",
+      "author": "ابن منظور",
+      "edition": "Dâr Sâdır, 2003, 15 cilt. Islamweb dijital metni.",
+      "url": "https://islamweb.net/ar/library/bookinfo.php?bk_no=122"
+    },
+    "mufradat-raghib": {
+      "title": "المفردات في غريب القرآن",
+      "author": "الراغب الأصفهاني",
+      "edition": "Nşr. Safvân Adnân ed-Dâvûdî, Dârü’l-Kalem ve ed-Dârü’ş-Şâmiyye, Dımaşk ve Beyrut, 1. bs., 1412. Turath dijital metni.",
+      "url": "https://app.turath.io/book/23636"
+    },
+    "luma-ibn-jinni": {
+      "title": "اللمع في العربية",
+      "author": "ابن جني",
+      "edition": "Nşr. Fâiz Fâris, Dârü’l-Kütübi’s-Sekāfiyye, Kuveyt. Turath dijital metni.",
+      "url": "https://app.turath.io/book/6987"
+    },
+    "jana-muradi": {
+      "title": "الجنى الداني في حروف المعاني",
+      "author": "ابن أم قاسم المرادي",
+      "edition": "Nşr. Fahreddin Kabâve ve Muhammed Nedîm Fâzıl, Dârü’l-Kütübi’l-İlmiyye, Beyrut, 1. bs., 1413/1992. Hizâne dijital metni.",
+      "url": "https://khizanat.com/book/ibn-umm-qasim-al-muradi-al-jina-al-dani-fi-huruf-al-maani"
+    },
+    "awdah-ibn-hisham": {
+      "title": "أوضح المسالك إلى ألفية ابن مالك",
+      "author": "ابن هشام الأنصاري",
+      "edition": "Nşr. Yûsuf eş-Şeyh Muhammed el-Bikāî, Dârü’l-Fikr, 4 cilt. Ketabonline dijital metni.",
+      "url": "https://ketabonline.com/ar/books/1069"
+    }
+  },
+  "entries": [
+    {
+      "source": "lisan-al-arab",
+      "headword": "سما",
+      "locator": "c. 7, سما maddesi · الاسم",
+      "url": "https://www.islamweb.net/ar/library/content/122/3995/%D8%B3%D9%85%D8%A7",
+      "words": [
+        "1:1:1"
+      ]
+    },
+    {
+      "source": "luma-ibn-jinni",
+      "headword": "الباء",
+      "locator": "s. 74, حروف الجر bölümü · الباء",
+      "url": "https://app.turath.io/book/6987?page=68",
+      "words": [
+        "1:1:1"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "أله",
+      "locator": "c. 1, أله maddesi · الله",
+      "url": "https://www.islamweb.net/ar/library/content/122/213/%D8%A3%D9%84%D9%87",
+      "words": [
+        "1:1:2",
+        "1:2:2"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "رحم",
+      "locator": "c. 6, رحم maddesi · الرحمن / الرحيم",
+      "url": "https://www.islamweb.net/ar/library/content/122/3077/%D8%B1%D8%AD%D9%85",
+      "words": [
+        "1:1:3",
+        "1:1:4",
+        "1:3:1",
+        "1:3:2"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "حمد",
+      "locator": "c. 4, حمد maddesi",
+      "url": "https://www.islamweb.net/ar/library/content/122/1892/%D8%AD%D9%85%D8%AF",
+      "words": [
+        "1:2:1"
+      ]
+    },
+    {
+      "source": "luma-ibn-jinni",
+      "headword": "اللام",
+      "locator": "s. 74, حروف الجر bölümü · اللام",
+      "url": "https://app.turath.io/book/6987?page=68",
+      "words": [
+        "1:2:2"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "ربب",
+      "locator": "c. 6, ربب maddesi · الرب",
+      "url": "https://www.islamweb.net/ar/library/content/122/3006/%D8%B1%D8%A8%D8%A8",
+      "words": [
+        "1:2:3"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "علم",
+      "locator": "c. 10, علم maddesi · العالَم / العالمون",
+      "url": "https://www.islamweb.net/ar/library/content/122/5689/%D8%B9%D9%84%D9%85",
+      "words": [
+        "1:2:4"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "ملك",
+      "locator": "c. 14, ملك maddesi · مالك",
+      "url": "https://www.islamweb.net/ar/library/content/122/7968/%D9%85%D9%84%D9%83",
+      "words": [
+        "1:4:1"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "يوم",
+      "locator": "c. 15, يوم maddesi",
+      "url": "https://www.islamweb.net/ar/library/content/122/9301/%D9%8A%D9%88%D9%85",
+      "words": [
+        "1:4:2"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "دين",
+      "locator": "c. 5, دين maddesi · الدِّين",
+      "url": "https://www.islamweb.net/ar/library/content/122/2860/%D8%AF%D9%8A%D9%86",
+      "words": [
+        "1:4:3"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "أيا",
+      "locator": "c. 1, أيا maddesi · إيّا / إيّاك",
+      "url": "https://www.islamweb.net/ar/library/content/122/272/%D8%A3%D9%8A%D8%A7",
+      "words": [
+        "1:5:1",
+        "1:5:3"
+      ]
+    },
+    {
+      "source": "mufradat-raghib",
+      "headword": "عبد",
+      "locator": "s. 542, عبد maddesi",
+      "url": "https://app.turath.io/book/23636?page=524",
+      "words": [
+        "1:5:2"
+      ]
+    },
+    {
+      "source": "jana-muradi",
+      "headword": "الواو",
+      "locator": "s. 153, الباب الأول في الأحادي · الواو",
+      "url": "https://khizanat.com/read/ibn-umm-qasim-al-muradi-al-jina-al-dani-fi-huruf-al-maani/1/153",
+      "words": [
+        "1:5:3",
+        "1:7:8"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "عون",
+      "locator": "c. 10, عون maddesi · استعان",
+      "url": "https://www.islamweb.net/ar/library/content/122/5822/%D8%B9%D9%88%D9%86",
+      "words": [
+        "1:5:4"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "هدي",
+      "locator": "c. 15, هدي maddesi",
+      "url": "https://www.islamweb.net/ar/library/content/122/8573/%D9%87%D8%AF%D9%8A",
+      "words": [
+        "1:6:1"
+      ]
+    },
+    {
+      "source": "awdah-ibn-hisham",
+      "headword": "نا",
+      "locator": "c. 1, s. 98, باب النكرة والمعرفة · الضمير المتصل",
+      "url": "https://ketabonline.com/ar/books/1069/read?index=5599595%2F5599606&page=100&part=1",
+      "words": [
+        "1:6:1"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "صرط",
+      "locator": "c. 8, صرط maddesi · الصراط",
+      "url": "https://www.islamweb.net/ar/library/content/122/4569/%D8%B5%D8%B1%D8%B7",
+      "words": [
+        "1:6:2",
+        "1:7:1"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "قوم",
+      "locator": "c. 12, قوم maddesi · استقام / المستقيم",
+      "url": "https://www.islamweb.net/ar/library/content/122/6965/%D9%82%D9%88%D9%85",
+      "words": [
+        "1:6:3"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "لذا",
+      "locator": "c. 13, لذا maddesi · الذي / الذين",
+      "url": "https://www.islamweb.net/ar/library/content/122/7482/%D9%84%D8%B0%D8%A7",
+      "words": [
+        "1:7:2"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "نعم",
+      "locator": "c. 14, نعم maddesi · أنعم",
+      "url": "https://www.islamweb.net/ar/library/content/122/8306/%D9%86%D8%B9%D9%85",
+      "words": [
+        "1:7:3"
+      ]
+    },
+    {
+      "source": "luma-ibn-jinni",
+      "headword": "على",
+      "locator": "s. 74, حروف الجر bölümü · على",
+      "url": "https://app.turath.io/book/6987?page=68",
+      "words": [
+        "1:7:4",
+        "1:7:7"
+      ]
+    },
+    {
+      "source": "awdah-ibn-hisham",
+      "headword": "هم",
+      "locator": "c. 1, s. 98, باب النكرة والمعرفة · الضمير المتصل",
+      "url": "https://ketabonline.com/ar/books/1069/read?index=5599595%2F5599606&page=100&part=1",
+      "words": [
+        "1:7:4",
+        "1:7:7"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "غير",
+      "locator": "c. 11, غير maddesi",
+      "url": "https://www.islamweb.net/ar/library/content/122/6059/%D8%BA%D9%8A%D8%B1",
+      "words": [
+        "1:7:5"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "غضب",
+      "locator": "c. 11, غضب maddesi · المغضوب",
+      "url": "https://www.islamweb.net/ar/library/content/122/5943/%D8%BA%D8%B6%D8%A8",
+      "words": [
+        "1:7:6"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "لا",
+      "locator": "c. 13, لا maddesi",
+      "url": "https://www.islamweb.net/ar/library/content/122/7387/%D9%84%D8%A7",
+      "words": [
+        "1:7:8"
+      ]
+    },
+    {
+      "source": "lisan-al-arab",
+      "headword": "ضلل",
+      "locator": "c. 9, ضلل maddesi · الضالين",
+      "url": "https://www.islamweb.net/ar/library/content/122/4892/%D8%B6%D9%84%D9%84",
+      "words": [
+        "1:7:9"
+      ]
+    }
+  ]
+}

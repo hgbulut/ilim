@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="İslâm ilimleri için yerel araştırma arşivi ve kaynak kontrol paneli">
+  <title>İlim · Araştırma arşivi</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/solid-glass.css">
+  <link rel="stylesheet" href="/static/app.css?v=4">
+  <link rel="stylesheet" href="/static/graph.css">
+  <link rel="stylesheet" href="/static/forms.css">
+  <link rel="stylesheet" href="/static/quran.css?v=3">
+  <link rel="stylesheet" href="/static/library.css?v=2">
+  <link rel="stylesheet" href="/static/research.css?v=3">
+  <link rel="stylesheet" href="/static/usul.css?v=8">
+  <script type="module" src="/static/app.js?v=18"></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Çalışma alanına geç</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Ana gezinti">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span><strong>İlim</strong><span>İslâm ilimleri arşivi</span></span>
+      </a>
+      <nav id="navigation" aria-label="Arşiv bölümleri"></nav>
+      <div class="sidebar-footer" id="sidebar-footer"></div>
+    </aside>
+    <div class="surface">
+      <header class="masthead">
+        <button class="icon-button nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="Gezintiyi aç"></button>
+        <div class="breadcrumbs" id="breadcrumbs" aria-label="Konum"><span>Arşiv</span></div>
+        <button class="global-search" id="global-search" aria-haspopup="dialog">
+          <span class="search-icon" aria-hidden="true"></span><span>Arşivde ara</span><kbd>Ctrl K</kbd>
+        </button>
+      </header>
+      <main id="workspace" tabindex="-1" aria-label="Çalışma alanı">
+        <p class="loading-message" role="status">Arşiv açılıyor…</p>
+      </main>
+    </div>
+  </div>
+  <dialog id="editor-dialog" data-slot="dialog-content" aria-label="Kayıt düzenleyici"></dialog>
+  <dialog id="search-dialog" data-slot="dialog-content" aria-label="Arşiv araması"></dialog>
+  <div id="notification" class="notification" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
